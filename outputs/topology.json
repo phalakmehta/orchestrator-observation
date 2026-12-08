@@ -1,0 +1,446 @@
+{
+  "region": "ap-southeast-2",
+  "discovered_at": "2026-12-08T09:30:15.181958+00:00",
+  "state_machines": [
+    {
+      "name": "orch-ai-workflow",
+      "arn": "arn:aws:states:ap-southeast-2:748862858542:stateMachine:orch-ai-workflow",
+      "type": "STANDARD",
+      "status": "ACTIVE",
+      "role_arn": "arn:aws:iam::748862858542:role/orch-sfn-ai-role",
+      "iam": {
+        "role_arn": "arn:aws:iam::748862858542:role/orch-sfn-ai-role",
+        "role_name": "orch-sfn-ai-role",
+        "inline_policies": {
+          "orch-sfn-ai-policy": {
+            "Version": "2012-10-17",
+            "Statement": [
+              {
+                "Effect": "Allow",
+                "Action": [
+                  "lambda:InvokeFunction"
+                ],
+                "Resource": [
+                  "arn:aws:lambda:ap-southeast-2:748862858542:function:orch-step1-prepare*",
+                  "arn:aws:lambda:ap-southeast-2:748862858542:function:orch-step3-finalize*"
+                ]
+              },
+              {
+                "Effect": "Allow",
+                "Action": [
+                  "bedrock:InvokeModel",
+                  "bedrock:InvokeModelWithResponseStream",
+                  "bedrock:GetFoundationModel",
+                  "bedrock:GetInferenceProfile"
+                ],
+                "Resource": "*"
+              },
+              {
+                "Effect": "Allow",
+                "Action": [
+                  "logs:CreateLogDelivery",
+                  "logs:GetLogDelivery",
+                  "logs:UpdateLogDelivery",
+                  "logs:DeleteLogDelivery",
+                  "logs:ListLogDeliveries",
+                  "logs:PutResourcePolicy",
+                  "logs:DescribeResourcePolicies",
+                  "logs:DescribeLogGroups",
+                  "logs:PutLogEvents"
+                ],
+                "Resource": "*"
+              },
+              {
+                "Effect": "Allow",
+                "Action": [
+                  "xray:PutTraceSegments",
+                  "xray:PutTelemetryRecords",
+                  "xray:GetSamplingRules",
+                  "xray:GetSamplingTargets"
+                ],
+                "Resource": "*"
+              }
+            ]
+          }
+        },
+        "attached_policies": []
+      },
+      "xray_enabled": true,
+      "logging_level": "ALL",
+      "log_groups": [
+        "/aws/vendedlogs/states/orch-ai-workflow"
+      ],
+      "lambda_refs": [
+        "arn:aws:lambda:ap-southeast-2:748862858542:function:orch-step1-prepare",
+        "arn:aws:lambda:ap-southeast-2:748862858542:function:orch-step3-finalize"
+      ],
+      "definition": {
+        "Comment": "Deterministic AI orchestration workflow: PreparePrompt (VPC) -> Bedrock Converse -> Choice -> FinalizeTrace",
+        "StartAt": "PreparePrompt",
+        "States": {
+          "PreparePrompt": {
+            "Type": "Task",
+            "Resource": "arn:aws:lambda:ap-southeast-2:748862858542:function:orch-step1-prepare",
+            "ResultPath": "$.prepared",
+            "Next": "InvokeBedrock"
+          },
+          "InvokeBedrock": {
+            "Type": "Task",
+            "Resource": "arn:aws:states:::aws-sdk:bedrockruntime:converse",
+            "Parameters": {
+              "ModelId": "apac.amazon.nova-micro-v1:0",
+              "Messages": [
+                {
+                  "Role": "user",
+                  "Content": [
+                    {
+                      "Text.$": "$.prepared.prepared_prompt"
+                    }
+                  ]
+                }
+              ],
+              "InferenceConfig": {
+                "MaxTokens": 128,
+                "Temperature": 0.2
+              }
+            },
+            "ResultPath": "$.llm_result",
+            "Next": "EvaluateOutcome"
+          },
+          "EvaluateOutcome": {
+            "Type": "Choice",
+            "Choices": [
+              {
+                "Variable": "$.llm_result.StopReason",
+                "StringEquals": "end_turn",
+                "Next": "FinalizeTrace"
+              }
+            ],
+            "Default": "FinalizeTrace"
+          },
+          "FinalizeTrace": {
+            "Type": "Task",
+            "Resource": "arn:aws:lambda:ap-southeast-2:748862858542:function:orch-step3-finalize",
+            "End": true
+          }
+        }
+      },
+      "executions": [
+        {
+          "name": "exec-4393355ea6cb",
+          "execution_arn": "arn:aws:states:ap-southeast-2:748862858542:execution:orch-ai-workflow:exec-4393355ea6cb",
+          "status": "SUCCEEDED",
+          "start_date": "2026-12-08T09:28:43.594000+00:00"
+        },
+        {
+          "name": "exec-29250b54122e",
+          "execution_arn": "arn:aws:states:ap-southeast-2:748862858542:execution:orch-ai-workflow:exec-29250b54122e",
+          "status": "SUCCEEDED",
+          "start_date": "2026-12-08T09:28:38.202000+00:00"
+        },
+        {
+          "name": "api-b56932b88732",
+          "execution_arn": "arn:aws:states:ap-southeast-2:748862858542:execution:orch-ai-workflow:api-b56932b88732",
+          "status": "SUCCEEDED",
+          "start_date": "2026-12-07T11:49:13.129000+00:00"
+        },
+        {
+          "name": "api-9162aaf39f94",
+          "execution_arn": "arn:aws:states:ap-southeast-2:748862858542:execution:orch-ai-workflow:api-9162aaf39f94",
+          "status": "SUCCEEDED",
+          "start_date": "2026-12-07T11:49:07.945000+00:00"
+        }
+      ]
+    },
+    {
+      "name": "orch-plain-health-workflow",
+      "arn": "arn:aws:states:ap-southeast-2:748862858542:stateMachine:orch-plain-health-workflow",
+      "type": "STANDARD",
+      "status": "ACTIVE",
+      "role_arn": "arn:aws:iam::748862858542:role/orch-sfn-plain-role",
+      "iam": {
+        "role_arn": "arn:aws:iam::748862858542:role/orch-sfn-plain-role",
+        "role_name": "orch-sfn-plain-role",
+        "inline_policies": {
+          "orch-sfn-plain-policy": {
+            "Version": "2012-10-17",
+            "Statement": [
+              {
+                "Effect": "Allow",
+                "Action": [
+                  "logs:CreateLogDelivery",
+                  "logs:GetLogDelivery",
+                  "logs:UpdateLogDelivery",
+                  "logs:DeleteLogDelivery",
+                  "logs:ListLogDeliveries",
+                  "logs:PutResourcePolicy",
+                  "logs:DescribeResourcePolicies",
+                  "logs:DescribeLogGroups",
+                  "logs:PutLogEvents",
+                  "xray:PutTraceSegments",
+                  "xray:PutTelemetryRecords",
+                  "xray:GetSamplingRules",
+                  "xray:GetSamplingTargets"
+                ],
+                "Resource": "*"
+              }
+            ]
+          }
+        },
+        "attached_policies": []
+      },
+      "xray_enabled": true,
+      "logging_level": "ALL",
+      "log_groups": [
+        "/aws/vendedlogs/states/orch-plain-health-workflow"
+      ],
+      "lambda_refs": [],
+      "definition": {
+        "Comment": "Minimal non-AI control workflow for AI vs Non-AI contrast",
+        "StartAt": "HealthCheck",
+        "States": {
+          "HealthCheck": {
+            "Type": "Pass",
+            "Result": {
+              "status": "healthy",
+              "service": "orch-plain-health-workflow"
+            },
+            "Next": "Healthy"
+          },
+          "Healthy": {
+            "Type": "Succeed"
+          }
+        }
+      },
+      "executions": [
+        {
+          "name": "9ba38e71-502a-4546-879e-e64b684f6a65",
+          "execution_arn": "arn:aws:states:ap-southeast-2:748862858542:execution:orch-plain-health-workflow:9ba38e71-502a-4546-879e-e64b684f6a65",
+          "status": "SUCCEEDED",
+          "start_date": "2026-12-08T09:28:46.281000+00:00"
+        }
+      ]
+    }
+  ],
+  "api_gateways": [
+    {
+      "api_id": "0u7cg8wdwf",
+      "name": "orch-workflow-api",
+      "protocol": "HTTP",
+      "endpoint": "https://0u7cg8wdwf.execute-api.ap-southeast-2.amazonaws.com",
+      "access_log_groups": [
+        "/aws/apigateway/orch-workflow-api"
+      ],
+      "integration_lambdas": [
+        "arn:aws:lambda:ap-southeast-2:748862858542:function:orch-api-trigger"
+      ]
+    },
+    {
+      "api_id": "65vc6g7rn6",
+      "name": "orch-ai-workflow-api",
+      "protocol": "HTTP",
+      "endpoint": "https://65vc6g7rn6.execute-api.ap-southeast-2.amazonaws.com",
+      "access_log_groups": [
+        "/aws/apigateway/orch-ai-workflow"
+      ],
+      "integration_lambdas": [
+        "arn:aws:lambda:ap-southeast-2:748862858542:function:orch-api-trigger"
+      ]
+    }
+  ],
+  "lambdas": {
+    "orch-api-trigger": {
+      "function_name": "orch-api-trigger",
+      "function_arn": "arn:aws:lambda:ap-southeast-2:748862858542:function:orch-api-trigger",
+      "runtime": "python3.12",
+      "tracing_mode": "Active",
+      "log_group": "/aws/lambda/orch-api-trigger",
+      "vpc_config": {
+        "vpc_id": null,
+        "subnet_ids": [],
+        "security_group_ids": []
+      },
+      "env_vars": {
+        "STATE_MACHINE_ARN": "arn:aws:states:ap-southeast-2:748862858542:stateMachine:orch-ai-workflow"
+      },
+      "iam": {
+        "role_arn": "arn:aws:iam::748862858542:role/orch-lambda-basic-role",
+        "role_name": "orch-lambda-basic-role",
+        "inline_policies": {
+          "orch-s3-and-sfn": {
+            "Version": "2012-10-17",
+            "Statement": [
+              {
+                "Effect": "Allow",
+                "Action": [
+                  "s3:PutObject",
+                  "s3:GetObject",
+                  "s3:ListBucket"
+                ],
+                "Resource": [
+                  "arn:aws:s3:::orch-otel-748862858542-ap-southeast-2",
+                  "arn:aws:s3:::orch-otel-748862858542-ap-southeast-2/*"
+                ]
+              },
+              {
+                "Effect": "Allow",
+                "Action": [
+                  "states:StartExecution"
+                ],
+                "Resource": "arn:aws:states:ap-southeast-2:748862858542:stateMachine:orch-*"
+              }
+            ]
+          }
+        },
+        "attached_policies": [
+          {
+            "policy_name": "AWSLambdaBasicExecutionRole",
+            "policy_arn": "arn:aws:iam::aws:policy/service-role/AWSLambdaBasicExecutionRole"
+          },
+          {
+            "policy_name": "AWSXRayDaemonWriteAccess",
+            "policy_arn": "arn:aws:iam::aws:policy/AWSXRayDaemonWriteAccess"
+          }
+        ]
+      }
+    },
+    "orch-step1-prepare": {
+      "function_name": "orch-step1-prepare",
+      "function_arn": "arn:aws:lambda:ap-southeast-2:748862858542:function:orch-step1-prepare",
+      "runtime": "python3.12",
+      "tracing_mode": "Active",
+      "log_group": "/aws/lambda/orch-step1-prepare",
+      "vpc_config": {
+        "vpc_id": "vpc-08cd73c568da330af",
+        "subnet_ids": [
+          "subnet-0208455291ef6885b"
+        ],
+        "security_group_ids": [
+          "sg-071f64759c61253fc"
+        ]
+      },
+      "env_vars": {
+        "OTEL_S3_PREFIX": "otel-logs/orchestration",
+        "OTEL_S3_BUCKET": "orch-otel-748862858542-ap-southeast-2"
+      },
+      "iam": {
+        "role_arn": "arn:aws:iam::748862858542:role/orch-lambda-vpc-role",
+        "role_name": "orch-lambda-vpc-role",
+        "inline_policies": {
+          "orch-s3-otel-write": {
+            "Version": "2012-10-17",
+            "Statement": [
+              {
+                "Effect": "Allow",
+                "Action": [
+                  "s3:PutObject",
+                  "s3:GetObject",
+                  "s3:ListBucket"
+                ],
+                "Resource": [
+                  "arn:aws:s3:::orch-otel-748862858542-ap-southeast-2",
+                  "arn:aws:s3:::orch-otel-748862858542-ap-southeast-2/*"
+                ]
+              }
+            ]
+          }
+        },
+        "attached_policies": [
+          {
+            "policy_name": "AWSLambdaVPCAccessExecutionRole",
+            "policy_arn": "arn:aws:iam::aws:policy/service-role/AWSLambdaVPCAccessExecutionRole"
+          },
+          {
+            "policy_name": "AWSXRayDaemonWriteAccess",
+            "policy_arn": "arn:aws:iam::aws:policy/AWSXRayDaemonWriteAccess"
+          }
+        ]
+      }
+    },
+    "orch-step3-finalize": {
+      "function_name": "orch-step3-finalize",
+      "function_arn": "arn:aws:lambda:ap-southeast-2:748862858542:function:orch-step3-finalize",
+      "runtime": "python3.12",
+      "tracing_mode": "Active",
+      "log_group": "/aws/lambda/orch-step3-finalize",
+      "vpc_config": {
+        "vpc_id": null,
+        "subnet_ids": [],
+        "security_group_ids": []
+      },
+      "env_vars": {
+        "OTEL_S3_PREFIX": "otel-logs/orchestration",
+        "OTEL_S3_BUCKET": "orch-otel-748862858542-ap-southeast-2",
+        "BEDROCK_MODEL_ID": "apac.amazon.nova-micro-v1:0"
+      },
+      "iam": {
+        "role_arn": "arn:aws:iam::748862858542:role/orch-lambda-basic-role",
+        "role_name": "orch-lambda-basic-role",
+        "inline_policies": {
+          "orch-s3-and-sfn": {
+            "Version": "2012-10-17",
+            "Statement": [
+              {
+                "Effect": "Allow",
+                "Action": [
+                  "s3:PutObject",
+                  "s3:GetObject",
+                  "s3:ListBucket"
+                ],
+                "Resource": [
+                  "arn:aws:s3:::orch-otel-748862858542-ap-southeast-2",
+                  "arn:aws:s3:::orch-otel-748862858542-ap-southeast-2/*"
+                ]
+              },
+              {
+                "Effect": "Allow",
+                "Action": [
+                  "states:StartExecution"
+                ],
+                "Resource": "arn:aws:states:ap-southeast-2:748862858542:stateMachine:orch-*"
+              }
+            ]
+          }
+        },
+        "attached_policies": [
+          {
+            "policy_name": "AWSLambdaBasicExecutionRole",
+            "policy_arn": "arn:aws:iam::aws:policy/service-role/AWSLambdaBasicExecutionRole"
+          },
+          {
+            "policy_name": "AWSXRayDaemonWriteAccess",
+            "policy_arn": "arn:aws:iam::aws:policy/AWSXRayDaemonWriteAccess"
+          }
+        ]
+      }
+    }
+  },
+  "vpcs": {
+    "vpc-08cd73c568da330af": {
+      "vpc_id": "vpc-08cd73c568da330af",
+      "flow_logs": [
+        {
+          "flow_log_id": "fl-055179a69cfb89a0d",
+          "log_group_name": "/aws/vpc/orch-flow-logs",
+          "traffic_type": "ALL",
+          "status": "ACTIVE",
+          "max_aggregation_interval": 60
+        }
+      ],
+      "vpc_endpoints": [
+        {
+          "vpc_endpoint_id": "vpce-0074db0e8aad6fb4b",
+          "service_name": "com.amazonaws.ap-southeast-2.s3",
+          "type": "Gateway",
+          "state": "available"
+        }
+      ]
+    }
+  },
+  "otel_s3_locations": [
+    {
+      "bucket": "orch-otel-748862858542-ap-southeast-2",
+      "prefix": "otel-logs/orchestration"
+    }
+  ]
+}

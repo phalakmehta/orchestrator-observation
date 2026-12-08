@@ -1,0 +1,123 @@
+{
+  "generated_at": "2026-12-08T09:30:46.420235+00:00",
+  "region": "ap-southeast-2",
+  "summary": {
+    "total_workflows": 2,
+    "total_functions": 3,
+    "counts_by_classification": {
+      "ai-agent": 0,
+      "ai-workflow-non-agent": 1,
+      "non-ai-workflow": 1
+    }
+  },
+  "workflows": [
+    {
+      "workflow_name": "orch-ai-workflow",
+      "workflow_arn": "arn:aws:states:ap-southeast-2:748862858542:stateMachine:orch-ai-workflow",
+      "ai_present": true,
+      "is_agent": false,
+      "classification": "ai-workflow-non-agent",
+      "ai_evidence": [
+        "ASL state 'InvokeBedrock' invokes AI resource 'arn:aws:states:::aws-sdk:bedrockruntime:converse'",
+        "State machine IAM role grants AI permissions: ['bedrock:GetFoundationModel', 'bedrock:GetInferenceProfile', 'bedrock:InvokeModel', 'bedrock:InvokeModelWithResponseStream']",
+        "Linked Lambda 'orch-step3-finalize' env var 'BEDROCK_MODEL_ID=apac.amazon.nova-micro-v1:0' indicates LLM usage",
+        "Step Functions vended log 'TaskStateExited:InvokeBedrock' observed Bedrock invocation",
+        "Step Functions vended log 'ChoiceStateEntered:EvaluateOutcome' observed Bedrock invocation",
+        "Step Functions vended log 'ChoiceStateExited:EvaluateOutcome' observed Bedrock invocation",
+        "Step Functions vended log 'TaskStateEntered:FinalizeTrace' observed Bedrock invocation",
+        "Step Functions vended log 'LambdaFunctionScheduled' observed Bedrock invocation",
+        "Step Functions vended log 'LambdaFunctionSucceeded' observed Bedrock invocation",
+        "Step Functions vended log 'TaskStateExited:FinalizeTrace' observed Bedrock invocation",
+        "Step Functions vended log 'ExecutionSucceeded' observed Bedrock invocation",
+        "Lambda log 'step3_finalize_complete' recorded model_id='apac.amazon.nova-micro-v1:0'",
+        "OTLP S3 span 'FinalizeTrace' recorded gen_ai.request.model='apac.amazon.nova-micro-v1:0'",
+        "X-Ray subsegment 'InvokeBedrock' observed AI service call",
+        "X-Ray subsegment 'BedrockRuntime:Converse' observed AI service call"
+      ],
+      "agent_evidence": [],
+      "decision_reason": "Workflow 'orch-ai-workflow' invokes AI (apac.amazon.nova-micro-v1:0), but orchestration is a fixed acyclic DAG (4 states, 0 cyclic back-edges), no bedrock-agent/agentcore runtime is used, finish_reasons=['end_turn'], and each execution performs at most 1 deterministic LLM call without autonomous tool-dispatch loops.",
+      "signals": {
+        "state_count": 4,
+        "has_cycle": false,
+        "has_feedback_loop": false,
+        "cycle_paths": [],
+        "ai_states": [
+          {
+            "state": "InvokeBedrock",
+            "resource": "arn:aws:states:::aws-sdk:bedrockruntime:converse"
+          }
+        ],
+        "agent_states": [],
+        "linked_lambdas": [
+          "orch-step1-prepare",
+          "orch-step3-finalize"
+        ],
+        "observed_models": [
+          "apac.amazon.nova-micro-v1:0"
+        ],
+        "observed_finish_reasons": [
+          "end_turn"
+        ],
+        "scoped_telemetry_records": 111
+      }
+    },
+    {
+      "workflow_name": "orch-plain-health-workflow",
+      "workflow_arn": "arn:aws:states:ap-southeast-2:748862858542:stateMachine:orch-plain-health-workflow",
+      "ai_present": false,
+      "is_agent": false,
+      "classification": "non-ai-workflow",
+      "ai_evidence": [],
+      "agent_evidence": [],
+      "decision_reason": "Workflow 'orch-plain-health-workflow' has 2 deterministic state(s) with no AI/ML service integrations in ASL, IAM policies, environment variables, or telemetry.",
+      "signals": {
+        "state_count": 2,
+        "has_cycle": false,
+        "has_feedback_loop": false,
+        "cycle_paths": [],
+        "ai_states": [],
+        "agent_states": [],
+        "linked_lambdas": [],
+        "observed_models": [],
+        "observed_finish_reasons": [],
+        "scoped_telemetry_records": 11
+      }
+    }
+  ],
+  "functions": [
+    {
+      "function_name": "orch-api-trigger",
+      "function_arn": "arn:aws:lambda:ap-southeast-2:748862858542:function:orch-api-trigger",
+      "ai_present": false,
+      "is_agent": false,
+      "classification": "non-ai-workflow",
+      "ai_evidence": [],
+      "agent_evidence": [],
+      "decision_reason": "Function 'orch-api-trigger' has no AI/LLM IAM permissions, env markers, or gen_ai telemetry."
+    },
+    {
+      "function_name": "orch-step1-prepare",
+      "function_arn": "arn:aws:lambda:ap-southeast-2:748862858542:function:orch-step1-prepare",
+      "ai_present": false,
+      "is_agent": false,
+      "classification": "non-ai-workflow",
+      "ai_evidence": [],
+      "agent_evidence": [],
+      "decision_reason": "Function 'orch-step1-prepare' has no AI/LLM IAM permissions, env markers, or gen_ai telemetry."
+    },
+    {
+      "function_name": "orch-step3-finalize",
+      "function_arn": "arn:aws:lambda:ap-southeast-2:748862858542:function:orch-step3-finalize",
+      "ai_present": true,
+      "is_agent": false,
+      "classification": "ai-workflow-non-agent",
+      "ai_evidence": [
+        "Env var 'BEDROCK_MODEL_ID=apac.amazon.nova-micro-v1:0'",
+        "Telemetry (lambda_logs) recorded model_id='apac.amazon.nova-micro-v1:0'",
+        "Telemetry (otlp_s3) recorded model_id='apac.amazon.nova-micro-v1:0'"
+      ],
+      "agent_evidence": [],
+      "decision_reason": "Function 'orch-step3-finalize' handles AI telemetry/config without autonomous agent loop markers."
+    }
+  ]
+}

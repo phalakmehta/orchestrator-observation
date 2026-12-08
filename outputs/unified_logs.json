@@ -1,0 +1,5106 @@
+[
+  {
+    "plane": "network",
+    "source": "vpc_flow_logs",
+    "resource_id": "eni-04f7b08411d60bd85",
+    "resource_type": "aws:ec2:eni",
+    "timestamp": "2026-12-08T09:26:11+00:00",
+    "operation": "FLOW_NODATA",
+    "status": "NODATA",
+    "duration_ms": 80000.0,
+    "trace_id": null,
+    "span_id": null,
+    "parent_span_id": null,
+    "correlation_keys": {
+      "exec_id": null,
+      "execution_arn": null,
+      "request_id": null,
+      "xray_trace_id": null,
+      "otel_trace_id": null
+    },
+    "network": {
+      "srcaddr": "-",
+      "dstaddr": "-",
+      "srcport": null,
+      "dstport": null,
+      "protocol": "-",
+      "protocol_num": "-",
+      "packets": null,
+      "bytes": null,
+      "action": "-",
+      "interface_id": "eni-04f7b08411d60bd85",
+      "log_status": "NODATA",
+      "start": 1796721971,
+      "end": 1796722051
+    },
+    "ai_telemetry": null,
+    "detail": {
+      "version": "2",
+      "account_id": "748862858542",
+      "log_group": "/aws/vpc/orch-flow-logs",
+      "log_stream": "eni-04f7b08411d60bd85-all",
+      "raw": "2 748862858542 eni-04f7b08411d60bd85 - - - - - - - 1796721971 1796722051 - NODATA"
+    }
+  },
+  {
+    "plane": "network",
+    "source": "vpc_flow_logs",
+    "resource_id": "eni-04f7b08411d60bd85",
+    "resource_type": "aws:ec2:eni",
+    "timestamp": "2026-12-08T09:26:24+00:00",
+    "operation": "FLOW_NODATA",
+    "status": "NODATA",
+    "duration_ms": 79000.0,
+    "trace_id": null,
+    "span_id": null,
+    "parent_span_id": null,
+    "correlation_keys": {
+      "exec_id": null,
+      "execution_arn": null,
+      "request_id": null,
+      "xray_trace_id": null,
+      "otel_trace_id": null
+    },
+    "network": {
+      "srcaddr": "-",
+      "dstaddr": "-",
+      "srcport": null,
+      "dstport": null,
+      "protocol": "-",
+      "protocol_num": "-",
+      "packets": null,
+      "bytes": null,
+      "action": "-",
+      "interface_id": "eni-04f7b08411d60bd85",
+      "log_status": "NODATA",
+      "start": 1796721984,
+      "end": 1796722063
+    },
+    "ai_telemetry": null,
+    "detail": {
+      "version": "2",
+      "account_id": "748862858542",
+      "log_group": "/aws/vpc/orch-flow-logs",
+      "log_stream": "eni-04f7b08411d60bd85-all",
+      "raw": "2 748862858542 eni-04f7b08411d60bd85 - - - - - - - 1796721984 1796722063 - NODATA"
+    }
+  },
+  {
+    "plane": "network",
+    "source": "vpc_flow_logs",
+    "resource_id": "eni-04f7b08411d60bd85",
+    "resource_type": "aws:ec2:eni",
+    "timestamp": "2026-12-08T09:26:38+00:00",
+    "operation": "FLOW_NODATA",
+    "status": "NODATA",
+    "duration_ms": 82000.0,
+    "trace_id": null,
+    "span_id": null,
+    "parent_span_id": null,
+    "correlation_keys": {
+      "exec_id": null,
+      "execution_arn": null,
+      "request_id": null,
+      "xray_trace_id": null,
+      "otel_trace_id": null
+    },
+    "network": {
+      "srcaddr": "-",
+      "dstaddr": "-",
+      "srcport": null,
+      "dstport": null,
+      "protocol": "-",
+      "protocol_num": "-",
+      "packets": null,
+      "bytes": null,
+      "action": "-",
+      "interface_id": "eni-04f7b08411d60bd85",
+      "log_status": "NODATA",
+      "start": 1796721998,
+      "end": 1796722080
+    },
+    "ai_telemetry": null,
+    "detail": {
+      "version": "2",
+      "account_id": "748862858542",
+      "log_group": "/aws/vpc/orch-flow-logs",
+      "log_stream": "eni-04f7b08411d60bd85-all",
+      "raw": "2 748862858542 eni-04f7b08411d60bd85 - - - - - - - 1796721998 1796722080 - NODATA"
+    }
+  },
+  {
+    "plane": "network",
+    "source": "vpc_flow_logs",
+    "resource_id": "eni-04f7b08411d60bd85",
+    "resource_type": "aws:ec2:eni",
+    "timestamp": "2026-12-08T09:26:52+00:00",
+    "operation": "FLOW_NODATA",
+    "status": "NODATA",
+    "duration_ms": 81000.0,
+    "trace_id": null,
+    "span_id": null,
+    "parent_span_id": null,
+    "correlation_keys": {
+      "exec_id": null,
+      "execution_arn": null,
+      "request_id": null,
+      "xray_trace_id": null,
+      "otel_trace_id": null
+    },
+    "network": {
+      "srcaddr": "-",
+      "dstaddr": "-",
+      "srcport": null,
+      "dstport": null,
+      "protocol": "-",
+      "protocol_num": "-",
+      "packets": null,
+      "bytes": null,
+      "action": "-",
+      "interface_id": "eni-04f7b08411d60bd85",
+      "log_status": "NODATA",
+      "start": 1796722012,
+      "end": 1796722093
+    },
+    "ai_telemetry": null,
+    "detail": {
+      "version": "2",
+      "account_id": "748862858542",
+      "log_group": "/aws/vpc/orch-flow-logs",
+      "log_stream": "eni-04f7b08411d60bd85-all",
+      "raw": "2 748862858542 eni-04f7b08411d60bd85 - - - - - - - 1796722012 1796722093 - NODATA"
+    }
+  },
+  {
+    "plane": "network",
+    "source": "vpc_flow_logs",
+    "resource_id": "eni-04f7b08411d60bd85",
+    "resource_type": "aws:ec2:eni",
+    "timestamp": "2026-12-08T09:26:58+00:00",
+    "operation": "FLOW_NODATA",
+    "status": "NODATA",
+    "duration_ms": 82000.0,
+    "trace_id": null,
+    "span_id": null,
+    "parent_span_id": null,
+    "correlation_keys": {
+      "exec_id": null,
+      "execution_arn": null,
+      "request_id": null,
+      "xray_trace_id": null,
+      "otel_trace_id": null
+    },
+    "network": {
+      "srcaddr": "-",
+      "dstaddr": "-",
+      "srcport": null,
+      "dstport": null,
+      "protocol": "-",
+      "protocol_num": "-",
+      "packets": null,
+      "bytes": null,
+      "action": "-",
+      "interface_id": "eni-04f7b08411d60bd85",
+      "log_status": "NODATA",
+      "start": 1796722018,
+      "end": 1796722100
+    },
+    "ai_telemetry": null,
+    "detail": {
+      "version": "2",
+      "account_id": "748862858542",
+      "log_group": "/aws/vpc/orch-flow-logs",
+      "log_stream": "eni-04f7b08411d60bd85-all",
+      "raw": "2 748862858542 eni-04f7b08411d60bd85 - - - - - - - 1796722018 1796722100 - NODATA"
+    }
+  },
+  {
+    "plane": "network",
+    "source": "vpc_flow_logs",
+    "resource_id": "eni-04f7b08411d60bd85",
+    "resource_type": "aws:ec2:eni",
+    "timestamp": "2026-12-08T09:27:37+00:00",
+    "operation": "FLOW_NODATA",
+    "status": "NODATA",
+    "duration_ms": 89000.0,
+    "trace_id": null,
+    "span_id": null,
+    "parent_span_id": null,
+    "correlation_keys": {
+      "exec_id": null,
+      "execution_arn": null,
+      "request_id": null,
+      "xray_trace_id": null,
+      "otel_trace_id": null
+    },
+    "network": {
+      "srcaddr": "-",
+      "dstaddr": "-",
+      "srcport": null,
+      "dstport": null,
+      "protocol": "-",
+      "protocol_num": "-",
+      "packets": null,
+      "bytes": null,
+      "action": "-",
+      "interface_id": "eni-04f7b08411d60bd85",
+      "log_status": "NODATA",
+      "start": 1796722057,
+      "end": 1796722146
+    },
+    "ai_telemetry": null,
+    "detail": {
+      "version": "2",
+      "account_id": "748862858542",
+      "log_group": "/aws/vpc/orch-flow-logs",
+      "log_stream": "eni-04f7b08411d60bd85-all",
+      "raw": "2 748862858542 eni-04f7b08411d60bd85 - - - - - - - 1796722057 1796722146 - NODATA"
+    }
+  },
+  {
+    "plane": "network",
+    "source": "vpc_flow_logs",
+    "resource_id": "eni-04f7b08411d60bd85",
+    "resource_type": "aws:ec2:eni",
+    "timestamp": "2026-12-08T09:27:38+00:00",
+    "operation": "FLOW_NODATA",
+    "status": "NODATA",
+    "duration_ms": 75000.0,
+    "trace_id": null,
+    "span_id": null,
+    "parent_span_id": null,
+    "correlation_keys": {
+      "exec_id": null,
+      "execution_arn": null,
+      "request_id": null,
+      "xray_trace_id": null,
+      "otel_trace_id": null
+    },
+    "network": {
+      "srcaddr": "-",
+      "dstaddr": "-",
+      "srcport": null,
+      "dstport": null,
+      "protocol": "-",
+      "protocol_num": "-",
+      "packets": null,
+      "bytes": null,
+      "action": "-",
+      "interface_id": "eni-04f7b08411d60bd85",
+      "log_status": "NODATA",
+      "start": 1796722058,
+      "end": 1796722133
+    },
+    "ai_telemetry": null,
+    "detail": {
+      "version": "2",
+      "account_id": "748862858542",
+      "log_group": "/aws/vpc/orch-flow-logs",
+      "log_stream": "eni-04f7b08411d60bd85-all",
+      "raw": "2 748862858542 eni-04f7b08411d60bd85 - - - - - - - 1796722058 1796722133 - NODATA"
+    }
+  },
+  {
+    "plane": "network",
+    "source": "vpc_flow_logs",
+    "resource_id": "eni-04f7b08411d60bd85",
+    "resource_type": "aws:ec2:eni",
+    "timestamp": "2026-12-08T09:27:41+00:00",
+    "operation": "FLOW_NODATA",
+    "status": "NODATA",
+    "duration_ms": 79000.0,
+    "trace_id": null,
+    "span_id": null,
+    "parent_span_id": null,
+    "correlation_keys": {
+      "exec_id": null,
+      "execution_arn": null,
+      "request_id": null,
+      "xray_trace_id": null,
+      "otel_trace_id": null
+    },
+    "network": {
+      "srcaddr": "-",
+      "dstaddr": "-",
+      "srcport": null,
+      "dstport": null,
+      "protocol": "-",
+      "protocol_num": "-",
+      "packets": null,
+      "bytes": null,
+      "action": "-",
+      "interface_id": "eni-04f7b08411d60bd85",
+      "log_status": "NODATA",
+      "start": 1796722061,
+      "end": 1796722140
+    },
+    "ai_telemetry": null,
+    "detail": {
+      "version": "2",
+      "account_id": "748862858542",
+      "log_group": "/aws/vpc/orch-flow-logs",
+      "log_stream": "eni-04f7b08411d60bd85-all",
+      "raw": "2 748862858542 eni-04f7b08411d60bd85 - - - - - - - 1796722061 1796722140 - NODATA"
+    }
+  },
+  {
+    "plane": "network",
+    "source": "vpc_flow_logs",
+    "resource_id": "eni-04f7b08411d60bd85",
+    "resource_type": "aws:ec2:eni",
+    "timestamp": "2026-12-08T09:27:49+00:00",
+    "operation": "FLOW_NODATA",
+    "status": "NODATA",
+    "duration_ms": 87000.0,
+    "trace_id": null,
+    "span_id": null,
+    "parent_span_id": null,
+    "correlation_keys": {
+      "exec_id": null,
+      "execution_arn": null,
+      "request_id": null,
+      "xray_trace_id": null,
+      "otel_trace_id": null
+    },
+    "network": {
+      "srcaddr": "-",
+      "dstaddr": "-",
+      "srcport": null,
+      "dstport": null,
+      "protocol": "-",
+      "protocol_num": "-",
+      "packets": null,
+      "bytes": null,
+      "action": "-",
+      "interface_id": "eni-04f7b08411d60bd85",
+      "log_status": "NODATA",
+      "start": 1796722069,
+      "end": 1796722156
+    },
+    "ai_telemetry": null,
+    "detail": {
+      "version": "2",
+      "account_id": "748862858542",
+      "log_group": "/aws/vpc/orch-flow-logs",
+      "log_stream": "eni-04f7b08411d60bd85-all",
+      "raw": "2 748862858542 eni-04f7b08411d60bd85 - - - - - - - 1796722069 1796722156 - NODATA"
+    }
+  },
+  {
+    "plane": "network",
+    "source": "vpc_flow_logs",
+    "resource_id": "eni-04f7b08411d60bd85",
+    "resource_type": "aws:ec2:eni",
+    "timestamp": "2026-12-08T09:28:20+00:00",
+    "operation": "FLOW_NODATA",
+    "status": "NODATA",
+    "duration_ms": 81000.0,
+    "trace_id": null,
+    "span_id": null,
+    "parent_span_id": null,
+    "correlation_keys": {
+      "exec_id": null,
+      "execution_arn": null,
+      "request_id": null,
+      "xray_trace_id": null,
+      "otel_trace_id": null
+    },
+    "network": {
+      "srcaddr": "-",
+      "dstaddr": "-",
+      "srcport": null,
+      "dstport": null,
+      "protocol": "-",
+      "protocol_num": "-",
+      "packets": null,
+      "bytes": null,
+      "action": "-",
+      "interface_id": "eni-04f7b08411d60bd85",
+      "log_status": "NODATA",
+      "start": 1796722100,
+      "end": 1796722181
+    },
+    "ai_telemetry": null,
+    "detail": {
+      "version": "2",
+      "account_id": "748862858542",
+      "log_group": "/aws/vpc/orch-flow-logs",
+      "log_stream": "eni-04f7b08411d60bd85-all",
+      "raw": "2 748862858542 eni-04f7b08411d60bd85 - - - - - - - 1796722100 1796722181 - NODATA"
+    }
+  },
+  {
+    "plane": "network",
+    "source": "vpc_flow_logs",
+    "resource_id": "eni-04f7b08411d60bd85",
+    "resource_type": "aws:ec2:eni",
+    "timestamp": "2026-12-08T09:29:00+00:00",
+    "operation": "TCP 10.99.1.122:17354 -> 3.5.166.82:443",
+    "status": "ACCEPT",
+    "duration_ms": 60000.0,
+    "trace_id": null,
+    "span_id": null,
+    "parent_span_id": null,
+    "correlation_keys": {
+      "exec_id": null,
+      "execution_arn": null,
+      "request_id": null,
+      "xray_trace_id": null,
+      "otel_trace_id": null
+    },
+    "network": {
+      "srcaddr": "10.99.1.122",
+      "dstaddr": "3.5.166.82",
+      "srcport": 17354,
+      "dstport": 443,
+      "protocol": "TCP",
+      "protocol_num": "6",
+      "packets": 21,
+      "bytes": 8809,
+      "action": "ACCEPT",
+      "interface_id": "eni-04f7b08411d60bd85",
+      "log_status": "OK",
+      "start": 1796722140,
+      "end": 1796722200
+    },
+    "ai_telemetry": null,
+    "detail": {
+      "version": "2",
+      "account_id": "748862858542",
+      "log_group": "/aws/vpc/orch-flow-logs",
+      "log_stream": "eni-04f7b08411d60bd85-all",
+      "raw": "2 748862858542 eni-04f7b08411d60bd85 10.99.1.122 3.5.166.82 17354 443 6 21 8809 1796722140 1796722200 ACCEPT OK"
+    }
+  },
+  {
+    "plane": "network",
+    "source": "vpc_flow_logs",
+    "resource_id": "eni-04f7b08411d60bd85",
+    "resource_type": "aws:ec2:eni",
+    "timestamp": "2026-12-08T09:29:02+00:00",
+    "operation": "TCP 3.5.166.82:443 -> 10.99.1.122:17354",
+    "status": "ACCEPT",
+    "duration_ms": 60000.0,
+    "trace_id": null,
+    "span_id": null,
+    "parent_span_id": null,
+    "correlation_keys": {
+      "exec_id": null,
+      "execution_arn": null,
+      "request_id": null,
+      "xray_trace_id": null,
+      "otel_trace_id": null
+    },
+    "network": {
+      "srcaddr": "3.5.166.82",
+      "dstaddr": "10.99.1.122",
+      "srcport": 443,
+      "dstport": 17354,
+      "protocol": "TCP",
+      "protocol_num": "6",
+      "packets": 21,
+      "bytes": 7024,
+      "action": "ACCEPT",
+      "interface_id": "eni-04f7b08411d60bd85",
+      "log_status": "OK",
+      "start": 1796722142,
+      "end": 1796722202
+    },
+    "ai_telemetry": null,
+    "detail": {
+      "version": "2",
+      "account_id": "748862858542",
+      "log_group": "/aws/vpc/orch-flow-logs",
+      "log_stream": "eni-04f7b08411d60bd85-all",
+      "raw": "2 748862858542 eni-04f7b08411d60bd85 3.5.166.82 10.99.1.122 443 17354 6 21 7024 1796722142 1796722202 ACCEPT OK"
+    }
+  },
+  {
+    "plane": "network",
+    "source": "apigw_access_logs",
+    "resource_id": "0u7cg8wdwf",
+    "resource_type": "aws:apigatewayv2:api",
+    "timestamp": "2026-12-08T09:28:36.749000+00:00",
+    "operation": "POST /run",
+    "status": "202",
+    "duration_ms": 1460.0,
+    "trace_id": null,
+    "span_id": null,
+    "parent_span_id": null,
+    "correlation_keys": {
+      "exec_id": null,
+      "execution_arn": null,
+      "request_id": "ID0W0hfyywMEKDQ=",
+      "xray_trace_id": null,
+      "otel_trace_id": null
+    },
+    "network": {
+      "source_ip": "115.96.46.195",
+      "user_agent": "Python-urllib/3.12",
+      "http_method": "POST",
+      "route_key": "POST /run",
+      "protocol": "HTTP/1.1",
+      "integration_status": "200"
+    },
+    "ai_telemetry": null,
+    "detail": {
+      "log_group": "/aws/apigateway/orch-workflow-api",
+      "request_time": "08/Dec/2026:09:28:36 +0000",
+      "raw": {
+        "requestId": "ID0W0hfyywMEKDQ=",
+        "sourceIp": "115.96.46.195",
+        "requestTime": "08/Dec/2026:09:28:36 +0000",
+        "httpMethod": "POST",
+        "routeKey": "POST /run",
+        "status": "202",
+        "protocol": "HTTP/1.1",
+        "responseLatency": "1460",
+        "userAgent": "Python-urllib/3.12",
+        "integrationStatus": "200"
+      }
+    }
+  },
+  {
+    "plane": "network",
+    "source": "apigw_access_logs",
+    "resource_id": "0u7cg8wdwf",
+    "resource_type": "aws:apigatewayv2:api",
+    "timestamp": "2026-12-08T09:28:43.554000+00:00",
+    "operation": "POST /run",
+    "status": "202",
+    "duration_ms": 46.0,
+    "trace_id": null,
+    "span_id": null,
+    "parent_span_id": null,
+    "correlation_keys": {
+      "exec_id": null,
+      "execution_arn": null,
+      "request_id": "ID0X4iuTSwMEJFw=",
+      "xray_trace_id": null,
+      "otel_trace_id": null
+    },
+    "network": {
+      "source_ip": "115.96.46.195",
+      "user_agent": "Python-urllib/3.12",
+      "http_method": "POST",
+      "route_key": "POST /run",
+      "protocol": "HTTP/1.1",
+      "integration_status": "200"
+    },
+    "ai_telemetry": null,
+    "detail": {
+      "log_group": "/aws/apigateway/orch-workflow-api",
+      "request_time": "08/Dec/2026:09:28:43 +0000",
+      "raw": {
+        "requestId": "ID0X4iuTSwMEJFw=",
+        "sourceIp": "115.96.46.195",
+        "requestTime": "08/Dec/2026:09:28:43 +0000",
+        "httpMethod": "POST",
+        "routeKey": "POST /run",
+        "status": "202",
+        "protocol": "HTTP/1.1",
+        "responseLatency": "46",
+        "userAgent": "Python-urllib/3.12",
+        "integrationStatus": "200"
+      }
+    }
+  },
+  {
+    "plane": "network",
+    "source": "cloudtrail",
+    "resource_id": "arn:aws:states:ap-southeast-2:748862858542:stateMachine:orch-plain-health-workflow",
+    "resource_type": "aws:cloudtrail:states.amazonaws.com",
+    "timestamp": "2026-12-08T09:28:46Z",
+    "operation": "states.amazonaws.com:StartExecution",
+    "status": "SUCCESS",
+    "duration_ms": null,
+    "trace_id": null,
+    "span_id": null,
+    "parent_span_id": null,
+    "correlation_keys": {
+      "exec_id": "9ba38e71-502a-4546-879e-e64b684f6a65",
+      "execution_arn": "arn:aws:states:ap-southeast-2:748862858542:execution:orch-plain-health-workflow:9ba38e71-502a-4546-879e-e64b684f6a65",
+      "request_id": "0a4f3238-bca9-4122-8e8d-32786a54e962",
+      "xray_trace_id": null,
+      "otel_trace_id": null
+    },
+    "network": {
+      "source_ip": "115.96.46.195",
+      "user_agent": "Boto3/1.43.85 md/Botocore#1.43.85 ua/2.1 os/windows#11 md/arch#amd64 lang/python#3.12.5 md/pyimpl#CPython m/D,Z,b cfg/retry-mode#legacy Botocore/1.43.85",
+      "tls_details": {
+        "tlsVersion": "TLSv1.3",
+        "cipherSuite": "TLS_AES_128_GCM_SHA256",
+        "clientProvidedHostHeader": "states.ap-southeast-2.amazonaws.com"
+      },
+      "vpc_endpoint_id": null
+    },
+    "ai_telemetry": null,
+    "detail": {
+      "event_id": "50d0904b-8243-421b-8d97-e9c06f58cde1",
+      "event_source": "states.amazonaws.com",
+      "event_name": "StartExecution",
+      "aws_region": "ap-southeast-2",
+      "error_code": null,
+      "error_message": null,
+      "request_parameters": {
+        "stateMachineArn": "arn:aws:states:ap-southeast-2:748862858542:stateMachine:orch-plain-health-workflow",
+        "input": "HIDDEN_DUE_TO_SECURITY_REASONS"
+      },
+      "response_elements": {
+        "executionArn": "arn:aws:states:ap-southeast-2:748862858542:execution:orch-plain-health-workflow:9ba38e71-502a-4546-879e-e64b684f6a65",
+        "startDate": "2026-12-08T09:28:46Z"
+      }
+    }
+  },
+  {
+    "plane": "network",
+    "source": "cloudtrail",
+    "resource_id": "states.amazonaws.com",
+    "resource_type": "aws:cloudtrail:states.amazonaws.com",
+    "timestamp": "2026-12-08T09:28:46Z",
+    "operation": "states.amazonaws.com:DescribeExecution",
+    "status": "SUCCESS",
+    "duration_ms": null,
+    "trace_id": null,
+    "span_id": null,
+    "parent_span_id": null,
+    "correlation_keys": {
+      "exec_id": "exec-4393355ea6cb",
+      "execution_arn": "arn:aws:states:ap-southeast-2:748862858542:execution:orch-ai-workflow:exec-4393355ea6cb",
+      "request_id": "7b6fe19a-1b06-49fd-b0c5-16432b597e35",
+      "xray_trace_id": null,
+      "otel_trace_id": null
+    },
+    "network": {
+      "source_ip": "115.96.46.195",
+      "user_agent": "Boto3/1.43.85 md/Botocore#1.43.85 ua/2.1 os/windows#11 md/arch#amd64 lang/python#3.12.5 md/pyimpl#CPython m/D,Z,b cfg/retry-mode#legacy Botocore/1.43.85",
+      "tls_details": {
+        "tlsVersion": "TLSv1.3",
+        "cipherSuite": "TLS_AES_128_GCM_SHA256",
+        "clientProvidedHostHeader": "states.ap-southeast-2.amazonaws.com"
+      },
+      "vpc_endpoint_id": null
+    },
+    "ai_telemetry": null,
+    "detail": {
+      "event_id": "7712b548-de73-4998-bfcd-630cf67362af",
+      "event_source": "states.amazonaws.com",
+      "event_name": "DescribeExecution",
+      "aws_region": "ap-southeast-2",
+      "error_code": null,
+      "error_message": null,
+      "request_parameters": {
+        "executionArn": "arn:aws:states:ap-southeast-2:748862858542:execution:orch-ai-workflow:exec-4393355ea6cb"
+      },
+      "response_elements": {}
+    }
+  },
+  {
+    "plane": "network",
+    "source": "cloudtrail",
+    "resource_id": "states.amazonaws.com",
+    "resource_type": "aws:cloudtrail:states.amazonaws.com",
+    "timestamp": "2026-12-08T09:28:46Z",
+    "operation": "states.amazonaws.com:DescribeExecution",
+    "status": "SUCCESS",
+    "duration_ms": null,
+    "trace_id": null,
+    "span_id": null,
+    "parent_span_id": null,
+    "correlation_keys": {
+      "exec_id": "9ba38e71-502a-4546-879e-e64b684f6a65",
+      "execution_arn": "arn:aws:states:ap-southeast-2:748862858542:execution:orch-plain-health-workflow:9ba38e71-502a-4546-879e-e64b684f6a65",
+      "request_id": "44d95751-d5b3-4a68-8386-bd275043d241",
+      "xray_trace_id": null,
+      "otel_trace_id": null
+    },
+    "network": {
+      "source_ip": "115.96.46.195",
+      "user_agent": "Boto3/1.43.85 md/Botocore#1.43.85 ua/2.1 os/windows#11 md/arch#amd64 lang/python#3.12.5 md/pyimpl#CPython m/D,Z,b cfg/retry-mode#legacy Botocore/1.43.85",
+      "tls_details": {
+        "tlsVersion": "TLSv1.3",
+        "cipherSuite": "TLS_AES_128_GCM_SHA256",
+        "clientProvidedHostHeader": "states.ap-southeast-2.amazonaws.com"
+      },
+      "vpc_endpoint_id": null
+    },
+    "ai_telemetry": null,
+    "detail": {
+      "event_id": "d1c7a371-5e55-4e6b-8240-5c98f900d1d3",
+      "event_source": "states.amazonaws.com",
+      "event_name": "DescribeExecution",
+      "aws_region": "ap-southeast-2",
+      "error_code": null,
+      "error_message": null,
+      "request_parameters": {
+        "executionArn": "arn:aws:states:ap-southeast-2:748862858542:execution:orch-plain-health-workflow:9ba38e71-502a-4546-879e-e64b684f6a65"
+      },
+      "response_elements": {}
+    }
+  },
+  {
+    "plane": "network",
+    "source": "cloudtrail",
+    "resource_id": "arn:aws:states:ap-southeast-2:748862858542:stateMachine:orch-ai-workflow",
+    "resource_type": "aws:cloudtrail:states.amazonaws.com",
+    "timestamp": "2026-12-08T09:28:43Z",
+    "operation": "states.amazonaws.com:StartExecution",
+    "status": "SUCCESS",
+    "duration_ms": null,
+    "trace_id": null,
+    "span_id": null,
+    "parent_span_id": null,
+    "correlation_keys": {
+      "exec_id": "exec-4393355ea6cb",
+      "execution_arn": "arn:aws:states:ap-southeast-2:748862858542:execution:orch-ai-workflow:exec-4393355ea6cb",
+      "request_id": "9aa732b9-6288-4e4b-9a3e-6d157bfcc569",
+      "xray_trace_id": null,
+      "otel_trace_id": null
+    },
+    "network": {
+      "source_ip": "32.236.127.138",
+      "user_agent": "Boto3/1.42.97 md/Botocore#1.42.97 ua/2.1 os/linux#5.10.255-273-275.1133.amzn2.x86_64.microvm md/arch#x86_64 lang/python#3.12.16 md/pyimpl#CPython exec-env/AWS_Lambda_python3.12 m/g,b,Z,D cfg/retry-mode#legacy Botocore/1.42.97",
+      "tls_details": {
+        "tlsVersion": "TLSv1.3",
+        "cipherSuite": "TLS_AES_128_GCM_SHA256",
+        "clientProvidedHostHeader": "states.ap-southeast-2.amazonaws.com"
+      },
+      "vpc_endpoint_id": null
+    },
+    "ai_telemetry": null,
+    "detail": {
+      "event_id": "5da8aebc-3912-4bb7-bce9-d018f08dc9dd",
+      "event_source": "states.amazonaws.com",
+      "event_name": "StartExecution",
+      "aws_region": "ap-southeast-2",
+      "error_code": null,
+      "error_message": null,
+      "request_parameters": {
+        "stateMachineArn": "arn:aws:states:ap-southeast-2:748862858542:stateMachine:orch-ai-workflow",
+        "name": "exec-4393355ea6cb",
+        "input": "HIDDEN_DUE_TO_SECURITY_REASONS"
+      },
+      "response_elements": {
+        "executionArn": "arn:aws:states:ap-southeast-2:748862858542:execution:orch-ai-workflow:exec-4393355ea6cb",
+        "startDate": "2026-12-08T09:28:43Z"
+      }
+    }
+  },
+  {
+    "plane": "network",
+    "source": "cloudtrail",
+    "resource_id": "states.amazonaws.com",
+    "resource_type": "aws:cloudtrail:states.amazonaws.com",
+    "timestamp": "2026-12-08T09:28:43Z",
+    "operation": "states.amazonaws.com:DescribeExecution",
+    "status": "SUCCESS",
+    "duration_ms": null,
+    "trace_id": null,
+    "span_id": null,
+    "parent_span_id": null,
+    "correlation_keys": {
+      "exec_id": "exec-4393355ea6cb",
+      "execution_arn": "arn:aws:states:ap-southeast-2:748862858542:execution:orch-ai-workflow:exec-4393355ea6cb",
+      "request_id": "055eef47-db13-4827-98a3-043eb8767045",
+      "xray_trace_id": null,
+      "otel_trace_id": null
+    },
+    "network": {
+      "source_ip": "115.96.46.195",
+      "user_agent": "Boto3/1.43.85 md/Botocore#1.43.85 ua/2.1 os/windows#11 md/arch#amd64 lang/python#3.12.5 md/pyimpl#CPython m/D,Z,b cfg/retry-mode#legacy Botocore/1.43.85",
+      "tls_details": {
+        "tlsVersion": "TLSv1.3",
+        "cipherSuite": "TLS_AES_128_GCM_SHA256",
+        "clientProvidedHostHeader": "states.ap-southeast-2.amazonaws.com"
+      },
+      "vpc_endpoint_id": null
+    },
+    "ai_telemetry": null,
+    "detail": {
+      "event_id": "729f5653-f552-4c33-9215-c31a0ccf0c99",
+      "event_source": "states.amazonaws.com",
+      "event_name": "DescribeExecution",
+      "aws_region": "ap-southeast-2",
+      "error_code": null,
+      "error_message": null,
+      "request_parameters": {
+        "executionArn": "arn:aws:states:ap-southeast-2:748862858542:execution:orch-ai-workflow:exec-4393355ea6cb"
+      },
+      "response_elements": {}
+    }
+  },
+  {
+    "plane": "network",
+    "source": "cloudtrail",
+    "resource_id": "states.amazonaws.com",
+    "resource_type": "aws:cloudtrail:states.amazonaws.com",
+    "timestamp": "2026-12-08T09:28:42Z",
+    "operation": "states.amazonaws.com:DescribeExecution",
+    "status": "SUCCESS",
+    "duration_ms": null,
+    "trace_id": null,
+    "span_id": null,
+    "parent_span_id": null,
+    "correlation_keys": {
+      "exec_id": "exec-29250b54122e",
+      "execution_arn": "arn:aws:states:ap-southeast-2:748862858542:execution:orch-ai-workflow:exec-29250b54122e",
+      "request_id": "5dcd1e82-0a2d-4e4b-8393-0bdd3c59093e",
+      "xray_trace_id": null,
+      "otel_trace_id": null
+    },
+    "network": {
+      "source_ip": "115.96.46.195",
+      "user_agent": "Boto3/1.43.85 md/Botocore#1.43.85 ua/2.1 os/windows#11 md/arch#amd64 lang/python#3.12.5 md/pyimpl#CPython m/D,Z,b cfg/retry-mode#legacy Botocore/1.43.85",
+      "tls_details": {
+        "tlsVersion": "TLSv1.3",
+        "cipherSuite": "TLS_AES_128_GCM_SHA256",
+        "clientProvidedHostHeader": "states.ap-southeast-2.amazonaws.com"
+      },
+      "vpc_endpoint_id": null
+    },
+    "ai_telemetry": null,
+    "detail": {
+      "event_id": "7d2d4413-b14c-4406-b04d-f758f795b3e3",
+      "event_source": "states.amazonaws.com",
+      "event_name": "DescribeExecution",
+      "aws_region": "ap-southeast-2",
+      "error_code": null,
+      "error_message": null,
+      "request_parameters": {
+        "executionArn": "arn:aws:states:ap-southeast-2:748862858542:execution:orch-ai-workflow:exec-29250b54122e"
+      },
+      "response_elements": {}
+    }
+  },
+  {
+    "plane": "network",
+    "source": "cloudtrail",
+    "resource_id": "states.amazonaws.com",
+    "resource_type": "aws:cloudtrail:states.amazonaws.com",
+    "timestamp": "2026-12-08T09:28:40Z",
+    "operation": "states.amazonaws.com:DescribeExecution",
+    "status": "SUCCESS",
+    "duration_ms": null,
+    "trace_id": null,
+    "span_id": null,
+    "parent_span_id": null,
+    "correlation_keys": {
+      "exec_id": "exec-29250b54122e",
+      "execution_arn": "arn:aws:states:ap-southeast-2:748862858542:execution:orch-ai-workflow:exec-29250b54122e",
+      "request_id": "0153c71a-be01-4a50-9fbc-a7d6d270e007",
+      "xray_trace_id": null,
+      "otel_trace_id": null
+    },
+    "network": {
+      "source_ip": "115.96.46.195",
+      "user_agent": "Boto3/1.43.85 md/Botocore#1.43.85 ua/2.1 os/windows#11 md/arch#amd64 lang/python#3.12.5 md/pyimpl#CPython m/D,Z,b cfg/retry-mode#legacy Botocore/1.43.85",
+      "tls_details": {
+        "tlsVersion": "TLSv1.3",
+        "cipherSuite": "TLS_AES_128_GCM_SHA256",
+        "clientProvidedHostHeader": "states.ap-southeast-2.amazonaws.com"
+      },
+      "vpc_endpoint_id": null
+    },
+    "ai_telemetry": null,
+    "detail": {
+      "event_id": "702888f0-5e61-4d59-99ba-a73ea290089e",
+      "event_source": "states.amazonaws.com",
+      "event_name": "DescribeExecution",
+      "aws_region": "ap-southeast-2",
+      "error_code": null,
+      "error_message": null,
+      "request_parameters": {
+        "executionArn": "arn:aws:states:ap-southeast-2:748862858542:execution:orch-ai-workflow:exec-29250b54122e"
+      },
+      "response_elements": {}
+    }
+  },
+  {
+    "plane": "network",
+    "source": "cloudtrail",
+    "resource_id": "states.amazonaws.com",
+    "resource_type": "aws:cloudtrail:states.amazonaws.com",
+    "timestamp": "2026-12-08T09:28:38Z",
+    "operation": "states.amazonaws.com:DescribeExecution",
+    "status": "SUCCESS",
+    "duration_ms": null,
+    "trace_id": null,
+    "span_id": null,
+    "parent_span_id": null,
+    "correlation_keys": {
+      "exec_id": "exec-29250b54122e",
+      "execution_arn": "arn:aws:states:ap-southeast-2:748862858542:execution:orch-ai-workflow:exec-29250b54122e",
+      "request_id": "50e495a4-06cb-4a4f-ac6e-04337cd6547c",
+      "xray_trace_id": null,
+      "otel_trace_id": null
+    },
+    "network": {
+      "source_ip": "115.96.46.195",
+      "user_agent": "Boto3/1.43.85 md/Botocore#1.43.85 ua/2.1 os/windows#11 md/arch#amd64 lang/python#3.12.5 md/pyimpl#CPython m/D,Z,b cfg/retry-mode#legacy Botocore/1.43.85",
+      "tls_details": {
+        "tlsVersion": "TLSv1.3",
+        "cipherSuite": "TLS_AES_128_GCM_SHA256",
+        "clientProvidedHostHeader": "states.ap-southeast-2.amazonaws.com"
+      },
+      "vpc_endpoint_id": null
+    },
+    "ai_telemetry": null,
+    "detail": {
+      "event_id": "9da8a171-848a-443e-879b-443bb1fc4477",
+      "event_source": "states.amazonaws.com",
+      "event_name": "DescribeExecution",
+      "aws_region": "ap-southeast-2",
+      "error_code": null,
+      "error_message": null,
+      "request_parameters": {
+        "executionArn": "arn:aws:states:ap-southeast-2:748862858542:execution:orch-ai-workflow:exec-29250b54122e"
+      },
+      "response_elements": {}
+    }
+  },
+  {
+    "plane": "network",
+    "source": "cloudtrail",
+    "resource_id": "arn:aws:states:ap-southeast-2:748862858542:stateMachine:orch-ai-workflow",
+    "resource_type": "aws:cloudtrail:states.amazonaws.com",
+    "timestamp": "2026-12-08T09:28:38Z",
+    "operation": "states.amazonaws.com:StartExecution",
+    "status": "SUCCESS",
+    "duration_ms": null,
+    "trace_id": null,
+    "span_id": null,
+    "parent_span_id": null,
+    "correlation_keys": {
+      "exec_id": "exec-29250b54122e",
+      "execution_arn": "arn:aws:states:ap-southeast-2:748862858542:execution:orch-ai-workflow:exec-29250b54122e",
+      "request_id": "fdb40b17-784f-4a5e-80b2-b44211666c60",
+      "xray_trace_id": null,
+      "otel_trace_id": null
+    },
+    "network": {
+      "source_ip": "32.236.127.138",
+      "user_agent": "Boto3/1.42.97 md/Botocore#1.42.97 ua/2.1 os/linux#5.10.255-273-275.1133.amzn2.x86_64.microvm md/arch#x86_64 lang/python#3.12.16 md/pyimpl#CPython exec-env/AWS_Lambda_python3.12 m/g,b,Z,D cfg/retry-mode#legacy Botocore/1.42.97",
+      "tls_details": {
+        "tlsVersion": "TLSv1.3",
+        "cipherSuite": "TLS_AES_128_GCM_SHA256",
+        "clientProvidedHostHeader": "states.ap-southeast-2.amazonaws.com"
+      },
+      "vpc_endpoint_id": null
+    },
+    "ai_telemetry": null,
+    "detail": {
+      "event_id": "d43a5759-4a23-4133-b3b3-834e9b8c1a66",
+      "event_source": "states.amazonaws.com",
+      "event_name": "StartExecution",
+      "aws_region": "ap-southeast-2",
+      "error_code": null,
+      "error_message": null,
+      "request_parameters": {
+        "stateMachineArn": "arn:aws:states:ap-southeast-2:748862858542:stateMachine:orch-ai-workflow",
+        "name": "exec-29250b54122e",
+        "input": "HIDDEN_DUE_TO_SECURITY_REASONS"
+      },
+      "response_elements": {
+        "executionArn": "arn:aws:states:ap-southeast-2:748862858542:execution:orch-ai-workflow:exec-29250b54122e",
+        "startDate": "2026-12-08T09:28:38Z"
+      }
+    }
+  },
+  {
+    "plane": "network",
+    "source": "cloudtrail",
+    "resource_id": "states.amazonaws.com",
+    "resource_type": "aws:cloudtrail:states.amazonaws.com",
+    "timestamp": "2026-12-08T09:28:13Z",
+    "operation": "states.amazonaws.com:CreateStateMachine",
+    "status": "SUCCESS",
+    "duration_ms": null,
+    "trace_id": null,
+    "span_id": null,
+    "parent_span_id": null,
+    "correlation_keys": {
+      "exec_id": "orch-plain-health-workflow",
+      "execution_arn": null,
+      "request_id": "e0d9cae6-7d8b-4e30-82fa-227e152d4209",
+      "xray_trace_id": null,
+      "otel_trace_id": null
+    },
+    "network": {
+      "source_ip": "115.96.46.195",
+      "user_agent": "Boto3/1.43.85 md/Botocore#1.43.85 ua/2.1 os/windows#11 md/arch#amd64 lang/python#3.12.5 md/pyimpl#CPython m/D,Z,b cfg/retry-mode#legacy Botocore/1.43.85",
+      "tls_details": {
+        "tlsVersion": "TLSv1.3",
+        "cipherSuite": "TLS_AES_128_GCM_SHA256",
+        "clientProvidedHostHeader": "states.ap-southeast-2.amazonaws.com"
+      },
+      "vpc_endpoint_id": null
+    },
+    "ai_telemetry": null,
+    "detail": {
+      "event_id": "473f3fb0-0d41-4b76-8c72-3ed987c8a24a",
+      "event_source": "states.amazonaws.com",
+      "event_name": "CreateStateMachine",
+      "aws_region": "ap-southeast-2",
+      "error_code": null,
+      "error_message": null,
+      "request_parameters": {
+        "name": "orch-plain-health-workflow",
+        "definition": "HIDDEN_DUE_TO_SECURITY_REASONS",
+        "roleArn": "arn:aws:iam::748862858542:role/orch-sfn-plain-role",
+        "type": "STANDARD",
+        "loggingConfiguration": {
+          "level": "ALL",
+          "includeExecutionData": true,
+          "destinations": [
+            {
+              "cloudWatchLogsLogGroup": {
+                "logGroupArn": "arn:aws:logs:ap-southeast-2:748862858542:log-group:/aws/vendedlogs/states/orch-plain-health-workflow:*"
+              }
+            }
+          ]
+        },
+        "tags": [
+          {
+            "key": "Project",
+            "value": "aws-orch-observability"
+          }
+        ],
+        "tracingConfiguration": {
+          "enabled": true
+        },
+        "publish": false
+      },
+      "response_elements": {
+        "stateMachineArn": "arn:aws:states:ap-southeast-2:748862858542:stateMachine:orch-plain-health-workflow",
+        "creationDate": "2026-12-08T09:28:13Z"
+      }
+    }
+  },
+  {
+    "plane": "network",
+    "source": "cloudtrail",
+    "resource_id": "states.amazonaws.com",
+    "resource_type": "aws:cloudtrail:states.amazonaws.com",
+    "timestamp": "2026-12-08T09:28:13Z",
+    "operation": "states.amazonaws.com:ListStateMachines",
+    "status": "SUCCESS",
+    "duration_ms": null,
+    "trace_id": null,
+    "span_id": null,
+    "parent_span_id": null,
+    "correlation_keys": {
+      "exec_id": null,
+      "execution_arn": null,
+      "request_id": "558ba015-2732-4985-bffd-2b7fd368b846",
+      "xray_trace_id": null,
+      "otel_trace_id": null
+    },
+    "network": {
+      "source_ip": "115.96.46.195",
+      "user_agent": "Boto3/1.43.85 md/Botocore#1.43.85 ua/2.1 os/windows#11 md/arch#amd64 lang/python#3.12.5 md/pyimpl#CPython m/D,Z,b,C cfg/retry-mode#legacy Botocore/1.43.85",
+      "tls_details": {
+        "tlsVersion": "TLSv1.3",
+        "cipherSuite": "TLS_AES_128_GCM_SHA256",
+        "clientProvidedHostHeader": "states.ap-southeast-2.amazonaws.com"
+      },
+      "vpc_endpoint_id": null
+    },
+    "ai_telemetry": null,
+    "detail": {
+      "event_id": "fb49ac53-eb3a-49f9-9fb7-6262ca0ad6a4",
+      "event_source": "states.amazonaws.com",
+      "event_name": "ListStateMachines",
+      "aws_region": "ap-southeast-2",
+      "error_code": null,
+      "error_message": null,
+      "request_parameters": {
+        "maxResults": 0
+      },
+      "response_elements": {}
+    }
+  },
+  {
+    "plane": "network",
+    "source": "cloudtrail",
+    "resource_id": "states.amazonaws.com",
+    "resource_type": "aws:cloudtrail:states.amazonaws.com",
+    "timestamp": "2026-12-08T09:28:12Z",
+    "operation": "states.amazonaws.com:ListStateMachines",
+    "status": "SUCCESS",
+    "duration_ms": null,
+    "trace_id": null,
+    "span_id": null,
+    "parent_span_id": null,
+    "correlation_keys": {
+      "exec_id": null,
+      "execution_arn": null,
+      "request_id": "48cff6b4-d1cb-401f-8d49-e78d499837cc",
+      "xray_trace_id": null,
+      "otel_trace_id": null
+    },
+    "network": {
+      "source_ip": "115.96.46.195",
+      "user_agent": "Boto3/1.43.85 md/Botocore#1.43.85 ua/2.1 os/windows#11 md/arch#amd64 lang/python#3.12.5 md/pyimpl#CPython m/D,Z,b,C cfg/retry-mode#legacy Botocore/1.43.85",
+      "tls_details": {
+        "tlsVersion": "TLSv1.3",
+        "cipherSuite": "TLS_AES_128_GCM_SHA256",
+        "clientProvidedHostHeader": "states.ap-southeast-2.amazonaws.com"
+      },
+      "vpc_endpoint_id": null
+    },
+    "ai_telemetry": null,
+    "detail": {
+      "event_id": "685ccfcf-afec-4c4b-8ccf-a88671e82414",
+      "event_source": "states.amazonaws.com",
+      "event_name": "ListStateMachines",
+      "aws_region": "ap-southeast-2",
+      "error_code": null,
+      "error_message": null,
+      "request_parameters": {
+        "maxResults": 0
+      },
+      "response_elements": {}
+    }
+  },
+  {
+    "plane": "network",
+    "source": "cloudtrail",
+    "resource_id": "arn:aws:states:ap-southeast-2:748862858542:stateMachine:orch-ai-workflow",
+    "resource_type": "aws:cloudtrail:states.amazonaws.com",
+    "timestamp": "2026-12-08T09:28:12Z",
+    "operation": "states.amazonaws.com:UpdateStateMachine",
+    "status": "SUCCESS",
+    "duration_ms": null,
+    "trace_id": null,
+    "span_id": null,
+    "parent_span_id": null,
+    "correlation_keys": {
+      "exec_id": null,
+      "execution_arn": null,
+      "request_id": "bc5d2179-5380-4f84-be93-f861268f7e2b",
+      "xray_trace_id": null,
+      "otel_trace_id": null
+    },
+    "network": {
+      "source_ip": "115.96.46.195",
+      "user_agent": "Boto3/1.43.85 md/Botocore#1.43.85 ua/2.1 os/windows#11 md/arch#amd64 lang/python#3.12.5 md/pyimpl#CPython m/D,Z,b cfg/retry-mode#legacy Botocore/1.43.85",
+      "tls_details": {
+        "tlsVersion": "TLSv1.3",
+        "cipherSuite": "TLS_AES_128_GCM_SHA256",
+        "clientProvidedHostHeader": "states.ap-southeast-2.amazonaws.com"
+      },
+      "vpc_endpoint_id": null
+    },
+    "ai_telemetry": null,
+    "detail": {
+      "event_id": "78a081eb-f416-42d9-a323-c0d48ce0744e",
+      "event_source": "states.amazonaws.com",
+      "event_name": "UpdateStateMachine",
+      "aws_region": "ap-southeast-2",
+      "error_code": null,
+      "error_message": null,
+      "request_parameters": {
+        "stateMachineArn": "arn:aws:states:ap-southeast-2:748862858542:stateMachine:orch-ai-workflow",
+        "definition": "HIDDEN_DUE_TO_SECURITY_REASONS",
+        "roleArn": "arn:aws:iam::748862858542:role/orch-sfn-ai-role",
+        "loggingConfiguration": {
+          "level": "ALL",
+          "includeExecutionData": true,
+          "destinations": [
+            {
+              "cloudWatchLogsLogGroup": {
+                "logGroupArn": "arn:aws:logs:ap-southeast-2:748862858542:log-group:/aws/vendedlogs/states/orch-ai-workflow:*"
+              }
+            }
+          ]
+        },
+        "tracingConfiguration": {
+          "enabled": true
+        },
+        "publish": false
+      },
+      "response_elements": {
+        "updateDate": "2026-12-08T09:28:12Z",
+        "revisionId": "09950110-49bf-4593-a421-aa3406437c46"
+      }
+    }
+  },
+  {
+    "plane": "cloudwatch",
+    "source": "sfn_vended_logs",
+    "resource_id": "arn:aws:states:ap-southeast-2:748862858542:stateMachine:orch-ai-workflow",
+    "resource_type": "aws:states:stateMachine",
+    "timestamp": "2026-12-08T09:28:38.202000+00:00",
+    "operation": "ExecutionStarted",
+    "status": "OK",
+    "duration_ms": null,
+    "trace_id": null,
+    "span_id": null,
+    "parent_span_id": null,
+    "correlation_keys": {
+      "exec_id": "exec-29250b54122e",
+      "execution_arn": "arn:aws:states:ap-southeast-2:748862858542:execution:orch-ai-workflow:exec-29250b54122e",
+      "request_id": null,
+      "xray_trace_id": null,
+      "otel_trace_id": null
+    },
+    "network": null,
+    "ai_telemetry": null,
+    "detail": {
+      "event_id": "1",
+      "previous_event_id": "0",
+      "type": "ExecutionStarted",
+      "state_name": null,
+      "resource": "",
+      "resource_type": null
+    }
+  },
+  {
+    "plane": "cloudwatch",
+    "source": "sfn_vended_logs",
+    "resource_id": "arn:aws:states:ap-southeast-2:748862858542:stateMachine:orch-ai-workflow",
+    "resource_type": "aws:states:stateMachine",
+    "timestamp": "2026-12-08T09:28:38.224000+00:00",
+    "operation": "TaskStateEntered:PreparePrompt",
+    "status": "OK",
+    "duration_ms": null,
+    "trace_id": null,
+    "span_id": null,
+    "parent_span_id": null,
+    "correlation_keys": {
+      "exec_id": "exec-29250b54122e",
+      "execution_arn": "arn:aws:states:ap-southeast-2:748862858542:execution:orch-ai-workflow:exec-29250b54122e",
+      "request_id": null,
+      "xray_trace_id": null,
+      "otel_trace_id": null
+    },
+    "network": null,
+    "ai_telemetry": null,
+    "detail": {
+      "event_id": "2",
+      "previous_event_id": "0",
+      "type": "TaskStateEntered",
+      "state_name": "PreparePrompt",
+      "resource": "",
+      "resource_type": null
+    }
+  },
+  {
+    "plane": "cloudwatch",
+    "source": "sfn_vended_logs",
+    "resource_id": "arn:aws:states:ap-southeast-2:748862858542:stateMachine:orch-ai-workflow",
+    "resource_type": "aws:states:stateMachine",
+    "timestamp": "2026-12-08T09:28:38.224000+00:00",
+    "operation": "LambdaFunctionScheduled",
+    "status": "OK",
+    "duration_ms": null,
+    "trace_id": null,
+    "span_id": null,
+    "parent_span_id": null,
+    "correlation_keys": {
+      "exec_id": "exec-29250b54122e",
+      "execution_arn": "arn:aws:states:ap-southeast-2:748862858542:execution:orch-ai-workflow:exec-29250b54122e",
+      "request_id": null,
+      "xray_trace_id": null,
+      "otel_trace_id": null
+    },
+    "network": null,
+    "ai_telemetry": null,
+    "detail": {
+      "event_id": "3",
+      "previous_event_id": "2",
+      "type": "LambdaFunctionScheduled",
+      "state_name": null,
+      "resource": "arn:aws:lambda:ap-southeast-2:748862858542:function:orch-step1-prepare",
+      "resource_type": null
+    }
+  },
+  {
+    "plane": "cloudwatch",
+    "source": "sfn_vended_logs",
+    "resource_id": "arn:aws:states:ap-southeast-2:748862858542:stateMachine:orch-ai-workflow",
+    "resource_type": "aws:states:stateMachine",
+    "timestamp": "2026-12-08T09:28:38.303000+00:00",
+    "operation": "LambdaFunctionStarted",
+    "status": "OK",
+    "duration_ms": null,
+    "trace_id": null,
+    "span_id": null,
+    "parent_span_id": null,
+    "correlation_keys": {
+      "exec_id": "exec-29250b54122e",
+      "execution_arn": "arn:aws:states:ap-southeast-2:748862858542:execution:orch-ai-workflow:exec-29250b54122e",
+      "request_id": null,
+      "xray_trace_id": null,
+      "otel_trace_id": null
+    },
+    "network": null,
+    "ai_telemetry": null,
+    "detail": {
+      "event_id": "4",
+      "previous_event_id": "3",
+      "type": "LambdaFunctionStarted",
+      "state_name": null,
+      "resource": "",
+      "resource_type": null
+    }
+  },
+  {
+    "plane": "cloudwatch",
+    "source": "sfn_vended_logs",
+    "resource_id": "arn:aws:states:ap-southeast-2:748862858542:stateMachine:orch-ai-workflow",
+    "resource_type": "aws:states:stateMachine",
+    "timestamp": "2026-12-08T09:28:40.048000+00:00",
+    "operation": "LambdaFunctionSucceeded",
+    "status": "OK",
+    "duration_ms": null,
+    "trace_id": "6b17cdc45abb320c4d4fc8b07ba9e145",
+    "span_id": "eb7552621ae92453",
+    "parent_span_id": null,
+    "correlation_keys": {
+      "exec_id": "exec-29250b54122e",
+      "execution_arn": "arn:aws:states:ap-southeast-2:748862858542:execution:orch-ai-workflow:exec-29250b54122e",
+      "request_id": null,
+      "xray_trace_id": "1-6b17cdc4-5abb320c4d4fc8b07ba9e145",
+      "otel_trace_id": "6b17cdc45abb320c4d4fc8b07ba9e145"
+    },
+    "network": null,
+    "ai_telemetry": null,
+    "detail": {
+      "event_id": "5",
+      "previous_event_id": "4",
+      "type": "LambdaFunctionSucceeded",
+      "state_name": null,
+      "resource": "",
+      "resource_type": null
+    }
+  },
+  {
+    "plane": "cloudwatch",
+    "source": "sfn_vended_logs",
+    "resource_id": "arn:aws:states:ap-southeast-2:748862858542:stateMachine:orch-ai-workflow",
+    "resource_type": "aws:states:stateMachine",
+    "timestamp": "2026-12-08T09:28:40.062000+00:00",
+    "operation": "TaskStateExited:PreparePrompt",
+    "status": "OK",
+    "duration_ms": null,
+    "trace_id": "6b17cdc45abb320c4d4fc8b07ba9e145",
+    "span_id": null,
+    "parent_span_id": null,
+    "correlation_keys": {
+      "exec_id": "exec-29250b54122e",
+      "execution_arn": "arn:aws:states:ap-southeast-2:748862858542:execution:orch-ai-workflow:exec-29250b54122e",
+      "request_id": null,
+      "xray_trace_id": "1-6b17cdc4-5abb320c4d4fc8b07ba9e145",
+      "otel_trace_id": "6b17cdc45abb320c4d4fc8b07ba9e145"
+    },
+    "network": null,
+    "ai_telemetry": null,
+    "detail": {
+      "event_id": "6",
+      "previous_event_id": "5",
+      "type": "TaskStateExited",
+      "state_name": "PreparePrompt",
+      "resource": "",
+      "resource_type": null
+    }
+  },
+  {
+    "plane": "cloudwatch",
+    "source": "sfn_vended_logs",
+    "resource_id": "arn:aws:states:ap-southeast-2:748862858542:stateMachine:orch-ai-workflow",
+    "resource_type": "aws:states:stateMachine",
+    "timestamp": "2026-12-08T09:28:40.062000+00:00",
+    "operation": "TaskStateEntered:InvokeBedrock",
+    "status": "OK",
+    "duration_ms": null,
+    "trace_id": "6b17cdc45abb320c4d4fc8b07ba9e145",
+    "span_id": null,
+    "parent_span_id": null,
+    "correlation_keys": {
+      "exec_id": "exec-29250b54122e",
+      "execution_arn": "arn:aws:states:ap-southeast-2:748862858542:execution:orch-ai-workflow:exec-29250b54122e",
+      "request_id": null,
+      "xray_trace_id": "1-6b17cdc4-5abb320c4d4fc8b07ba9e145",
+      "otel_trace_id": "6b17cdc45abb320c4d4fc8b07ba9e145"
+    },
+    "network": null,
+    "ai_telemetry": null,
+    "detail": {
+      "event_id": "7",
+      "previous_event_id": "6",
+      "type": "TaskStateEntered",
+      "state_name": "InvokeBedrock",
+      "resource": "",
+      "resource_type": null
+    }
+  },
+  {
+    "plane": "cloudwatch",
+    "source": "sfn_vended_logs",
+    "resource_id": "arn:aws:states:ap-southeast-2:748862858542:stateMachine:orch-ai-workflow",
+    "resource_type": "aws:states:stateMachine",
+    "timestamp": "2026-12-08T09:28:40.062000+00:00",
+    "operation": "TaskScheduled",
+    "status": "OK",
+    "duration_ms": null,
+    "trace_id": null,
+    "span_id": null,
+    "parent_span_id": null,
+    "correlation_keys": {
+      "exec_id": "exec-29250b54122e",
+      "execution_arn": "arn:aws:states:ap-southeast-2:748862858542:execution:orch-ai-workflow:exec-29250b54122e",
+      "request_id": null,
+      "xray_trace_id": null,
+      "otel_trace_id": null
+    },
+    "network": null,
+    "ai_telemetry": null,
+    "detail": {
+      "event_id": "8",
+      "previous_event_id": "7",
+      "type": "TaskScheduled",
+      "state_name": null,
+      "resource": "converse",
+      "resource_type": null
+    }
+  },
+  {
+    "plane": "cloudwatch",
+    "source": "sfn_vended_logs",
+    "resource_id": "arn:aws:states:ap-southeast-2:748862858542:stateMachine:orch-ai-workflow",
+    "resource_type": "aws:states:stateMachine",
+    "timestamp": "2026-12-08T09:28:40.125000+00:00",
+    "operation": "TaskStarted",
+    "status": "OK",
+    "duration_ms": null,
+    "trace_id": null,
+    "span_id": null,
+    "parent_span_id": null,
+    "correlation_keys": {
+      "exec_id": "exec-29250b54122e",
+      "execution_arn": "arn:aws:states:ap-southeast-2:748862858542:execution:orch-ai-workflow:exec-29250b54122e",
+      "request_id": null,
+      "xray_trace_id": null,
+      "otel_trace_id": null
+    },
+    "network": null,
+    "ai_telemetry": null,
+    "detail": {
+      "event_id": "9",
+      "previous_event_id": "8",
+      "type": "TaskStarted",
+      "state_name": null,
+      "resource": "converse",
+      "resource_type": null
+    }
+  },
+  {
+    "plane": "cloudwatch",
+    "source": "sfn_vended_logs",
+    "resource_id": "arn:aws:states:ap-southeast-2:748862858542:stateMachine:orch-ai-workflow",
+    "resource_type": "aws:states:stateMachine",
+    "timestamp": "2026-12-08T09:28:40.646000+00:00",
+    "operation": "TaskSucceeded",
+    "status": "OK",
+    "duration_ms": null,
+    "trace_id": null,
+    "span_id": null,
+    "parent_span_id": null,
+    "correlation_keys": {
+      "exec_id": "exec-29250b54122e",
+      "execution_arn": "arn:aws:states:ap-southeast-2:748862858542:execution:orch-ai-workflow:exec-29250b54122e",
+      "request_id": null,
+      "xray_trace_id": null,
+      "otel_trace_id": null
+    },
+    "network": null,
+    "ai_telemetry": null,
+    "detail": {
+      "event_id": "10",
+      "previous_event_id": "9",
+      "type": "TaskSucceeded",
+      "state_name": null,
+      "resource": "converse",
+      "resource_type": null
+    }
+  },
+  {
+    "plane": "cloudwatch",
+    "source": "sfn_vended_logs",
+    "resource_id": "arn:aws:states:ap-southeast-2:748862858542:stateMachine:orch-ai-workflow",
+    "resource_type": "aws:states:stateMachine",
+    "timestamp": "2026-12-08T09:28:40.659000+00:00",
+    "operation": "TaskStateExited:InvokeBedrock",
+    "status": "OK",
+    "duration_ms": null,
+    "trace_id": "6b17cdc45abb320c4d4fc8b07ba9e145",
+    "span_id": null,
+    "parent_span_id": null,
+    "correlation_keys": {
+      "exec_id": "exec-29250b54122e",
+      "execution_arn": "arn:aws:states:ap-southeast-2:748862858542:execution:orch-ai-workflow:exec-29250b54122e",
+      "request_id": null,
+      "xray_trace_id": "1-6b17cdc4-5abb320c4d4fc8b07ba9e145",
+      "otel_trace_id": "6b17cdc45abb320c4d4fc8b07ba9e145"
+    },
+    "network": null,
+    "ai_telemetry": {
+      "provider": "aws.bedrock",
+      "model_id": null,
+      "stop_reason": "end_turn",
+      "input_tokens": 24,
+      "output_tokens": 43,
+      "latency_ms": 481
+    },
+    "detail": {
+      "event_id": "11",
+      "previous_event_id": "10",
+      "type": "TaskStateExited",
+      "state_name": "InvokeBedrock",
+      "resource": "",
+      "resource_type": null
+    }
+  },
+  {
+    "plane": "cloudwatch",
+    "source": "sfn_vended_logs",
+    "resource_id": "arn:aws:states:ap-southeast-2:748862858542:stateMachine:orch-ai-workflow",
+    "resource_type": "aws:states:stateMachine",
+    "timestamp": "2026-12-08T09:28:40.659000+00:00",
+    "operation": "ChoiceStateEntered:EvaluateOutcome",
+    "status": "OK",
+    "duration_ms": null,
+    "trace_id": "6b17cdc45abb320c4d4fc8b07ba9e145",
+    "span_id": null,
+    "parent_span_id": null,
+    "correlation_keys": {
+      "exec_id": "exec-29250b54122e",
+      "execution_arn": "arn:aws:states:ap-southeast-2:748862858542:execution:orch-ai-workflow:exec-29250b54122e",
+      "request_id": null,
+      "xray_trace_id": "1-6b17cdc4-5abb320c4d4fc8b07ba9e145",
+      "otel_trace_id": "6b17cdc45abb320c4d4fc8b07ba9e145"
+    },
+    "network": null,
+    "ai_telemetry": {
+      "provider": "aws.bedrock",
+      "model_id": null,
+      "stop_reason": "end_turn",
+      "input_tokens": 24,
+      "output_tokens": 43,
+      "latency_ms": 481
+    },
+    "detail": {
+      "event_id": "12",
+      "previous_event_id": "11",
+      "type": "ChoiceStateEntered",
+      "state_name": "EvaluateOutcome",
+      "resource": "",
+      "resource_type": null
+    }
+  },
+  {
+    "plane": "cloudwatch",
+    "source": "sfn_vended_logs",
+    "resource_id": "arn:aws:states:ap-southeast-2:748862858542:stateMachine:orch-ai-workflow",
+    "resource_type": "aws:states:stateMachine",
+    "timestamp": "2026-12-08T09:28:40.659000+00:00",
+    "operation": "ChoiceStateExited:EvaluateOutcome",
+    "status": "OK",
+    "duration_ms": null,
+    "trace_id": "6b17cdc45abb320c4d4fc8b07ba9e145",
+    "span_id": null,
+    "parent_span_id": null,
+    "correlation_keys": {
+      "exec_id": "exec-29250b54122e",
+      "execution_arn": "arn:aws:states:ap-southeast-2:748862858542:execution:orch-ai-workflow:exec-29250b54122e",
+      "request_id": null,
+      "xray_trace_id": "1-6b17cdc4-5abb320c4d4fc8b07ba9e145",
+      "otel_trace_id": "6b17cdc45abb320c4d4fc8b07ba9e145"
+    },
+    "network": null,
+    "ai_telemetry": {
+      "provider": "aws.bedrock",
+      "model_id": null,
+      "stop_reason": "end_turn",
+      "input_tokens": 24,
+      "output_tokens": 43,
+      "latency_ms": 481
+    },
+    "detail": {
+      "event_id": "13",
+      "previous_event_id": "12",
+      "type": "ChoiceStateExited",
+      "state_name": "EvaluateOutcome",
+      "resource": "",
+      "resource_type": null
+    }
+  },
+  {
+    "plane": "cloudwatch",
+    "source": "sfn_vended_logs",
+    "resource_id": "arn:aws:states:ap-southeast-2:748862858542:stateMachine:orch-ai-workflow",
+    "resource_type": "aws:states:stateMachine",
+    "timestamp": "2026-12-08T09:28:40.659000+00:00",
+    "operation": "TaskStateEntered:FinalizeTrace",
+    "status": "OK",
+    "duration_ms": null,
+    "trace_id": "6b17cdc45abb320c4d4fc8b07ba9e145",
+    "span_id": null,
+    "parent_span_id": null,
+    "correlation_keys": {
+      "exec_id": "exec-29250b54122e",
+      "execution_arn": "arn:aws:states:ap-southeast-2:748862858542:execution:orch-ai-workflow:exec-29250b54122e",
+      "request_id": null,
+      "xray_trace_id": "1-6b17cdc4-5abb320c4d4fc8b07ba9e145",
+      "otel_trace_id": "6b17cdc45abb320c4d4fc8b07ba9e145"
+    },
+    "network": null,
+    "ai_telemetry": {
+      "provider": "aws.bedrock",
+      "model_id": null,
+      "stop_reason": "end_turn",
+      "input_tokens": 24,
+      "output_tokens": 43,
+      "latency_ms": 481
+    },
+    "detail": {
+      "event_id": "14",
+      "previous_event_id": "13",
+      "type": "TaskStateEntered",
+      "state_name": "FinalizeTrace",
+      "resource": "",
+      "resource_type": null
+    }
+  },
+  {
+    "plane": "cloudwatch",
+    "source": "sfn_vended_logs",
+    "resource_id": "arn:aws:states:ap-southeast-2:748862858542:stateMachine:orch-ai-workflow",
+    "resource_type": "aws:states:stateMachine",
+    "timestamp": "2026-12-08T09:28:40.659000+00:00",
+    "operation": "LambdaFunctionScheduled",
+    "status": "OK",
+    "duration_ms": null,
+    "trace_id": "6b17cdc45abb320c4d4fc8b07ba9e145",
+    "span_id": null,
+    "parent_span_id": null,
+    "correlation_keys": {
+      "exec_id": "exec-29250b54122e",
+      "execution_arn": "arn:aws:states:ap-southeast-2:748862858542:execution:orch-ai-workflow:exec-29250b54122e",
+      "request_id": null,
+      "xray_trace_id": "1-6b17cdc4-5abb320c4d4fc8b07ba9e145",
+      "otel_trace_id": "6b17cdc45abb320c4d4fc8b07ba9e145"
+    },
+    "network": null,
+    "ai_telemetry": {
+      "provider": "aws.bedrock",
+      "model_id": null,
+      "stop_reason": "end_turn",
+      "input_tokens": 24,
+      "output_tokens": 43,
+      "latency_ms": 481
+    },
+    "detail": {
+      "event_id": "15",
+      "previous_event_id": "14",
+      "type": "LambdaFunctionScheduled",
+      "state_name": null,
+      "resource": "arn:aws:lambda:ap-southeast-2:748862858542:function:orch-step3-finalize",
+      "resource_type": null
+    }
+  },
+  {
+    "plane": "cloudwatch",
+    "source": "sfn_vended_logs",
+    "resource_id": "arn:aws:states:ap-southeast-2:748862858542:stateMachine:orch-ai-workflow",
+    "resource_type": "aws:states:stateMachine",
+    "timestamp": "2026-12-08T09:28:40.731000+00:00",
+    "operation": "LambdaFunctionStarted",
+    "status": "OK",
+    "duration_ms": null,
+    "trace_id": null,
+    "span_id": null,
+    "parent_span_id": null,
+    "correlation_keys": {
+      "exec_id": "exec-29250b54122e",
+      "execution_arn": "arn:aws:states:ap-southeast-2:748862858542:execution:orch-ai-workflow:exec-29250b54122e",
+      "request_id": null,
+      "xray_trace_id": null,
+      "otel_trace_id": null
+    },
+    "network": null,
+    "ai_telemetry": null,
+    "detail": {
+      "event_id": "16",
+      "previous_event_id": "15",
+      "type": "LambdaFunctionStarted",
+      "state_name": null,
+      "resource": "",
+      "resource_type": null
+    }
+  },
+  {
+    "plane": "cloudwatch",
+    "source": "sfn_vended_logs",
+    "resource_id": "arn:aws:states:ap-southeast-2:748862858542:stateMachine:orch-ai-workflow",
+    "resource_type": "aws:states:stateMachine",
+    "timestamp": "2026-12-08T09:28:42.541000+00:00",
+    "operation": "LambdaFunctionSucceeded",
+    "status": "OK",
+    "duration_ms": null,
+    "trace_id": "6b17cdc45abb320c4d4fc8b07ba9e145",
+    "span_id": "da1489b758b17352",
+    "parent_span_id": "eb7552621ae92453",
+    "correlation_keys": {
+      "exec_id": "exec-29250b54122e",
+      "execution_arn": "arn:aws:states:ap-southeast-2:748862858542:execution:orch-ai-workflow:exec-29250b54122e",
+      "request_id": null,
+      "xray_trace_id": "1-6b17cdc4-5abb320c4d4fc8b07ba9e145",
+      "otel_trace_id": "6b17cdc45abb320c4d4fc8b07ba9e145"
+    },
+    "network": null,
+    "ai_telemetry": {
+      "provider": "aws.bedrock",
+      "model_id": "apac.amazon.nova-micro-v1:0",
+      "stop_reason": "end_turn",
+      "input_tokens": 24,
+      "output_tokens": 43,
+      "latency_ms": 481.0
+    },
+    "detail": {
+      "event_id": "17",
+      "previous_event_id": "16",
+      "type": "LambdaFunctionSucceeded",
+      "state_name": null,
+      "resource": "",
+      "resource_type": null
+    }
+  },
+  {
+    "plane": "cloudwatch",
+    "source": "sfn_vended_logs",
+    "resource_id": "arn:aws:states:ap-southeast-2:748862858542:stateMachine:orch-ai-workflow",
+    "resource_type": "aws:states:stateMachine",
+    "timestamp": "2026-12-08T09:28:42.561000+00:00",
+    "operation": "TaskStateExited:FinalizeTrace",
+    "status": "OK",
+    "duration_ms": null,
+    "trace_id": "6b17cdc45abb320c4d4fc8b07ba9e145",
+    "span_id": "da1489b758b17352",
+    "parent_span_id": "eb7552621ae92453",
+    "correlation_keys": {
+      "exec_id": "exec-29250b54122e",
+      "execution_arn": "arn:aws:states:ap-southeast-2:748862858542:execution:orch-ai-workflow:exec-29250b54122e",
+      "request_id": null,
+      "xray_trace_id": "1-6b17cdc4-5abb320c4d4fc8b07ba9e145",
+      "otel_trace_id": "6b17cdc45abb320c4d4fc8b07ba9e145"
+    },
+    "network": null,
+    "ai_telemetry": {
+      "provider": "aws.bedrock",
+      "model_id": "apac.amazon.nova-micro-v1:0",
+      "stop_reason": "end_turn",
+      "input_tokens": 24,
+      "output_tokens": 43,
+      "latency_ms": 481.0
+    },
+    "detail": {
+      "event_id": "18",
+      "previous_event_id": "17",
+      "type": "TaskStateExited",
+      "state_name": "FinalizeTrace",
+      "resource": "",
+      "resource_type": null
+    }
+  },
+  {
+    "plane": "cloudwatch",
+    "source": "sfn_vended_logs",
+    "resource_id": "arn:aws:states:ap-southeast-2:748862858542:stateMachine:orch-ai-workflow",
+    "resource_type": "aws:states:stateMachine",
+    "timestamp": "2026-12-08T09:28:42.609000+00:00",
+    "operation": "ExecutionSucceeded",
+    "status": "OK",
+    "duration_ms": null,
+    "trace_id": "6b17cdc45abb320c4d4fc8b07ba9e145",
+    "span_id": "da1489b758b17352",
+    "parent_span_id": "eb7552621ae92453",
+    "correlation_keys": {
+      "exec_id": "exec-29250b54122e",
+      "execution_arn": "arn:aws:states:ap-southeast-2:748862858542:execution:orch-ai-workflow:exec-29250b54122e",
+      "request_id": null,
+      "xray_trace_id": "1-6b17cdc4-5abb320c4d4fc8b07ba9e145",
+      "otel_trace_id": "6b17cdc45abb320c4d4fc8b07ba9e145"
+    },
+    "network": null,
+    "ai_telemetry": {
+      "provider": "aws.bedrock",
+      "model_id": "apac.amazon.nova-micro-v1:0",
+      "stop_reason": "end_turn",
+      "input_tokens": 24,
+      "output_tokens": 43,
+      "latency_ms": 481.0
+    },
+    "detail": {
+      "event_id": "19",
+      "previous_event_id": "18",
+      "type": "ExecutionSucceeded",
+      "state_name": null,
+      "resource": "",
+      "resource_type": null
+    }
+  },
+  {
+    "plane": "cloudwatch",
+    "source": "sfn_vended_logs",
+    "resource_id": "arn:aws:states:ap-southeast-2:748862858542:stateMachine:orch-ai-workflow",
+    "resource_type": "aws:states:stateMachine",
+    "timestamp": "2026-12-08T09:28:43.594000+00:00",
+    "operation": "ExecutionStarted",
+    "status": "OK",
+    "duration_ms": null,
+    "trace_id": null,
+    "span_id": null,
+    "parent_span_id": null,
+    "correlation_keys": {
+      "exec_id": "exec-4393355ea6cb",
+      "execution_arn": "arn:aws:states:ap-southeast-2:748862858542:execution:orch-ai-workflow:exec-4393355ea6cb",
+      "request_id": null,
+      "xray_trace_id": null,
+      "otel_trace_id": null
+    },
+    "network": null,
+    "ai_telemetry": null,
+    "detail": {
+      "event_id": "1",
+      "previous_event_id": "0",
+      "type": "ExecutionStarted",
+      "state_name": null,
+      "resource": "",
+      "resource_type": null
+    }
+  },
+  {
+    "plane": "cloudwatch",
+    "source": "sfn_vended_logs",
+    "resource_id": "arn:aws:states:ap-southeast-2:748862858542:stateMachine:orch-ai-workflow",
+    "resource_type": "aws:states:stateMachine",
+    "timestamp": "2026-12-08T09:28:43.619000+00:00",
+    "operation": "TaskStateEntered:PreparePrompt",
+    "status": "OK",
+    "duration_ms": null,
+    "trace_id": null,
+    "span_id": null,
+    "parent_span_id": null,
+    "correlation_keys": {
+      "exec_id": "exec-4393355ea6cb",
+      "execution_arn": "arn:aws:states:ap-southeast-2:748862858542:execution:orch-ai-workflow:exec-4393355ea6cb",
+      "request_id": null,
+      "xray_trace_id": null,
+      "otel_trace_id": null
+    },
+    "network": null,
+    "ai_telemetry": null,
+    "detail": {
+      "event_id": "2",
+      "previous_event_id": "0",
+      "type": "TaskStateEntered",
+      "state_name": "PreparePrompt",
+      "resource": "",
+      "resource_type": null
+    }
+  },
+  {
+    "plane": "cloudwatch",
+    "source": "sfn_vended_logs",
+    "resource_id": "arn:aws:states:ap-southeast-2:748862858542:stateMachine:orch-ai-workflow",
+    "resource_type": "aws:states:stateMachine",
+    "timestamp": "2026-12-08T09:28:43.619000+00:00",
+    "operation": "LambdaFunctionScheduled",
+    "status": "OK",
+    "duration_ms": null,
+    "trace_id": null,
+    "span_id": null,
+    "parent_span_id": null,
+    "correlation_keys": {
+      "exec_id": "exec-4393355ea6cb",
+      "execution_arn": "arn:aws:states:ap-southeast-2:748862858542:execution:orch-ai-workflow:exec-4393355ea6cb",
+      "request_id": null,
+      "xray_trace_id": null,
+      "otel_trace_id": null
+    },
+    "network": null,
+    "ai_telemetry": null,
+    "detail": {
+      "event_id": "3",
+      "previous_event_id": "2",
+      "type": "LambdaFunctionScheduled",
+      "state_name": null,
+      "resource": "arn:aws:lambda:ap-southeast-2:748862858542:function:orch-step1-prepare",
+      "resource_type": null
+    }
+  },
+  {
+    "plane": "cloudwatch",
+    "source": "sfn_vended_logs",
+    "resource_id": "arn:aws:states:ap-southeast-2:748862858542:stateMachine:orch-ai-workflow",
+    "resource_type": "aws:states:stateMachine",
+    "timestamp": "2026-12-08T09:28:43.674000+00:00",
+    "operation": "LambdaFunctionStarted",
+    "status": "OK",
+    "duration_ms": null,
+    "trace_id": null,
+    "span_id": null,
+    "parent_span_id": null,
+    "correlation_keys": {
+      "exec_id": "exec-4393355ea6cb",
+      "execution_arn": "arn:aws:states:ap-southeast-2:748862858542:execution:orch-ai-workflow:exec-4393355ea6cb",
+      "request_id": null,
+      "xray_trace_id": null,
+      "otel_trace_id": null
+    },
+    "network": null,
+    "ai_telemetry": null,
+    "detail": {
+      "event_id": "4",
+      "previous_event_id": "3",
+      "type": "LambdaFunctionStarted",
+      "state_name": null,
+      "resource": "",
+      "resource_type": null
+    }
+  },
+  {
+    "plane": "cloudwatch",
+    "source": "sfn_vended_logs",
+    "resource_id": "arn:aws:states:ap-southeast-2:748862858542:stateMachine:orch-ai-workflow",
+    "resource_type": "aws:states:stateMachine",
+    "timestamp": "2026-12-08T09:28:43.750000+00:00",
+    "operation": "LambdaFunctionSucceeded",
+    "status": "OK",
+    "duration_ms": null,
+    "trace_id": "6b17cdcb3c34e07313cc1f633dd3fa70",
+    "span_id": "0b18884151561ba5",
+    "parent_span_id": null,
+    "correlation_keys": {
+      "exec_id": "exec-4393355ea6cb",
+      "execution_arn": "arn:aws:states:ap-southeast-2:748862858542:execution:orch-ai-workflow:exec-4393355ea6cb",
+      "request_id": null,
+      "xray_trace_id": "1-6b17cdcb-3c34e07313cc1f633dd3fa70",
+      "otel_trace_id": "6b17cdcb3c34e07313cc1f633dd3fa70"
+    },
+    "network": null,
+    "ai_telemetry": null,
+    "detail": {
+      "event_id": "5",
+      "previous_event_id": "4",
+      "type": "LambdaFunctionSucceeded",
+      "state_name": null,
+      "resource": "",
+      "resource_type": null
+    }
+  },
+  {
+    "plane": "cloudwatch",
+    "source": "sfn_vended_logs",
+    "resource_id": "arn:aws:states:ap-southeast-2:748862858542:stateMachine:orch-ai-workflow",
+    "resource_type": "aws:states:stateMachine",
+    "timestamp": "2026-12-08T09:28:43.764000+00:00",
+    "operation": "TaskStateExited:PreparePrompt",
+    "status": "OK",
+    "duration_ms": null,
+    "trace_id": "6b17cdcb3c34e07313cc1f633dd3fa70",
+    "span_id": null,
+    "parent_span_id": null,
+    "correlation_keys": {
+      "exec_id": "exec-4393355ea6cb",
+      "execution_arn": "arn:aws:states:ap-southeast-2:748862858542:execution:orch-ai-workflow:exec-4393355ea6cb",
+      "request_id": null,
+      "xray_trace_id": "1-6b17cdcb-3c34e07313cc1f633dd3fa70",
+      "otel_trace_id": "6b17cdcb3c34e07313cc1f633dd3fa70"
+    },
+    "network": null,
+    "ai_telemetry": null,
+    "detail": {
+      "event_id": "6",
+      "previous_event_id": "5",
+      "type": "TaskStateExited",
+      "state_name": "PreparePrompt",
+      "resource": "",
+      "resource_type": null
+    }
+  },
+  {
+    "plane": "cloudwatch",
+    "source": "sfn_vended_logs",
+    "resource_id": "arn:aws:states:ap-southeast-2:748862858542:stateMachine:orch-ai-workflow",
+    "resource_type": "aws:states:stateMachine",
+    "timestamp": "2026-12-08T09:28:43.764000+00:00",
+    "operation": "TaskStateEntered:InvokeBedrock",
+    "status": "OK",
+    "duration_ms": null,
+    "trace_id": "6b17cdcb3c34e07313cc1f633dd3fa70",
+    "span_id": null,
+    "parent_span_id": null,
+    "correlation_keys": {
+      "exec_id": "exec-4393355ea6cb",
+      "execution_arn": "arn:aws:states:ap-southeast-2:748862858542:execution:orch-ai-workflow:exec-4393355ea6cb",
+      "request_id": null,
+      "xray_trace_id": "1-6b17cdcb-3c34e07313cc1f633dd3fa70",
+      "otel_trace_id": "6b17cdcb3c34e07313cc1f633dd3fa70"
+    },
+    "network": null,
+    "ai_telemetry": null,
+    "detail": {
+      "event_id": "7",
+      "previous_event_id": "6",
+      "type": "TaskStateEntered",
+      "state_name": "InvokeBedrock",
+      "resource": "",
+      "resource_type": null
+    }
+  },
+  {
+    "plane": "cloudwatch",
+    "source": "sfn_vended_logs",
+    "resource_id": "arn:aws:states:ap-southeast-2:748862858542:stateMachine:orch-ai-workflow",
+    "resource_type": "aws:states:stateMachine",
+    "timestamp": "2026-12-08T09:28:43.764000+00:00",
+    "operation": "TaskScheduled",
+    "status": "OK",
+    "duration_ms": null,
+    "trace_id": null,
+    "span_id": null,
+    "parent_span_id": null,
+    "correlation_keys": {
+      "exec_id": "exec-4393355ea6cb",
+      "execution_arn": "arn:aws:states:ap-southeast-2:748862858542:execution:orch-ai-workflow:exec-4393355ea6cb",
+      "request_id": null,
+      "xray_trace_id": null,
+      "otel_trace_id": null
+    },
+    "network": null,
+    "ai_telemetry": null,
+    "detail": {
+      "event_id": "8",
+      "previous_event_id": "7",
+      "type": "TaskScheduled",
+      "state_name": null,
+      "resource": "converse",
+      "resource_type": null
+    }
+  },
+  {
+    "plane": "cloudwatch",
+    "source": "sfn_vended_logs",
+    "resource_id": "arn:aws:states:ap-southeast-2:748862858542:stateMachine:orch-ai-workflow",
+    "resource_type": "aws:states:stateMachine",
+    "timestamp": "2026-12-08T09:28:43.826000+00:00",
+    "operation": "TaskStarted",
+    "status": "OK",
+    "duration_ms": null,
+    "trace_id": null,
+    "span_id": null,
+    "parent_span_id": null,
+    "correlation_keys": {
+      "exec_id": "exec-4393355ea6cb",
+      "execution_arn": "arn:aws:states:ap-southeast-2:748862858542:execution:orch-ai-workflow:exec-4393355ea6cb",
+      "request_id": null,
+      "xray_trace_id": null,
+      "otel_trace_id": null
+    },
+    "network": null,
+    "ai_telemetry": null,
+    "detail": {
+      "event_id": "9",
+      "previous_event_id": "8",
+      "type": "TaskStarted",
+      "state_name": null,
+      "resource": "converse",
+      "resource_type": null
+    }
+  },
+  {
+    "plane": "cloudwatch",
+    "source": "sfn_vended_logs",
+    "resource_id": "arn:aws:states:ap-southeast-2:748862858542:stateMachine:orch-ai-workflow",
+    "resource_type": "aws:states:stateMachine",
+    "timestamp": "2026-12-08T09:28:44.475000+00:00",
+    "operation": "TaskSucceeded",
+    "status": "OK",
+    "duration_ms": null,
+    "trace_id": null,
+    "span_id": null,
+    "parent_span_id": null,
+    "correlation_keys": {
+      "exec_id": "exec-4393355ea6cb",
+      "execution_arn": "arn:aws:states:ap-southeast-2:748862858542:execution:orch-ai-workflow:exec-4393355ea6cb",
+      "request_id": null,
+      "xray_trace_id": null,
+      "otel_trace_id": null
+    },
+    "network": null,
+    "ai_telemetry": null,
+    "detail": {
+      "event_id": "10",
+      "previous_event_id": "9",
+      "type": "TaskSucceeded",
+      "state_name": null,
+      "resource": "converse",
+      "resource_type": null
+    }
+  },
+  {
+    "plane": "cloudwatch",
+    "source": "sfn_vended_logs",
+    "resource_id": "arn:aws:states:ap-southeast-2:748862858542:stateMachine:orch-ai-workflow",
+    "resource_type": "aws:states:stateMachine",
+    "timestamp": "2026-12-08T09:28:44.490000+00:00",
+    "operation": "TaskStateExited:InvokeBedrock",
+    "status": "OK",
+    "duration_ms": null,
+    "trace_id": "6b17cdcb3c34e07313cc1f633dd3fa70",
+    "span_id": null,
+    "parent_span_id": null,
+    "correlation_keys": {
+      "exec_id": "exec-4393355ea6cb",
+      "execution_arn": "arn:aws:states:ap-southeast-2:748862858542:execution:orch-ai-workflow:exec-4393355ea6cb",
+      "request_id": null,
+      "xray_trace_id": "1-6b17cdcb-3c34e07313cc1f633dd3fa70",
+      "otel_trace_id": "6b17cdcb3c34e07313cc1f633dd3fa70"
+    },
+    "network": null,
+    "ai_telemetry": {
+      "provider": "aws.bedrock",
+      "model_id": null,
+      "stop_reason": "end_turn",
+      "input_tokens": 20,
+      "output_tokens": 37,
+      "latency_ms": 623
+    },
+    "detail": {
+      "event_id": "11",
+      "previous_event_id": "10",
+      "type": "TaskStateExited",
+      "state_name": "InvokeBedrock",
+      "resource": "",
+      "resource_type": null
+    }
+  },
+  {
+    "plane": "cloudwatch",
+    "source": "sfn_vended_logs",
+    "resource_id": "arn:aws:states:ap-southeast-2:748862858542:stateMachine:orch-ai-workflow",
+    "resource_type": "aws:states:stateMachine",
+    "timestamp": "2026-12-08T09:28:44.490000+00:00",
+    "operation": "ChoiceStateEntered:EvaluateOutcome",
+    "status": "OK",
+    "duration_ms": null,
+    "trace_id": "6b17cdcb3c34e07313cc1f633dd3fa70",
+    "span_id": null,
+    "parent_span_id": null,
+    "correlation_keys": {
+      "exec_id": "exec-4393355ea6cb",
+      "execution_arn": "arn:aws:states:ap-southeast-2:748862858542:execution:orch-ai-workflow:exec-4393355ea6cb",
+      "request_id": null,
+      "xray_trace_id": "1-6b17cdcb-3c34e07313cc1f633dd3fa70",
+      "otel_trace_id": "6b17cdcb3c34e07313cc1f633dd3fa70"
+    },
+    "network": null,
+    "ai_telemetry": {
+      "provider": "aws.bedrock",
+      "model_id": null,
+      "stop_reason": "end_turn",
+      "input_tokens": 20,
+      "output_tokens": 37,
+      "latency_ms": 623
+    },
+    "detail": {
+      "event_id": "12",
+      "previous_event_id": "11",
+      "type": "ChoiceStateEntered",
+      "state_name": "EvaluateOutcome",
+      "resource": "",
+      "resource_type": null
+    }
+  },
+  {
+    "plane": "cloudwatch",
+    "source": "sfn_vended_logs",
+    "resource_id": "arn:aws:states:ap-southeast-2:748862858542:stateMachine:orch-ai-workflow",
+    "resource_type": "aws:states:stateMachine",
+    "timestamp": "2026-12-08T09:28:44.490000+00:00",
+    "operation": "ChoiceStateExited:EvaluateOutcome",
+    "status": "OK",
+    "duration_ms": null,
+    "trace_id": "6b17cdcb3c34e07313cc1f633dd3fa70",
+    "span_id": null,
+    "parent_span_id": null,
+    "correlation_keys": {
+      "exec_id": "exec-4393355ea6cb",
+      "execution_arn": "arn:aws:states:ap-southeast-2:748862858542:execution:orch-ai-workflow:exec-4393355ea6cb",
+      "request_id": null,
+      "xray_trace_id": "1-6b17cdcb-3c34e07313cc1f633dd3fa70",
+      "otel_trace_id": "6b17cdcb3c34e07313cc1f633dd3fa70"
+    },
+    "network": null,
+    "ai_telemetry": {
+      "provider": "aws.bedrock",
+      "model_id": null,
+      "stop_reason": "end_turn",
+      "input_tokens": 20,
+      "output_tokens": 37,
+      "latency_ms": 623
+    },
+    "detail": {
+      "event_id": "13",
+      "previous_event_id": "12",
+      "type": "ChoiceStateExited",
+      "state_name": "EvaluateOutcome",
+      "resource": "",
+      "resource_type": null
+    }
+  },
+  {
+    "plane": "cloudwatch",
+    "source": "sfn_vended_logs",
+    "resource_id": "arn:aws:states:ap-southeast-2:748862858542:stateMachine:orch-ai-workflow",
+    "resource_type": "aws:states:stateMachine",
+    "timestamp": "2026-12-08T09:28:44.490000+00:00",
+    "operation": "TaskStateEntered:FinalizeTrace",
+    "status": "OK",
+    "duration_ms": null,
+    "trace_id": "6b17cdcb3c34e07313cc1f633dd3fa70",
+    "span_id": null,
+    "parent_span_id": null,
+    "correlation_keys": {
+      "exec_id": "exec-4393355ea6cb",
+      "execution_arn": "arn:aws:states:ap-southeast-2:748862858542:execution:orch-ai-workflow:exec-4393355ea6cb",
+      "request_id": null,
+      "xray_trace_id": "1-6b17cdcb-3c34e07313cc1f633dd3fa70",
+      "otel_trace_id": "6b17cdcb3c34e07313cc1f633dd3fa70"
+    },
+    "network": null,
+    "ai_telemetry": {
+      "provider": "aws.bedrock",
+      "model_id": null,
+      "stop_reason": "end_turn",
+      "input_tokens": 20,
+      "output_tokens": 37,
+      "latency_ms": 623
+    },
+    "detail": {
+      "event_id": "14",
+      "previous_event_id": "13",
+      "type": "TaskStateEntered",
+      "state_name": "FinalizeTrace",
+      "resource": "",
+      "resource_type": null
+    }
+  },
+  {
+    "plane": "cloudwatch",
+    "source": "sfn_vended_logs",
+    "resource_id": "arn:aws:states:ap-southeast-2:748862858542:stateMachine:orch-ai-workflow",
+    "resource_type": "aws:states:stateMachine",
+    "timestamp": "2026-12-08T09:28:44.490000+00:00",
+    "operation": "LambdaFunctionScheduled",
+    "status": "OK",
+    "duration_ms": null,
+    "trace_id": "6b17cdcb3c34e07313cc1f633dd3fa70",
+    "span_id": null,
+    "parent_span_id": null,
+    "correlation_keys": {
+      "exec_id": "exec-4393355ea6cb",
+      "execution_arn": "arn:aws:states:ap-southeast-2:748862858542:execution:orch-ai-workflow:exec-4393355ea6cb",
+      "request_id": null,
+      "xray_trace_id": "1-6b17cdcb-3c34e07313cc1f633dd3fa70",
+      "otel_trace_id": "6b17cdcb3c34e07313cc1f633dd3fa70"
+    },
+    "network": null,
+    "ai_telemetry": {
+      "provider": "aws.bedrock",
+      "model_id": null,
+      "stop_reason": "end_turn",
+      "input_tokens": 20,
+      "output_tokens": 37,
+      "latency_ms": 623
+    },
+    "detail": {
+      "event_id": "15",
+      "previous_event_id": "14",
+      "type": "LambdaFunctionScheduled",
+      "state_name": null,
+      "resource": "arn:aws:lambda:ap-southeast-2:748862858542:function:orch-step3-finalize",
+      "resource_type": null
+    }
+  },
+  {
+    "plane": "cloudwatch",
+    "source": "sfn_vended_logs",
+    "resource_id": "arn:aws:states:ap-southeast-2:748862858542:stateMachine:orch-ai-workflow",
+    "resource_type": "aws:states:stateMachine",
+    "timestamp": "2026-12-08T09:28:44.570000+00:00",
+    "operation": "LambdaFunctionStarted",
+    "status": "OK",
+    "duration_ms": null,
+    "trace_id": null,
+    "span_id": null,
+    "parent_span_id": null,
+    "correlation_keys": {
+      "exec_id": "exec-4393355ea6cb",
+      "execution_arn": "arn:aws:states:ap-southeast-2:748862858542:execution:orch-ai-workflow:exec-4393355ea6cb",
+      "request_id": null,
+      "xray_trace_id": null,
+      "otel_trace_id": null
+    },
+    "network": null,
+    "ai_telemetry": null,
+    "detail": {
+      "event_id": "16",
+      "previous_event_id": "15",
+      "type": "LambdaFunctionStarted",
+      "state_name": null,
+      "resource": "",
+      "resource_type": null
+    }
+  },
+  {
+    "plane": "cloudwatch",
+    "source": "sfn_vended_logs",
+    "resource_id": "arn:aws:states:ap-southeast-2:748862858542:stateMachine:orch-ai-workflow",
+    "resource_type": "aws:states:stateMachine",
+    "timestamp": "2026-12-08T09:28:44.639000+00:00",
+    "operation": "LambdaFunctionSucceeded",
+    "status": "OK",
+    "duration_ms": null,
+    "trace_id": "6b17cdcb3c34e07313cc1f633dd3fa70",
+    "span_id": "97b357dcc93dbd8f",
+    "parent_span_id": "0b18884151561ba5",
+    "correlation_keys": {
+      "exec_id": "exec-4393355ea6cb",
+      "execution_arn": "arn:aws:states:ap-southeast-2:748862858542:execution:orch-ai-workflow:exec-4393355ea6cb",
+      "request_id": null,
+      "xray_trace_id": "1-6b17cdcb-3c34e07313cc1f633dd3fa70",
+      "otel_trace_id": "6b17cdcb3c34e07313cc1f633dd3fa70"
+    },
+    "network": null,
+    "ai_telemetry": {
+      "provider": "aws.bedrock",
+      "model_id": "apac.amazon.nova-micro-v1:0",
+      "stop_reason": "end_turn",
+      "input_tokens": 20,
+      "output_tokens": 37,
+      "latency_ms": 623.0
+    },
+    "detail": {
+      "event_id": "17",
+      "previous_event_id": "16",
+      "type": "LambdaFunctionSucceeded",
+      "state_name": null,
+      "resource": "",
+      "resource_type": null
+    }
+  },
+  {
+    "plane": "cloudwatch",
+    "source": "sfn_vended_logs",
+    "resource_id": "arn:aws:states:ap-southeast-2:748862858542:stateMachine:orch-ai-workflow",
+    "resource_type": "aws:states:stateMachine",
+    "timestamp": "2026-12-08T09:28:44.655000+00:00",
+    "operation": "TaskStateExited:FinalizeTrace",
+    "status": "OK",
+    "duration_ms": null,
+    "trace_id": "6b17cdcb3c34e07313cc1f633dd3fa70",
+    "span_id": "97b357dcc93dbd8f",
+    "parent_span_id": "0b18884151561ba5",
+    "correlation_keys": {
+      "exec_id": "exec-4393355ea6cb",
+      "execution_arn": "arn:aws:states:ap-southeast-2:748862858542:execution:orch-ai-workflow:exec-4393355ea6cb",
+      "request_id": null,
+      "xray_trace_id": "1-6b17cdcb-3c34e07313cc1f633dd3fa70",
+      "otel_trace_id": "6b17cdcb3c34e07313cc1f633dd3fa70"
+    },
+    "network": null,
+    "ai_telemetry": {
+      "provider": "aws.bedrock",
+      "model_id": "apac.amazon.nova-micro-v1:0",
+      "stop_reason": "end_turn",
+      "input_tokens": 20,
+      "output_tokens": 37,
+      "latency_ms": 623.0
+    },
+    "detail": {
+      "event_id": "18",
+      "previous_event_id": "17",
+      "type": "TaskStateExited",
+      "state_name": "FinalizeTrace",
+      "resource": "",
+      "resource_type": null
+    }
+  },
+  {
+    "plane": "cloudwatch",
+    "source": "sfn_vended_logs",
+    "resource_id": "arn:aws:states:ap-southeast-2:748862858542:stateMachine:orch-ai-workflow",
+    "resource_type": "aws:states:stateMachine",
+    "timestamp": "2026-12-08T09:28:44.689000+00:00",
+    "operation": "ExecutionSucceeded",
+    "status": "OK",
+    "duration_ms": null,
+    "trace_id": "6b17cdcb3c34e07313cc1f633dd3fa70",
+    "span_id": "97b357dcc93dbd8f",
+    "parent_span_id": "0b18884151561ba5",
+    "correlation_keys": {
+      "exec_id": "exec-4393355ea6cb",
+      "execution_arn": "arn:aws:states:ap-southeast-2:748862858542:execution:orch-ai-workflow:exec-4393355ea6cb",
+      "request_id": null,
+      "xray_trace_id": "1-6b17cdcb-3c34e07313cc1f633dd3fa70",
+      "otel_trace_id": "6b17cdcb3c34e07313cc1f633dd3fa70"
+    },
+    "network": null,
+    "ai_telemetry": {
+      "provider": "aws.bedrock",
+      "model_id": "apac.amazon.nova-micro-v1:0",
+      "stop_reason": "end_turn",
+      "input_tokens": 20,
+      "output_tokens": 37,
+      "latency_ms": 623.0
+    },
+    "detail": {
+      "event_id": "19",
+      "previous_event_id": "18",
+      "type": "ExecutionSucceeded",
+      "state_name": null,
+      "resource": "",
+      "resource_type": null
+    }
+  },
+  {
+    "plane": "cloudwatch",
+    "source": "sfn_vended_logs",
+    "resource_id": "arn:aws:states:ap-southeast-2:748862858542:stateMachine:orch-plain-health-workflow",
+    "resource_type": "aws:states:stateMachine",
+    "timestamp": "2026-12-08T09:28:46.281000+00:00",
+    "operation": "ExecutionStarted",
+    "status": "OK",
+    "duration_ms": null,
+    "trace_id": null,
+    "span_id": null,
+    "parent_span_id": null,
+    "correlation_keys": {
+      "exec_id": "9ba38e71-502a-4546-879e-e64b684f6a65",
+      "execution_arn": "arn:aws:states:ap-southeast-2:748862858542:execution:orch-plain-health-workflow:9ba38e71-502a-4546-879e-e64b684f6a65",
+      "request_id": null,
+      "xray_trace_id": null,
+      "otel_trace_id": null
+    },
+    "network": null,
+    "ai_telemetry": null,
+    "detail": {
+      "event_id": "1",
+      "previous_event_id": "0",
+      "type": "ExecutionStarted",
+      "state_name": null,
+      "resource": "",
+      "resource_type": null
+    }
+  },
+  {
+    "plane": "cloudwatch",
+    "source": "sfn_vended_logs",
+    "resource_id": "arn:aws:states:ap-southeast-2:748862858542:stateMachine:orch-plain-health-workflow",
+    "resource_type": "aws:states:stateMachine",
+    "timestamp": "2026-12-08T09:28:46.351000+00:00",
+    "operation": "PassStateEntered:HealthCheck",
+    "status": "OK",
+    "duration_ms": null,
+    "trace_id": null,
+    "span_id": null,
+    "parent_span_id": null,
+    "correlation_keys": {
+      "exec_id": "9ba38e71-502a-4546-879e-e64b684f6a65",
+      "execution_arn": "arn:aws:states:ap-southeast-2:748862858542:execution:orch-plain-health-workflow:9ba38e71-502a-4546-879e-e64b684f6a65",
+      "request_id": null,
+      "xray_trace_id": null,
+      "otel_trace_id": null
+    },
+    "network": null,
+    "ai_telemetry": null,
+    "detail": {
+      "event_id": "2",
+      "previous_event_id": "0",
+      "type": "PassStateEntered",
+      "state_name": "HealthCheck",
+      "resource": "",
+      "resource_type": null
+    }
+  },
+  {
+    "plane": "cloudwatch",
+    "source": "sfn_vended_logs",
+    "resource_id": "arn:aws:states:ap-southeast-2:748862858542:stateMachine:orch-plain-health-workflow",
+    "resource_type": "aws:states:stateMachine",
+    "timestamp": "2026-12-08T09:28:46.351000+00:00",
+    "operation": "PassStateExited:HealthCheck",
+    "status": "OK",
+    "duration_ms": null,
+    "trace_id": null,
+    "span_id": null,
+    "parent_span_id": null,
+    "correlation_keys": {
+      "exec_id": "9ba38e71-502a-4546-879e-e64b684f6a65",
+      "execution_arn": "arn:aws:states:ap-southeast-2:748862858542:execution:orch-plain-health-workflow:9ba38e71-502a-4546-879e-e64b684f6a65",
+      "request_id": null,
+      "xray_trace_id": null,
+      "otel_trace_id": null
+    },
+    "network": null,
+    "ai_telemetry": null,
+    "detail": {
+      "event_id": "3",
+      "previous_event_id": "2",
+      "type": "PassStateExited",
+      "state_name": "HealthCheck",
+      "resource": "",
+      "resource_type": null
+    }
+  },
+  {
+    "plane": "cloudwatch",
+    "source": "sfn_vended_logs",
+    "resource_id": "arn:aws:states:ap-southeast-2:748862858542:stateMachine:orch-plain-health-workflow",
+    "resource_type": "aws:states:stateMachine",
+    "timestamp": "2026-12-08T09:28:46.351000+00:00",
+    "operation": "SucceedStateEntered:Healthy",
+    "status": "OK",
+    "duration_ms": null,
+    "trace_id": null,
+    "span_id": null,
+    "parent_span_id": null,
+    "correlation_keys": {
+      "exec_id": "9ba38e71-502a-4546-879e-e64b684f6a65",
+      "execution_arn": "arn:aws:states:ap-southeast-2:748862858542:execution:orch-plain-health-workflow:9ba38e71-502a-4546-879e-e64b684f6a65",
+      "request_id": null,
+      "xray_trace_id": null,
+      "otel_trace_id": null
+    },
+    "network": null,
+    "ai_telemetry": null,
+    "detail": {
+      "event_id": "4",
+      "previous_event_id": "3",
+      "type": "SucceedStateEntered",
+      "state_name": "Healthy",
+      "resource": "",
+      "resource_type": null
+    }
+  },
+  {
+    "plane": "cloudwatch",
+    "source": "sfn_vended_logs",
+    "resource_id": "arn:aws:states:ap-southeast-2:748862858542:stateMachine:orch-plain-health-workflow",
+    "resource_type": "aws:states:stateMachine",
+    "timestamp": "2026-12-08T09:28:46.351000+00:00",
+    "operation": "SucceedStateExited:Healthy",
+    "status": "OK",
+    "duration_ms": null,
+    "trace_id": null,
+    "span_id": null,
+    "parent_span_id": null,
+    "correlation_keys": {
+      "exec_id": "9ba38e71-502a-4546-879e-e64b684f6a65",
+      "execution_arn": "arn:aws:states:ap-southeast-2:748862858542:execution:orch-plain-health-workflow:9ba38e71-502a-4546-879e-e64b684f6a65",
+      "request_id": null,
+      "xray_trace_id": null,
+      "otel_trace_id": null
+    },
+    "network": null,
+    "ai_telemetry": null,
+    "detail": {
+      "event_id": "5",
+      "previous_event_id": "4",
+      "type": "SucceedStateExited",
+      "state_name": "Healthy",
+      "resource": "",
+      "resource_type": null
+    }
+  },
+  {
+    "plane": "cloudwatch",
+    "source": "sfn_vended_logs",
+    "resource_id": "arn:aws:states:ap-southeast-2:748862858542:stateMachine:orch-plain-health-workflow",
+    "resource_type": "aws:states:stateMachine",
+    "timestamp": "2026-12-08T09:28:46.424000+00:00",
+    "operation": "ExecutionSucceeded",
+    "status": "OK",
+    "duration_ms": null,
+    "trace_id": null,
+    "span_id": null,
+    "parent_span_id": null,
+    "correlation_keys": {
+      "exec_id": "9ba38e71-502a-4546-879e-e64b684f6a65",
+      "execution_arn": "arn:aws:states:ap-southeast-2:748862858542:execution:orch-plain-health-workflow:9ba38e71-502a-4546-879e-e64b684f6a65",
+      "request_id": null,
+      "xray_trace_id": null,
+      "otel_trace_id": null
+    },
+    "network": null,
+    "ai_telemetry": null,
+    "detail": {
+      "event_id": "6",
+      "previous_event_id": "5",
+      "type": "ExecutionSucceeded",
+      "state_name": null,
+      "resource": "",
+      "resource_type": null
+    }
+  },
+  {
+    "plane": "cloudwatch",
+    "source": "lambda_logs",
+    "resource_id": "orch-api-trigger",
+    "resource_type": "aws:lambda:function",
+    "timestamp": "2026-12-08T09:28:36.880000+00:00",
+    "operation": "LOG",
+    "status": "OK",
+    "duration_ms": null,
+    "trace_id": null,
+    "span_id": null,
+    "parent_span_id": null,
+    "correlation_keys": {
+      "exec_id": null,
+      "execution_arn": null,
+      "request_id": null,
+      "xray_trace_id": null,
+      "otel_trace_id": null
+    },
+    "network": null,
+    "ai_telemetry": null,
+    "detail": {
+      "log_stream": "2026/12/08/[$LATEST]2315cb9c9ad4451aaf8b12252bd9d945",
+      "message": "INIT_START Runtime Version: python:3.12.mainlinev2.v86\tRuntime Version ARN: arn:aws:lambda:ap-southeast-2::runtime:9d15a516fef11563a8c452bd8d3fe5a5a120b73013e74783e925235557467534"
+    }
+  },
+  {
+    "plane": "cloudwatch",
+    "source": "lambda_logs",
+    "resource_id": "orch-api-trigger",
+    "resource_type": "aws:lambda:function",
+    "timestamp": "2026-12-08T09:28:37.135000+00:00",
+    "operation": "START",
+    "status": "OK",
+    "duration_ms": null,
+    "trace_id": null,
+    "span_id": null,
+    "parent_span_id": null,
+    "correlation_keys": {
+      "exec_id": null,
+      "execution_arn": null,
+      "request_id": "48845370-f518-42f4-a0d4-fb10ca0dcb86",
+      "xray_trace_id": null,
+      "otel_trace_id": null
+    },
+    "network": null,
+    "ai_telemetry": null,
+    "detail": {
+      "log_stream": "2026/12/08/[$LATEST]2315cb9c9ad4451aaf8b12252bd9d945",
+      "message": "START RequestId: 48845370-f518-42f4-a0d4-fb10ca0dcb86 Version: $LATEST"
+    }
+  },
+  {
+    "plane": "cloudwatch",
+    "source": "lambda_logs",
+    "resource_id": "orch-api-trigger",
+    "resource_type": "aws:lambda:function",
+    "timestamp": "2026-12-08T09:28:38.217000+00:00",
+    "operation": "api_trigger_started",
+    "status": "OK",
+    "duration_ms": null,
+    "trace_id": "6b17cdc45abb320c4d4fc8b07ba9e145",
+    "span_id": null,
+    "parent_span_id": null,
+    "correlation_keys": {
+      "exec_id": "exec-29250b54122e",
+      "execution_arn": "arn:aws:states:ap-southeast-2:748862858542:execution:orch-ai-workflow:exec-29250b54122e",
+      "request_id": "ID0W0hfyywMEKDQ=",
+      "xray_trace_id": "1-6b17cdc4-5abb320c4d4fc8b07ba9e145",
+      "otel_trace_id": "6b17cdc45abb320c4d4fc8b07ba9e145"
+    },
+    "network": null,
+    "ai_telemetry": null,
+    "detail": {
+      "log_stream": "2026/12/08/[$LATEST]2315cb9c9ad4451aaf8b12252bd9d945",
+      "event": "api_trigger_started",
+      "exec_id": "exec-29250b54122e",
+      "execution_arn": "arn:aws:states:ap-southeast-2:748862858542:execution:orch-ai-workflow:exec-29250b54122e",
+      "state_machine_arn": "arn:aws:states:ap-southeast-2:748862858542:stateMachine:orch-ai-workflow",
+      "request_id": "ID0W0hfyywMEKDQ=",
+      "xray_trace_id": "Root=1-6b17cdc4-5abb320c4d4fc8b07ba9e145;Parent=605d80a44dd584a7;Sampled=1;Lineage=1:bc90c870:0"
+    }
+  },
+  {
+    "plane": "cloudwatch",
+    "source": "lambda_logs",
+    "resource_id": "orch-api-trigger",
+    "resource_type": "aws:lambda:function",
+    "timestamp": "2026-12-08T09:28:38.219000+00:00",
+    "operation": "END",
+    "status": "OK",
+    "duration_ms": null,
+    "trace_id": null,
+    "span_id": null,
+    "parent_span_id": null,
+    "correlation_keys": {
+      "exec_id": null,
+      "execution_arn": null,
+      "request_id": "48845370-f518-42f4-a0d4-fb10ca0dcb86",
+      "xray_trace_id": null,
+      "otel_trace_id": null
+    },
+    "network": null,
+    "ai_telemetry": null,
+    "detail": {
+      "log_stream": "2026/12/08/[$LATEST]2315cb9c9ad4451aaf8b12252bd9d945",
+      "message": "END RequestId: 48845370-f518-42f4-a0d4-fb10ca0dcb86"
+    }
+  },
+  {
+    "plane": "cloudwatch",
+    "source": "lambda_logs",
+    "resource_id": "orch-api-trigger",
+    "resource_type": "aws:lambda:function",
+    "timestamp": "2026-12-08T09:28:38.219000+00:00",
+    "operation": "REPORT",
+    "status": "OK",
+    "duration_ms": 1083.56,
+    "trace_id": "6b17cdc45abb320c4d4fc8b07ba9e145",
+    "span_id": "605d80a44dd584a7",
+    "parent_span_id": null,
+    "correlation_keys": {
+      "exec_id": null,
+      "execution_arn": null,
+      "request_id": "48845370-f518-42f4-a0d4-fb10ca0dcb86",
+      "xray_trace_id": "1-6b17cdc4-5abb320c4d4fc8b07ba9e145",
+      "otel_trace_id": "6b17cdc45abb320c4d4fc8b07ba9e145"
+    },
+    "network": null,
+    "ai_telemetry": null,
+    "detail": {
+      "billed_duration_ms": 1336.0,
+      "memory_size_mb": 256,
+      "max_memory_used_mb": 87,
+      "init_duration_ms": 251.52,
+      "sampled": "true",
+      "log_stream": "2026/12/08/[$LATEST]2315cb9c9ad4451aaf8b12252bd9d945"
+    }
+  },
+  {
+    "plane": "cloudwatch",
+    "source": "lambda_logs",
+    "resource_id": "orch-api-trigger",
+    "resource_type": "aws:lambda:function",
+    "timestamp": "2026-12-08T09:28:43.576000+00:00",
+    "operation": "START",
+    "status": "OK",
+    "duration_ms": null,
+    "trace_id": null,
+    "span_id": null,
+    "parent_span_id": null,
+    "correlation_keys": {
+      "exec_id": null,
+      "execution_arn": null,
+      "request_id": "b5988112-b8fd-496e-87a5-7c741b2f1aa3",
+      "xray_trace_id": null,
+      "otel_trace_id": null
+    },
+    "network": null,
+    "ai_telemetry": null,
+    "detail": {
+      "log_stream": "2026/12/08/[$LATEST]2315cb9c9ad4451aaf8b12252bd9d945",
+      "message": "START RequestId: b5988112-b8fd-496e-87a5-7c741b2f1aa3 Version: $LATEST"
+    }
+  },
+  {
+    "plane": "cloudwatch",
+    "source": "lambda_logs",
+    "resource_id": "orch-api-trigger",
+    "resource_type": "aws:lambda:function",
+    "timestamp": "2026-12-08T09:28:43.608000+00:00",
+    "operation": "api_trigger_started",
+    "status": "OK",
+    "duration_ms": null,
+    "trace_id": "6b17cdcb3c34e07313cc1f633dd3fa70",
+    "span_id": null,
+    "parent_span_id": null,
+    "correlation_keys": {
+      "exec_id": "exec-4393355ea6cb",
+      "execution_arn": "arn:aws:states:ap-southeast-2:748862858542:execution:orch-ai-workflow:exec-4393355ea6cb",
+      "request_id": "ID0X4iuTSwMEJFw=",
+      "xray_trace_id": "1-6b17cdcb-3c34e07313cc1f633dd3fa70",
+      "otel_trace_id": "6b17cdcb3c34e07313cc1f633dd3fa70"
+    },
+    "network": null,
+    "ai_telemetry": null,
+    "detail": {
+      "log_stream": "2026/12/08/[$LATEST]2315cb9c9ad4451aaf8b12252bd9d945",
+      "event": "api_trigger_started",
+      "exec_id": "exec-4393355ea6cb",
+      "execution_arn": "arn:aws:states:ap-southeast-2:748862858542:execution:orch-ai-workflow:exec-4393355ea6cb",
+      "state_machine_arn": "arn:aws:states:ap-southeast-2:748862858542:stateMachine:orch-ai-workflow",
+      "request_id": "ID0X4iuTSwMEJFw=",
+      "xray_trace_id": "Root=1-6b17cdcb-3c34e07313cc1f633dd3fa70;Parent=45195d2825f44c71;Sampled=1;Lineage=1:bc90c870:0"
+    }
+  },
+  {
+    "plane": "cloudwatch",
+    "source": "lambda_logs",
+    "resource_id": "orch-api-trigger",
+    "resource_type": "aws:lambda:function",
+    "timestamp": "2026-12-08T09:28:43.610000+00:00",
+    "operation": "END",
+    "status": "OK",
+    "duration_ms": null,
+    "trace_id": null,
+    "span_id": null,
+    "parent_span_id": null,
+    "correlation_keys": {
+      "exec_id": null,
+      "execution_arn": null,
+      "request_id": "b5988112-b8fd-496e-87a5-7c741b2f1aa3",
+      "xray_trace_id": null,
+      "otel_trace_id": null
+    },
+    "network": null,
+    "ai_telemetry": null,
+    "detail": {
+      "log_stream": "2026/12/08/[$LATEST]2315cb9c9ad4451aaf8b12252bd9d945",
+      "message": "END RequestId: b5988112-b8fd-496e-87a5-7c741b2f1aa3"
+    }
+  },
+  {
+    "plane": "cloudwatch",
+    "source": "lambda_logs",
+    "resource_id": "orch-api-trigger",
+    "resource_type": "aws:lambda:function",
+    "timestamp": "2026-12-08T09:28:43.610000+00:00",
+    "operation": "REPORT",
+    "status": "OK",
+    "duration_ms": 33.61,
+    "trace_id": "6b17cdcb3c34e07313cc1f633dd3fa70",
+    "span_id": "45195d2825f44c71",
+    "parent_span_id": null,
+    "correlation_keys": {
+      "exec_id": null,
+      "execution_arn": null,
+      "request_id": "b5988112-b8fd-496e-87a5-7c741b2f1aa3",
+      "xray_trace_id": "1-6b17cdcb-3c34e07313cc1f633dd3fa70",
+      "otel_trace_id": "6b17cdcb3c34e07313cc1f633dd3fa70"
+    },
+    "network": null,
+    "ai_telemetry": null,
+    "detail": {
+      "billed_duration_ms": 34.0,
+      "memory_size_mb": 256,
+      "max_memory_used_mb": 87,
+      "init_duration_ms": null,
+      "sampled": "true",
+      "log_stream": "2026/12/08/[$LATEST]2315cb9c9ad4451aaf8b12252bd9d945"
+    }
+  },
+  {
+    "plane": "cloudwatch",
+    "source": "lambda_logs",
+    "resource_id": "orch-step1-prepare",
+    "resource_type": "aws:lambda:function",
+    "timestamp": "2026-12-08T09:28:38.463000+00:00",
+    "operation": "LOG",
+    "status": "OK",
+    "duration_ms": null,
+    "trace_id": null,
+    "span_id": null,
+    "parent_span_id": null,
+    "correlation_keys": {
+      "exec_id": null,
+      "execution_arn": null,
+      "request_id": null,
+      "xray_trace_id": null,
+      "otel_trace_id": null
+    },
+    "network": null,
+    "ai_telemetry": null,
+    "detail": {
+      "log_stream": "2026/12/08/[$LATEST]48987a345e9a4130ad3e6ee0a251afa1",
+      "message": "INIT_START Runtime Version: python:3.12.mainlinev2.v86\tRuntime Version ARN: arn:aws:lambda:ap-southeast-2::runtime:9d15a516fef11563a8c452bd8d3fe5a5a120b73013e74783e925235557467534"
+    }
+  },
+  {
+    "plane": "cloudwatch",
+    "source": "lambda_logs",
+    "resource_id": "orch-step1-prepare",
+    "resource_type": "aws:lambda:function",
+    "timestamp": "2026-12-08T09:28:38.707000+00:00",
+    "operation": "START",
+    "status": "OK",
+    "duration_ms": null,
+    "trace_id": null,
+    "span_id": null,
+    "parent_span_id": null,
+    "correlation_keys": {
+      "exec_id": null,
+      "execution_arn": null,
+      "request_id": "b852a256-dcf4-462b-b70b-0fccc55c8adc",
+      "xray_trace_id": null,
+      "otel_trace_id": null
+    },
+    "network": null,
+    "ai_telemetry": null,
+    "detail": {
+      "log_stream": "2026/12/08/[$LATEST]48987a345e9a4130ad3e6ee0a251afa1",
+      "message": "START RequestId: b852a256-dcf4-462b-b70b-0fccc55c8adc Version: $LATEST"
+    }
+  },
+  {
+    "plane": "cloudwatch",
+    "source": "lambda_logs",
+    "resource_id": "orch-step1-prepare",
+    "resource_type": "aws:lambda:function",
+    "timestamp": "2026-12-08T09:28:40.023000+00:00",
+    "operation": "step1_prepare_complete",
+    "status": "OK",
+    "duration_ms": null,
+    "trace_id": "6b17cdc45abb320c4d4fc8b07ba9e145",
+    "span_id": "eb7552621ae92453",
+    "parent_span_id": null,
+    "correlation_keys": {
+      "exec_id": "exec-29250b54122e",
+      "execution_arn": null,
+      "request_id": null,
+      "xray_trace_id": "1-6b17cdc4-5abb320c4d4fc8b07ba9e145",
+      "otel_trace_id": "6b17cdc45abb320c4d4fc8b07ba9e145"
+    },
+    "network": null,
+    "ai_telemetry": null,
+    "detail": {
+      "log_stream": "2026/12/08/[$LATEST]48987a345e9a4130ad3e6ee0a251afa1",
+      "event": "step1_prepare_complete",
+      "exec_id": "exec-29250b54122e",
+      "trace_id": "6b17cdc45abb320c4d4fc8b07ba9e145",
+      "span_id": "eb7552621ae92453",
+      "xray_trace_id": "Root=1-6b17cdc4-5abb320c4d4fc8b07ba9e145;Parent=a75358d08942a154;Sampled=1;Lineage=2:3867a30c:0",
+      "s3_bucket": "orch-otel-748862858542-ap-southeast-2",
+      "s3_key": "otel-logs/orchestration/exec-29250b54122e-prepare.json",
+      "prompt_length": 108,
+      "status": "OK"
+    }
+  },
+  {
+    "plane": "cloudwatch",
+    "source": "lambda_logs",
+    "resource_id": "orch-step1-prepare",
+    "resource_type": "aws:lambda:function",
+    "timestamp": "2026-12-08T09:28:40.040000+00:00",
+    "operation": "END",
+    "status": "OK",
+    "duration_ms": null,
+    "trace_id": null,
+    "span_id": null,
+    "parent_span_id": null,
+    "correlation_keys": {
+      "exec_id": null,
+      "execution_arn": null,
+      "request_id": "b852a256-dcf4-462b-b70b-0fccc55c8adc",
+      "xray_trace_id": null,
+      "otel_trace_id": null
+    },
+    "network": null,
+    "ai_telemetry": null,
+    "detail": {
+      "log_stream": "2026/12/08/[$LATEST]48987a345e9a4130ad3e6ee0a251afa1",
+      "message": "END RequestId: b852a256-dcf4-462b-b70b-0fccc55c8adc"
+    }
+  },
+  {
+    "plane": "cloudwatch",
+    "source": "lambda_logs",
+    "resource_id": "orch-step1-prepare",
+    "resource_type": "aws:lambda:function",
+    "timestamp": "2026-12-08T09:28:40.040000+00:00",
+    "operation": "REPORT",
+    "status": "OK",
+    "duration_ms": 1317.67,
+    "trace_id": "6b17cdc45abb320c4d4fc8b07ba9e145",
+    "span_id": "a75358d08942a154",
+    "parent_span_id": null,
+    "correlation_keys": {
+      "exec_id": null,
+      "execution_arn": null,
+      "request_id": "b852a256-dcf4-462b-b70b-0fccc55c8adc",
+      "xray_trace_id": "1-6b17cdc4-5abb320c4d4fc8b07ba9e145",
+      "otel_trace_id": "6b17cdc45abb320c4d4fc8b07ba9e145"
+    },
+    "network": null,
+    "ai_telemetry": null,
+    "detail": {
+      "billed_duration_ms": 1559.0,
+      "memory_size_mb": 256,
+      "max_memory_used_mb": 92,
+      "init_duration_ms": 240.76,
+      "sampled": "true",
+      "log_stream": "2026/12/08/[$LATEST]48987a345e9a4130ad3e6ee0a251afa1"
+    }
+  },
+  {
+    "plane": "cloudwatch",
+    "source": "lambda_logs",
+    "resource_id": "orch-step1-prepare",
+    "resource_type": "aws:lambda:function",
+    "timestamp": "2026-12-08T09:28:43.707000+00:00",
+    "operation": "START",
+    "status": "OK",
+    "duration_ms": null,
+    "trace_id": null,
+    "span_id": null,
+    "parent_span_id": null,
+    "correlation_keys": {
+      "exec_id": null,
+      "execution_arn": null,
+      "request_id": "ffba5e73-6bdf-4402-9839-08693b49da72",
+      "xray_trace_id": null,
+      "otel_trace_id": null
+    },
+    "network": null,
+    "ai_telemetry": null,
+    "detail": {
+      "log_stream": "2026/12/08/[$LATEST]48987a345e9a4130ad3e6ee0a251afa1",
+      "message": "START RequestId: ffba5e73-6bdf-4402-9839-08693b49da72 Version: $LATEST"
+    }
+  },
+  {
+    "plane": "cloudwatch",
+    "source": "lambda_logs",
+    "resource_id": "orch-step1-prepare",
+    "resource_type": "aws:lambda:function",
+    "timestamp": "2026-12-08T09:28:43.740000+00:00",
+    "operation": "step1_prepare_complete",
+    "status": "OK",
+    "duration_ms": null,
+    "trace_id": "6b17cdcb3c34e07313cc1f633dd3fa70",
+    "span_id": "0b18884151561ba5",
+    "parent_span_id": null,
+    "correlation_keys": {
+      "exec_id": "exec-4393355ea6cb",
+      "execution_arn": null,
+      "request_id": null,
+      "xray_trace_id": "1-6b17cdcb-3c34e07313cc1f633dd3fa70",
+      "otel_trace_id": "6b17cdcb3c34e07313cc1f633dd3fa70"
+    },
+    "network": null,
+    "ai_telemetry": null,
+    "detail": {
+      "log_stream": "2026/12/08/[$LATEST]48987a345e9a4130ad3e6ee0a251afa1",
+      "event": "step1_prepare_complete",
+      "exec_id": "exec-4393355ea6cb",
+      "trace_id": "6b17cdcb3c34e07313cc1f633dd3fa70",
+      "span_id": "0b18884151561ba5",
+      "xray_trace_id": "Root=1-6b17cdcb-3c34e07313cc1f633dd3fa70;Parent=f333c781f44991b2;Sampled=1;Lineage=2:3867a30c:0",
+      "s3_bucket": "orch-otel-748862858542-ap-southeast-2",
+      "s3_key": "otel-logs/orchestration/exec-4393355ea6cb-prepare.json",
+      "prompt_length": 101,
+      "status": "OK"
+    }
+  },
+  {
+    "plane": "cloudwatch",
+    "source": "lambda_logs",
+    "resource_id": "orch-step1-prepare",
+    "resource_type": "aws:lambda:function",
+    "timestamp": "2026-12-08T09:28:43.742000+00:00",
+    "operation": "END",
+    "status": "OK",
+    "duration_ms": null,
+    "trace_id": null,
+    "span_id": null,
+    "parent_span_id": null,
+    "correlation_keys": {
+      "exec_id": null,
+      "execution_arn": null,
+      "request_id": "ffba5e73-6bdf-4402-9839-08693b49da72",
+      "xray_trace_id": null,
+      "otel_trace_id": null
+    },
+    "network": null,
+    "ai_telemetry": null,
+    "detail": {
+      "log_stream": "2026/12/08/[$LATEST]48987a345e9a4130ad3e6ee0a251afa1",
+      "message": "END RequestId: ffba5e73-6bdf-4402-9839-08693b49da72"
+    }
+  },
+  {
+    "plane": "cloudwatch",
+    "source": "lambda_logs",
+    "resource_id": "orch-step1-prepare",
+    "resource_type": "aws:lambda:function",
+    "timestamp": "2026-12-08T09:28:43.742000+00:00",
+    "operation": "REPORT",
+    "status": "OK",
+    "duration_ms": 33.62,
+    "trace_id": "6b17cdcb3c34e07313cc1f633dd3fa70",
+    "span_id": "f333c781f44991b2",
+    "parent_span_id": null,
+    "correlation_keys": {
+      "exec_id": null,
+      "execution_arn": null,
+      "request_id": "ffba5e73-6bdf-4402-9839-08693b49da72",
+      "xray_trace_id": "1-6b17cdcb-3c34e07313cc1f633dd3fa70",
+      "otel_trace_id": "6b17cdcb3c34e07313cc1f633dd3fa70"
+    },
+    "network": null,
+    "ai_telemetry": null,
+    "detail": {
+      "billed_duration_ms": 34.0,
+      "memory_size_mb": 256,
+      "max_memory_used_mb": 92,
+      "init_duration_ms": null,
+      "sampled": "true",
+      "log_stream": "2026/12/08/[$LATEST]48987a345e9a4130ad3e6ee0a251afa1"
+    }
+  },
+  {
+    "plane": "cloudwatch",
+    "source": "lambda_logs",
+    "resource_id": "orch-step3-finalize",
+    "resource_type": "aws:lambda:function",
+    "timestamp": "2026-12-08T09:28:40.868000+00:00",
+    "operation": "LOG",
+    "status": "OK",
+    "duration_ms": null,
+    "trace_id": null,
+    "span_id": null,
+    "parent_span_id": null,
+    "correlation_keys": {
+      "exec_id": null,
+      "execution_arn": null,
+      "request_id": null,
+      "xray_trace_id": null,
+      "otel_trace_id": null
+    },
+    "network": null,
+    "ai_telemetry": null,
+    "detail": {
+      "log_stream": "2026/12/08/[$LATEST]881a3cb3f6984d04a079c297b9cd42e4",
+      "message": "INIT_START Runtime Version: python:3.12.mainlinev2.v86\tRuntime Version ARN: arn:aws:lambda:ap-southeast-2::runtime:9d15a516fef11563a8c452bd8d3fe5a5a120b73013e74783e925235557467534"
+    }
+  },
+  {
+    "plane": "cloudwatch",
+    "source": "lambda_logs",
+    "resource_id": "orch-step3-finalize",
+    "resource_type": "aws:lambda:function",
+    "timestamp": "2026-12-08T09:28:41.176000+00:00",
+    "operation": "START",
+    "status": "OK",
+    "duration_ms": null,
+    "trace_id": null,
+    "span_id": null,
+    "parent_span_id": null,
+    "correlation_keys": {
+      "exec_id": null,
+      "execution_arn": null,
+      "request_id": "8774b415-0829-4ded-bcf8-2ff9c49cbb48",
+      "xray_trace_id": null,
+      "otel_trace_id": null
+    },
+    "network": null,
+    "ai_telemetry": null,
+    "detail": {
+      "log_stream": "2026/12/08/[$LATEST]881a3cb3f6984d04a079c297b9cd42e4",
+      "message": "START RequestId: 8774b415-0829-4ded-bcf8-2ff9c49cbb48 Version: $LATEST"
+    }
+  },
+  {
+    "plane": "cloudwatch",
+    "source": "lambda_logs",
+    "resource_id": "orch-step3-finalize",
+    "resource_type": "aws:lambda:function",
+    "timestamp": "2026-12-08T09:28:42.531000+00:00",
+    "operation": "step3_finalize_complete",
+    "status": "OK",
+    "duration_ms": 481.0,
+    "trace_id": "6b17cdc45abb320c4d4fc8b07ba9e145",
+    "span_id": "da1489b758b17352",
+    "parent_span_id": "eb7552621ae92453",
+    "correlation_keys": {
+      "exec_id": "exec-29250b54122e",
+      "execution_arn": null,
+      "request_id": null,
+      "xray_trace_id": "1-6b17cdc4-5abb320c4d4fc8b07ba9e145",
+      "otel_trace_id": "6b17cdc45abb320c4d4fc8b07ba9e145"
+    },
+    "network": null,
+    "ai_telemetry": {
+      "provider": "aws.bedrock",
+      "model_id": "apac.amazon.nova-micro-v1:0",
+      "stop_reason": "end_turn",
+      "input_tokens": 24,
+      "output_tokens": 43,
+      "latency_ms": 481.0
+    },
+    "detail": {
+      "log_stream": "2026/12/08/[$LATEST]881a3cb3f6984d04a079c297b9cd42e4",
+      "event": "step3_finalize_complete",
+      "exec_id": "exec-29250b54122e",
+      "trace_id": "6b17cdc45abb320c4d4fc8b07ba9e145",
+      "span_id": "da1489b758b17352",
+      "parent_span_id": "eb7552621ae92453",
+      "xray_trace_id": "Root=1-6b17cdc4-5abb320c4d4fc8b07ba9e145;Parent=e319c1a49d18842f;Sampled=1;Lineage=2:c5d54f03:0",
+      "model_id": "apac.amazon.nova-micro-v1:0",
+      "stop_reason": "end_turn",
+      "input_tokens": 24,
+      "output_tokens": 43,
+      "latency_ms": 481.0,
+      "response_preview": "VPC Flow Logs, CloudWatch Logs, and OpenTelemetry complement each other by providing comprehensive network traffic monitoring, detailed log aggregation, and advanced distributed tracing for enhanced o",
+      "s3_key": "otel-logs/orchestration/exec-29250b54122e-finalize.json",
+      "status": "OK"
+    }
+  },
+  {
+    "plane": "cloudwatch",
+    "source": "lambda_logs",
+    "resource_id": "orch-step3-finalize",
+    "resource_type": "aws:lambda:function",
+    "timestamp": "2026-12-08T09:28:42.533000+00:00",
+    "operation": "END",
+    "status": "OK",
+    "duration_ms": null,
+    "trace_id": null,
+    "span_id": null,
+    "parent_span_id": null,
+    "correlation_keys": {
+      "exec_id": null,
+      "execution_arn": null,
+      "request_id": "8774b415-0829-4ded-bcf8-2ff9c49cbb48",
+      "xray_trace_id": null,
+      "otel_trace_id": null
+    },
+    "network": null,
+    "ai_telemetry": null,
+    "detail": {
+      "log_stream": "2026/12/08/[$LATEST]881a3cb3f6984d04a079c297b9cd42e4",
+      "message": "END RequestId: 8774b415-0829-4ded-bcf8-2ff9c49cbb48"
+    }
+  },
+  {
+    "plane": "cloudwatch",
+    "source": "lambda_logs",
+    "resource_id": "orch-step3-finalize",
+    "resource_type": "aws:lambda:function",
+    "timestamp": "2026-12-08T09:28:42.533000+00:00",
+    "operation": "REPORT",
+    "status": "OK",
+    "duration_ms": 1356.23,
+    "trace_id": "6b17cdc45abb320c4d4fc8b07ba9e145",
+    "span_id": "e319c1a49d18842f",
+    "parent_span_id": null,
+    "correlation_keys": {
+      "exec_id": null,
+      "execution_arn": null,
+      "request_id": "8774b415-0829-4ded-bcf8-2ff9c49cbb48",
+      "xray_trace_id": "1-6b17cdc4-5abb320c4d4fc8b07ba9e145",
+      "otel_trace_id": "6b17cdc45abb320c4d4fc8b07ba9e145"
+    },
+    "network": null,
+    "ai_telemetry": null,
+    "detail": {
+      "billed_duration_ms": 1661.0,
+      "memory_size_mb": 256,
+      "max_memory_used_mb": 92,
+      "init_duration_ms": 303.87,
+      "sampled": "true",
+      "log_stream": "2026/12/08/[$LATEST]881a3cb3f6984d04a079c297b9cd42e4"
+    }
+  },
+  {
+    "plane": "cloudwatch",
+    "source": "lambda_logs",
+    "resource_id": "orch-step3-finalize",
+    "resource_type": "aws:lambda:function",
+    "timestamp": "2026-12-08T09:28:44.596000+00:00",
+    "operation": "START",
+    "status": "OK",
+    "duration_ms": null,
+    "trace_id": null,
+    "span_id": null,
+    "parent_span_id": null,
+    "correlation_keys": {
+      "exec_id": null,
+      "execution_arn": null,
+      "request_id": "1d2ba6b1-f96e-4054-ad50-f08c31cd399c",
+      "xray_trace_id": null,
+      "otel_trace_id": null
+    },
+    "network": null,
+    "ai_telemetry": null,
+    "detail": {
+      "log_stream": "2026/12/08/[$LATEST]881a3cb3f6984d04a079c297b9cd42e4",
+      "message": "START RequestId: 1d2ba6b1-f96e-4054-ad50-f08c31cd399c Version: $LATEST"
+    }
+  },
+  {
+    "plane": "cloudwatch",
+    "source": "lambda_logs",
+    "resource_id": "orch-step3-finalize",
+    "resource_type": "aws:lambda:function",
+    "timestamp": "2026-12-08T09:28:44.629000+00:00",
+    "operation": "step3_finalize_complete",
+    "status": "OK",
+    "duration_ms": 623.0,
+    "trace_id": "6b17cdcb3c34e07313cc1f633dd3fa70",
+    "span_id": "97b357dcc93dbd8f",
+    "parent_span_id": "0b18884151561ba5",
+    "correlation_keys": {
+      "exec_id": "exec-4393355ea6cb",
+      "execution_arn": null,
+      "request_id": null,
+      "xray_trace_id": "1-6b17cdcb-3c34e07313cc1f633dd3fa70",
+      "otel_trace_id": "6b17cdcb3c34e07313cc1f633dd3fa70"
+    },
+    "network": null,
+    "ai_telemetry": {
+      "provider": "aws.bedrock",
+      "model_id": "apac.amazon.nova-micro-v1:0",
+      "stop_reason": "end_turn",
+      "input_tokens": 20,
+      "output_tokens": 37,
+      "latency_ms": 623.0
+    },
+    "detail": {
+      "log_stream": "2026/12/08/[$LATEST]881a3cb3f6984d04a079c297b9cd42e4",
+      "event": "step3_finalize_complete",
+      "exec_id": "exec-4393355ea6cb",
+      "trace_id": "6b17cdcb3c34e07313cc1f633dd3fa70",
+      "span_id": "97b357dcc93dbd8f",
+      "parent_span_id": "0b18884151561ba5",
+      "xray_trace_id": "Root=1-6b17cdcb-3c34e07313cc1f633dd3fa70;Parent=c864933f27c7143c;Sampled=1;Lineage=2:c5d54f03:0",
+      "model_id": "apac.amazon.nova-micro-v1:0",
+      "stop_reason": "end_turn",
+      "input_tokens": 20,
+      "output_tokens": 37,
+      "latency_ms": 623.0,
+      "response_preview": "A fixed AI pipeline follows a predetermined set of instructions for specific tasks, while an autonomous AI agent dynamically adapts and learns to make decisions independently in response to changing e",
+      "s3_key": "otel-logs/orchestration/exec-4393355ea6cb-finalize.json",
+      "status": "OK"
+    }
+  },
+  {
+    "plane": "cloudwatch",
+    "source": "lambda_logs",
+    "resource_id": "orch-step3-finalize",
+    "resource_type": "aws:lambda:function",
+    "timestamp": "2026-12-08T09:28:44.631000+00:00",
+    "operation": "END",
+    "status": "OK",
+    "duration_ms": null,
+    "trace_id": null,
+    "span_id": null,
+    "parent_span_id": null,
+    "correlation_keys": {
+      "exec_id": null,
+      "execution_arn": null,
+      "request_id": "1d2ba6b1-f96e-4054-ad50-f08c31cd399c",
+      "xray_trace_id": null,
+      "otel_trace_id": null
+    },
+    "network": null,
+    "ai_telemetry": null,
+    "detail": {
+      "log_stream": "2026/12/08/[$LATEST]881a3cb3f6984d04a079c297b9cd42e4",
+      "message": "END RequestId: 1d2ba6b1-f96e-4054-ad50-f08c31cd399c"
+    }
+  },
+  {
+    "plane": "cloudwatch",
+    "source": "lambda_logs",
+    "resource_id": "orch-step3-finalize",
+    "resource_type": "aws:lambda:function",
+    "timestamp": "2026-12-08T09:28:44.631000+00:00",
+    "operation": "REPORT",
+    "status": "OK",
+    "duration_ms": 34.64,
+    "trace_id": "6b17cdcb3c34e07313cc1f633dd3fa70",
+    "span_id": "c864933f27c7143c",
+    "parent_span_id": null,
+    "correlation_keys": {
+      "exec_id": null,
+      "execution_arn": null,
+      "request_id": "1d2ba6b1-f96e-4054-ad50-f08c31cd399c",
+      "xray_trace_id": "1-6b17cdcb-3c34e07313cc1f633dd3fa70",
+      "otel_trace_id": "6b17cdcb3c34e07313cc1f633dd3fa70"
+    },
+    "network": null,
+    "ai_telemetry": null,
+    "detail": {
+      "billed_duration_ms": 35.0,
+      "memory_size_mb": 256,
+      "max_memory_used_mb": 92,
+      "init_duration_ms": null,
+      "sampled": "true",
+      "log_stream": "2026/12/08/[$LATEST]881a3cb3f6984d04a079c297b9cd42e4"
+    }
+  },
+  {
+    "plane": "opentelemetry",
+    "source": "otlp_s3",
+    "resource_id": "orch-step3-finalize",
+    "resource_type": "otel:span",
+    "timestamp": "2026-12-08T09:28:41.176906+00:00",
+    "operation": "FinalizeTrace",
+    "status": "OK",
+    "duration_ms": 1.0,
+    "trace_id": "6b17cdc45abb320c4d4fc8b07ba9e145",
+    "span_id": "da1489b758b17352",
+    "parent_span_id": "eb7552621ae92453",
+    "correlation_keys": {
+      "exec_id": "exec-29250b54122e",
+      "execution_arn": null,
+      "request_id": null,
+      "xray_trace_id": "1-6b17cdc4-5abb320c4d4fc8b07ba9e145",
+      "otel_trace_id": "6b17cdc45abb320c4d4fc8b07ba9e145"
+    },
+    "network": null,
+    "ai_telemetry": {
+      "provider": "aws.bedrock",
+      "model_id": "apac.amazon.nova-micro-v1:0",
+      "input_tokens": 24,
+      "output_tokens": 43,
+      "finish_reasons": [
+        "end_turn"
+      ],
+      "latency_ms": 481.0
+    },
+    "detail": {
+      "s3_uri": "s3://orch-otel-748862858542-ap-southeast-2/otel-logs/orchestration/exec-29250b54122e-finalize.json",
+      "scope": {
+        "name": "orch.step3.finalize",
+        "version": "1.0.0"
+      },
+      "resource_attributes": {
+        "service.name": "orch-step3-finalize",
+        "cloud.provider": "aws",
+        "cloud.region": "ap-southeast-2",
+        "faas.name": "orch-step3-finalize"
+      },
+      "attributes": {
+        "orchestration.exec_id": "exec-29250b54122e",
+        "orchestration.step": "finalize",
+        "aws.xray.trace_id": "Root=1-6b17cdc4-5abb320c4d4fc8b07ba9e145;Parent=e319c1a49d18842f;Sampled=1;Lineage=2:c5d54f03:0",
+        "gen_ai.system": "aws.bedrock",
+        "gen_ai.request.model": "apac.amazon.nova-micro-v1:0",
+        "gen_ai.usage.input_tokens": 24,
+        "gen_ai.usage.output_tokens": 43,
+        "gen_ai.response.finish_reasons": [
+          "end_turn"
+        ],
+        "aws.bedrock.latency_ms": 481.0
+      }
+    }
+  },
+  {
+    "plane": "opentelemetry",
+    "source": "otlp_s3",
+    "resource_id": "orch-step1-prepare",
+    "resource_type": "otel:span",
+    "timestamp": "2026-12-08T09:28:38.708338+00:00",
+    "operation": "PreparePrompt",
+    "status": "OK",
+    "duration_ms": 1.0,
+    "trace_id": "6b17cdc45abb320c4d4fc8b07ba9e145",
+    "span_id": "eb7552621ae92453",
+    "parent_span_id": null,
+    "correlation_keys": {
+      "exec_id": "exec-29250b54122e",
+      "execution_arn": null,
+      "request_id": null,
+      "xray_trace_id": "1-6b17cdc4-5abb320c4d4fc8b07ba9e145",
+      "otel_trace_id": "6b17cdc45abb320c4d4fc8b07ba9e145"
+    },
+    "network": null,
+    "ai_telemetry": null,
+    "detail": {
+      "s3_uri": "s3://orch-otel-748862858542-ap-southeast-2/otel-logs/orchestration/exec-29250b54122e-prepare.json",
+      "scope": {
+        "name": "orch.step1.prepare",
+        "version": "1.0.0"
+      },
+      "resource_attributes": {
+        "service.name": "orch-step1-prepare",
+        "cloud.provider": "aws",
+        "cloud.region": "ap-southeast-2",
+        "faas.name": "orch-step1-prepare"
+      },
+      "attributes": {
+        "orchestration.exec_id": "exec-29250b54122e",
+        "orchestration.step": "prepare",
+        "aws.xray.trace_id": "Root=1-6b17cdc4-5abb320c4d4fc8b07ba9e145;Parent=a75358d08942a154;Sampled=1;Lineage=2:3867a30c:0",
+        "prompt.length": 108,
+        "network.vpc_attached": true
+      }
+    }
+  },
+  {
+    "plane": "opentelemetry",
+    "source": "otlp_s3",
+    "resource_id": "orch-step3-finalize",
+    "resource_type": "otel:span",
+    "timestamp": "2026-12-08T09:28:44.596956+00:00",
+    "operation": "FinalizeTrace",
+    "status": "OK",
+    "duration_ms": 1.0,
+    "trace_id": "6b17cdcb3c34e07313cc1f633dd3fa70",
+    "span_id": "97b357dcc93dbd8f",
+    "parent_span_id": "0b18884151561ba5",
+    "correlation_keys": {
+      "exec_id": "exec-4393355ea6cb",
+      "execution_arn": null,
+      "request_id": null,
+      "xray_trace_id": "1-6b17cdcb-3c34e07313cc1f633dd3fa70",
+      "otel_trace_id": "6b17cdcb3c34e07313cc1f633dd3fa70"
+    },
+    "network": null,
+    "ai_telemetry": {
+      "provider": "aws.bedrock",
+      "model_id": "apac.amazon.nova-micro-v1:0",
+      "input_tokens": 20,
+      "output_tokens": 37,
+      "finish_reasons": [
+        "end_turn"
+      ],
+      "latency_ms": 623.0
+    },
+    "detail": {
+      "s3_uri": "s3://orch-otel-748862858542-ap-southeast-2/otel-logs/orchestration/exec-4393355ea6cb-finalize.json",
+      "scope": {
+        "name": "orch.step3.finalize",
+        "version": "1.0.0"
+      },
+      "resource_attributes": {
+        "service.name": "orch-step3-finalize",
+        "cloud.provider": "aws",
+        "cloud.region": "ap-southeast-2",
+        "faas.name": "orch-step3-finalize"
+      },
+      "attributes": {
+        "orchestration.exec_id": "exec-4393355ea6cb",
+        "orchestration.step": "finalize",
+        "aws.xray.trace_id": "Root=1-6b17cdcb-3c34e07313cc1f633dd3fa70;Parent=c864933f27c7143c;Sampled=1;Lineage=2:c5d54f03:0",
+        "gen_ai.system": "aws.bedrock",
+        "gen_ai.request.model": "apac.amazon.nova-micro-v1:0",
+        "gen_ai.usage.input_tokens": 20,
+        "gen_ai.usage.output_tokens": 37,
+        "gen_ai.response.finish_reasons": [
+          "end_turn"
+        ],
+        "aws.bedrock.latency_ms": 623.0
+      }
+    }
+  },
+  {
+    "plane": "opentelemetry",
+    "source": "otlp_s3",
+    "resource_id": "orch-step1-prepare",
+    "resource_type": "otel:span",
+    "timestamp": "2026-12-08T09:28:43.708503+00:00",
+    "operation": "PreparePrompt",
+    "status": "OK",
+    "duration_ms": 1.0,
+    "trace_id": "6b17cdcb3c34e07313cc1f633dd3fa70",
+    "span_id": "0b18884151561ba5",
+    "parent_span_id": null,
+    "correlation_keys": {
+      "exec_id": "exec-4393355ea6cb",
+      "execution_arn": null,
+      "request_id": null,
+      "xray_trace_id": "1-6b17cdcb-3c34e07313cc1f633dd3fa70",
+      "otel_trace_id": "6b17cdcb3c34e07313cc1f633dd3fa70"
+    },
+    "network": null,
+    "ai_telemetry": null,
+    "detail": {
+      "s3_uri": "s3://orch-otel-748862858542-ap-southeast-2/otel-logs/orchestration/exec-4393355ea6cb-prepare.json",
+      "scope": {
+        "name": "orch.step1.prepare",
+        "version": "1.0.0"
+      },
+      "resource_attributes": {
+        "service.name": "orch-step1-prepare",
+        "cloud.provider": "aws",
+        "cloud.region": "ap-southeast-2",
+        "faas.name": "orch-step1-prepare"
+      },
+      "attributes": {
+        "orchestration.exec_id": "exec-4393355ea6cb",
+        "orchestration.step": "prepare",
+        "aws.xray.trace_id": "Root=1-6b17cdcb-3c34e07313cc1f633dd3fa70;Parent=f333c781f44991b2;Sampled=1;Lineage=2:3867a30c:0",
+        "prompt.length": 101,
+        "network.vpc_attached": true
+      }
+    }
+  },
+  {
+    "plane": "opentelemetry",
+    "source": "xray",
+    "resource_id": "orch-step3-finalize",
+    "resource_type": "AWS::Lambda",
+    "timestamp": "2026-12-08T09:28:40.766000+00:00",
+    "operation": "orch-step3-finalize",
+    "status": "OK",
+    "duration_ms": 1770.0,
+    "trace_id": "6b17cdc45abb320c4d4fc8b07ba9e145",
+    "span_id": "7ca39543abea4773",
+    "parent_span_id": "749136ebfc05dca5",
+    "correlation_keys": {
+      "exec_id": null,
+      "execution_arn": null,
+      "request_id": "8774b415-0829-4ded-bcf8-2ff9c49cbb48",
+      "xray_trace_id": "1-6b17cdc4-5abb320c4d4fc8b07ba9e145",
+      "otel_trace_id": "6b17cdc45abb320c4d4fc8b07ba9e145"
+    },
+    "network": {
+      "http_method": null,
+      "url": null,
+      "client_ip": null,
+      "http_status": 200
+    },
+    "ai_telemetry": null,
+    "detail": {
+      "namespace": null,
+      "origin": "AWS::Lambda",
+      "aws": {
+        "request_id": "8774b415-0829-4ded-bcf8-2ff9c49cbb48"
+      },
+      "annotations": null
+    }
+  },
+  {
+    "plane": "opentelemetry",
+    "source": "xray",
+    "resource_id": "orch-step1-prepare",
+    "resource_type": "AWS::Lambda",
+    "timestamp": "2026-12-08T09:28:38.340000+00:00",
+    "operation": "orch-step1-prepare",
+    "status": "OK",
+    "duration_ms": 1702.0,
+    "trace_id": "6b17cdc45abb320c4d4fc8b07ba9e145",
+    "span_id": "678c6782a1dc0490",
+    "parent_span_id": "7995bbf6331924b6",
+    "correlation_keys": {
+      "exec_id": null,
+      "execution_arn": null,
+      "request_id": "b852a256-dcf4-462b-b70b-0fccc55c8adc",
+      "xray_trace_id": "1-6b17cdc4-5abb320c4d4fc8b07ba9e145",
+      "otel_trace_id": "6b17cdc45abb320c4d4fc8b07ba9e145"
+    },
+    "network": {
+      "http_method": null,
+      "url": null,
+      "client_ip": null,
+      "http_status": 200
+    },
+    "ai_telemetry": null,
+    "detail": {
+      "namespace": null,
+      "origin": "AWS::Lambda",
+      "aws": {
+        "request_id": "b852a256-dcf4-462b-b70b-0fccc55c8adc"
+      },
+      "annotations": null
+    }
+  },
+  {
+    "plane": "opentelemetry",
+    "source": "xray",
+    "resource_id": "orch-api-trigger",
+    "resource_type": "AWS::Lambda::Function",
+    "timestamp": "2026-12-08T09:28:37.136266+00:00",
+    "operation": "orch-api-trigger",
+    "status": "OK",
+    "duration_ms": 1083.557,
+    "trace_id": "6b17cdc45abb320c4d4fc8b07ba9e145",
+    "span_id": "605d80a44dd584a7",
+    "parent_span_id": "632be87dd6e00524",
+    "correlation_keys": {
+      "exec_id": null,
+      "execution_arn": null,
+      "request_id": null,
+      "xray_trace_id": "1-6b17cdc4-5abb320c4d4fc8b07ba9e145",
+      "otel_trace_id": "6b17cdc45abb320c4d4fc8b07ba9e145"
+    },
+    "network": null,
+    "ai_telemetry": null,
+    "detail": {
+      "namespace": null,
+      "origin": "AWS::Lambda::Function",
+      "aws": {
+        "account_id": "748862858542",
+        "function_arn": "arn:aws:lambda:ap-southeast-2:748862858542:function:orch-api-trigger",
+        "cloudwatch_logs": [
+          {
+            "log_group": "/aws/lambda/orch-api-trigger"
+          }
+        ],
+        "resource_names": [
+          "orch-api-trigger"
+        ]
+      },
+      "annotations": {
+        "aws:responseLatency": 1082.329,
+        "aws:runtimeOverhead": 0.525,
+        "aws:responseDuration": 0.087
+      }
+    }
+  },
+  {
+    "plane": "opentelemetry",
+    "source": "xray",
+    "resource_id": "Overhead",
+    "resource_type": "aws:xray",
+    "timestamp": "2026-12-08T09:28:38.218000+00:00",
+    "operation": "Overhead",
+    "status": "OK",
+    "duration_ms": 0.525,
+    "trace_id": "6b17cdc45abb320c4d4fc8b07ba9e145",
+    "span_id": "4efcacd23c2f7767",
+    "parent_span_id": "605d80a44dd584a7",
+    "correlation_keys": {
+      "exec_id": null,
+      "execution_arn": null,
+      "request_id": null,
+      "xray_trace_id": "1-6b17cdc4-5abb320c4d4fc8b07ba9e145",
+      "otel_trace_id": "6b17cdc45abb320c4d4fc8b07ba9e145"
+    },
+    "network": null,
+    "ai_telemetry": null,
+    "detail": {
+      "namespace": null,
+      "origin": null,
+      "aws": {},
+      "annotations": null
+    }
+  },
+  {
+    "plane": "opentelemetry",
+    "source": "xray",
+    "resource_id": "Init",
+    "resource_type": "aws:xray",
+    "timestamp": "2026-12-08T09:28:36.880762+00:00",
+    "operation": "Init",
+    "status": "OK",
+    "duration_ms": 251.521,
+    "trace_id": "6b17cdc45abb320c4d4fc8b07ba9e145",
+    "span_id": "8c6d87a8c22d2409",
+    "parent_span_id": "605d80a44dd584a7",
+    "correlation_keys": {
+      "exec_id": null,
+      "execution_arn": null,
+      "request_id": null,
+      "xray_trace_id": "1-6b17cdc4-5abb320c4d4fc8b07ba9e145",
+      "otel_trace_id": "6b17cdc45abb320c4d4fc8b07ba9e145"
+    },
+    "network": null,
+    "ai_telemetry": null,
+    "detail": {
+      "namespace": null,
+      "origin": null,
+      "aws": {},
+      "annotations": null
+    }
+  },
+  {
+    "plane": "opentelemetry",
+    "source": "xray",
+    "resource_id": "orch-ai-workflow",
+    "resource_type": "AWS::StepFunctions::StateMachine",
+    "timestamp": "2026-12-08T09:28:38.188000+00:00",
+    "operation": "orch-ai-workflow",
+    "status": "OK",
+    "duration_ms": 4421.0,
+    "trace_id": "6b17cdc45abb320c4d4fc8b07ba9e145",
+    "span_id": "1141db480379fa53",
+    "parent_span_id": "605d80a44dd584a7",
+    "correlation_keys": {
+      "exec_id": null,
+      "execution_arn": null,
+      "request_id": null,
+      "xray_trace_id": "1-6b17cdc4-5abb320c4d4fc8b07ba9e145",
+      "otel_trace_id": "6b17cdc45abb320c4d4fc8b07ba9e145"
+    },
+    "network": null,
+    "ai_telemetry": null,
+    "detail": {
+      "namespace": null,
+      "origin": "AWS::StepFunctions::StateMachine",
+      "aws": {
+        "resource_arn": "arn:aws:states:ap-southeast-2:748862858542:execution:orch-ai-workflow:exec-29250b54122e"
+      },
+      "annotations": null
+    }
+  },
+  {
+    "plane": "opentelemetry",
+    "source": "xray",
+    "resource_id": "InvokeBedrock",
+    "resource_type": "aws:xray",
+    "timestamp": "2026-12-08T09:28:40.062000+00:00",
+    "operation": "InvokeBedrock",
+    "status": "OK",
+    "duration_ms": 597.0,
+    "trace_id": "6b17cdc45abb320c4d4fc8b07ba9e145",
+    "span_id": "f96d8b4ffd26aca5",
+    "parent_span_id": "1141db480379fa53",
+    "correlation_keys": {
+      "exec_id": null,
+      "execution_arn": null,
+      "request_id": null,
+      "xray_trace_id": "1-6b17cdc4-5abb320c4d4fc8b07ba9e145",
+      "otel_trace_id": "6b17cdc45abb320c4d4fc8b07ba9e145"
+    },
+    "network": null,
+    "ai_telemetry": {
+      "provider": "aws.bedrock",
+      "operation": "InvokeBedrock",
+      "model_id": null,
+      "region": null
+    },
+    "detail": {
+      "namespace": null,
+      "origin": null,
+      "aws": {},
+      "annotations": null
+    }
+  },
+  {
+    "plane": "opentelemetry",
+    "source": "xray",
+    "resource_id": "BedrockRuntime",
+    "resource_type": "aws",
+    "timestamp": "2026-12-08T09:28:40.147000+00:00",
+    "operation": "BedrockRuntime:Converse",
+    "status": "OK",
+    "duration_ms": 495.0,
+    "trace_id": "6b17cdc45abb320c4d4fc8b07ba9e145",
+    "span_id": "215e72c4544b131e",
+    "parent_span_id": "f96d8b4ffd26aca5",
+    "correlation_keys": {
+      "exec_id": null,
+      "execution_arn": null,
+      "request_id": "745dda34-40f3-4c1e-b86b-8dbc291dd6d7",
+      "xray_trace_id": "1-6b17cdc4-5abb320c4d4fc8b07ba9e145",
+      "otel_trace_id": "6b17cdc45abb320c4d4fc8b07ba9e145"
+    },
+    "network": {
+      "http_method": null,
+      "url": null,
+      "client_ip": null,
+      "http_status": 200
+    },
+    "ai_telemetry": {
+      "provider": "aws.bedrock",
+      "operation": "Converse",
+      "model_id": null,
+      "region": "ap-southeast-2"
+    },
+    "detail": {
+      "namespace": "aws",
+      "origin": null,
+      "aws": {
+        "retries": 0,
+        "region": "ap-southeast-2",
+        "operation": "Converse",
+        "request_id": "745dda34-40f3-4c1e-b86b-8dbc291dd6d7"
+      },
+      "annotations": null
+    }
+  },
+  {
+    "plane": "opentelemetry",
+    "source": "xray",
+    "resource_id": "EvaluateOutcome",
+    "resource_type": "aws:xray",
+    "timestamp": "2026-12-08T09:28:40.659000+00:00",
+    "operation": "EvaluateOutcome",
+    "status": "OK",
+    "duration_ms": 0.0,
+    "trace_id": "6b17cdc45abb320c4d4fc8b07ba9e145",
+    "span_id": "9a4fb42a4389a93d",
+    "parent_span_id": "1141db480379fa53",
+    "correlation_keys": {
+      "exec_id": null,
+      "execution_arn": null,
+      "request_id": null,
+      "xray_trace_id": "1-6b17cdc4-5abb320c4d4fc8b07ba9e145",
+      "otel_trace_id": "6b17cdc45abb320c4d4fc8b07ba9e145"
+    },
+    "network": null,
+    "ai_telemetry": null,
+    "detail": {
+      "namespace": null,
+      "origin": null,
+      "aws": {},
+      "annotations": null
+    }
+  },
+  {
+    "plane": "opentelemetry",
+    "source": "xray",
+    "resource_id": "FinalizeTrace",
+    "resource_type": "aws:xray",
+    "timestamp": "2026-12-08T09:28:40.659000+00:00",
+    "operation": "FinalizeTrace",
+    "status": "OK",
+    "duration_ms": 1902.0,
+    "trace_id": "6b17cdc45abb320c4d4fc8b07ba9e145",
+    "span_id": "eaf6370c87356b05",
+    "parent_span_id": "1141db480379fa53",
+    "correlation_keys": {
+      "exec_id": null,
+      "execution_arn": null,
+      "request_id": null,
+      "xray_trace_id": "1-6b17cdc4-5abb320c4d4fc8b07ba9e145",
+      "otel_trace_id": "6b17cdc45abb320c4d4fc8b07ba9e145"
+    },
+    "network": null,
+    "ai_telemetry": null,
+    "detail": {
+      "namespace": null,
+      "origin": null,
+      "aws": {},
+      "annotations": null
+    }
+  },
+  {
+    "plane": "opentelemetry",
+    "source": "xray",
+    "resource_id": "Lambda",
+    "resource_type": "aws",
+    "timestamp": "2026-12-08T09:28:40.737000+00:00",
+    "operation": "Lambda:Invoke",
+    "status": "OK",
+    "duration_ms": 1800.0,
+    "trace_id": "6b17cdc45abb320c4d4fc8b07ba9e145",
+    "span_id": "749136ebfc05dca5",
+    "parent_span_id": "eaf6370c87356b05",
+    "correlation_keys": {
+      "exec_id": null,
+      "execution_arn": null,
+      "request_id": "8774b415-0829-4ded-bcf8-2ff9c49cbb48",
+      "xray_trace_id": "1-6b17cdc4-5abb320c4d4fc8b07ba9e145",
+      "otel_trace_id": "6b17cdc45abb320c4d4fc8b07ba9e145"
+    },
+    "network": {
+      "http_method": null,
+      "url": null,
+      "client_ip": null,
+      "http_status": 200
+    },
+    "ai_telemetry": null,
+    "detail": {
+      "namespace": "aws",
+      "origin": null,
+      "aws": {
+        "retries": 0,
+        "log_type": "Tail",
+        "status_code": 200,
+        "account_id": "748862858542",
+        "function_name": "arn:aws:lambda:ap-southeast-2:748862858542:function:orch-step3-finalize",
+        "invocation_type": "RequestResponse",
+        "region": "ap-southeast-2",
+        "operation": "Invoke",
+        "request_id": "8774b415-0829-4ded-bcf8-2ff9c49cbb48",
+        "resource_names": [
+          "orch-step3-finalize"
+        ]
+      },
+      "annotations": null
+    }
+  },
+  {
+    "plane": "opentelemetry",
+    "source": "xray",
+    "resource_id": "PreparePrompt",
+    "resource_type": "aws:xray",
+    "timestamp": "2026-12-08T09:28:38.224000+00:00",
+    "operation": "PreparePrompt",
+    "status": "OK",
+    "duration_ms": 1838.0,
+    "trace_id": "6b17cdc45abb320c4d4fc8b07ba9e145",
+    "span_id": "300d40e0f4aabe56",
+    "parent_span_id": "1141db480379fa53",
+    "correlation_keys": {
+      "exec_id": null,
+      "execution_arn": null,
+      "request_id": null,
+      "xray_trace_id": "1-6b17cdc4-5abb320c4d4fc8b07ba9e145",
+      "otel_trace_id": "6b17cdc45abb320c4d4fc8b07ba9e145"
+    },
+    "network": null,
+    "ai_telemetry": null,
+    "detail": {
+      "namespace": null,
+      "origin": null,
+      "aws": {},
+      "annotations": null
+    }
+  },
+  {
+    "plane": "opentelemetry",
+    "source": "xray",
+    "resource_id": "Lambda",
+    "resource_type": "aws",
+    "timestamp": "2026-12-08T09:28:38.308000+00:00",
+    "operation": "Lambda:Invoke",
+    "status": "OK",
+    "duration_ms": 1735.0,
+    "trace_id": "6b17cdc45abb320c4d4fc8b07ba9e145",
+    "span_id": "7995bbf6331924b6",
+    "parent_span_id": "300d40e0f4aabe56",
+    "correlation_keys": {
+      "exec_id": null,
+      "execution_arn": null,
+      "request_id": "b852a256-dcf4-462b-b70b-0fccc55c8adc",
+      "xray_trace_id": "1-6b17cdc4-5abb320c4d4fc8b07ba9e145",
+      "otel_trace_id": "6b17cdc45abb320c4d4fc8b07ba9e145"
+    },
+    "network": {
+      "http_method": null,
+      "url": null,
+      "client_ip": null,
+      "http_status": 200
+    },
+    "ai_telemetry": null,
+    "detail": {
+      "namespace": "aws",
+      "origin": null,
+      "aws": {
+        "retries": 0,
+        "log_type": "Tail",
+        "status_code": 200,
+        "account_id": "748862858542",
+        "function_name": "arn:aws:lambda:ap-southeast-2:748862858542:function:orch-step1-prepare",
+        "invocation_type": "RequestResponse",
+        "region": "ap-southeast-2",
+        "operation": "Invoke",
+        "request_id": "b852a256-dcf4-462b-b70b-0fccc55c8adc",
+        "resource_names": [
+          "orch-step1-prepare"
+        ]
+      },
+      "annotations": null
+    }
+  },
+  {
+    "plane": "opentelemetry",
+    "source": "xray",
+    "resource_id": "orch-step3-finalize",
+    "resource_type": "AWS::Lambda::Function",
+    "timestamp": "2026-12-08T09:28:41.177678+00:00",
+    "operation": "orch-step3-finalize",
+    "status": "OK",
+    "duration_ms": 1356.23,
+    "trace_id": "6b17cdc45abb320c4d4fc8b07ba9e145",
+    "span_id": "e319c1a49d18842f",
+    "parent_span_id": "7ca39543abea4773",
+    "correlation_keys": {
+      "exec_id": null,
+      "execution_arn": null,
+      "request_id": null,
+      "xray_trace_id": "1-6b17cdc4-5abb320c4d4fc8b07ba9e145",
+      "otel_trace_id": "6b17cdc45abb320c4d4fc8b07ba9e145"
+    },
+    "network": null,
+    "ai_telemetry": null,
+    "detail": {
+      "namespace": null,
+      "origin": "AWS::Lambda::Function",
+      "aws": {
+        "account_id": "748862858542",
+        "function_arn": "arn:aws:lambda:ap-southeast-2:748862858542:function:orch-step3-finalize",
+        "cloudwatch_logs": [
+          {
+            "log_group": "/aws/lambda/orch-step3-finalize"
+          }
+        ],
+        "resource_names": [
+          "orch-step3-finalize"
+        ]
+      },
+      "annotations": {
+        "aws:responseLatency": 1354.986,
+        "aws:runtimeOverhead": 0.512,
+        "aws:responseDuration": 0.089
+      }
+    }
+  },
+  {
+    "plane": "opentelemetry",
+    "source": "xray",
+    "resource_id": "Init",
+    "resource_type": "aws:xray",
+    "timestamp": "2026-12-08T09:28:40.868772+00:00",
+    "operation": "Init",
+    "status": "OK",
+    "duration_ms": 303.866,
+    "trace_id": "6b17cdc45abb320c4d4fc8b07ba9e145",
+    "span_id": "4e588de611b2f152",
+    "parent_span_id": "e319c1a49d18842f",
+    "correlation_keys": {
+      "exec_id": null,
+      "execution_arn": null,
+      "request_id": null,
+      "xray_trace_id": "1-6b17cdc4-5abb320c4d4fc8b07ba9e145",
+      "otel_trace_id": "6b17cdc45abb320c4d4fc8b07ba9e145"
+    },
+    "network": null,
+    "ai_telemetry": null,
+    "detail": {
+      "namespace": null,
+      "origin": null,
+      "aws": {},
+      "annotations": null
+    }
+  },
+  {
+    "plane": "opentelemetry",
+    "source": "xray",
+    "resource_id": "Overhead",
+    "resource_type": "aws:xray",
+    "timestamp": "2026-12-08T09:28:42.531000+00:00",
+    "operation": "Overhead",
+    "status": "OK",
+    "duration_ms": 0.512,
+    "trace_id": "6b17cdc45abb320c4d4fc8b07ba9e145",
+    "span_id": "f5986ce7a855d757",
+    "parent_span_id": "e319c1a49d18842f",
+    "correlation_keys": {
+      "exec_id": null,
+      "execution_arn": null,
+      "request_id": null,
+      "xray_trace_id": "1-6b17cdc4-5abb320c4d4fc8b07ba9e145",
+      "otel_trace_id": "6b17cdc45abb320c4d4fc8b07ba9e145"
+    },
+    "network": null,
+    "ai_telemetry": null,
+    "detail": {
+      "namespace": null,
+      "origin": null,
+      "aws": {},
+      "annotations": null
+    }
+  },
+  {
+    "plane": "opentelemetry",
+    "source": "xray",
+    "resource_id": "orch-api-trigger",
+    "resource_type": "AWS::Lambda",
+    "timestamp": "2026-12-08T09:28:36.781000+00:00",
+    "operation": "orch-api-trigger",
+    "status": "OK",
+    "duration_ms": 1437.0,
+    "trace_id": "6b17cdc45abb320c4d4fc8b07ba9e145",
+    "span_id": "632be87dd6e00524",
+    "parent_span_id": null,
+    "correlation_keys": {
+      "exec_id": null,
+      "execution_arn": null,
+      "request_id": "48845370-f518-42f4-a0d4-fb10ca0dcb86",
+      "xray_trace_id": "1-6b17cdc4-5abb320c4d4fc8b07ba9e145",
+      "otel_trace_id": "6b17cdc45abb320c4d4fc8b07ba9e145"
+    },
+    "network": {
+      "http_method": null,
+      "url": null,
+      "client_ip": null,
+      "http_status": 200
+    },
+    "ai_telemetry": null,
+    "detail": {
+      "namespace": null,
+      "origin": "AWS::Lambda",
+      "aws": {
+        "request_id": "48845370-f518-42f4-a0d4-fb10ca0dcb86"
+      },
+      "annotations": null
+    }
+  },
+  {
+    "plane": "opentelemetry",
+    "source": "xray",
+    "resource_id": "orch-step1-prepare",
+    "resource_type": "AWS::Lambda::Function",
+    "timestamp": "2026-12-08T09:28:38.723309+00:00",
+    "operation": "orch-step1-prepare",
+    "status": "OK",
+    "duration_ms": 1317.673,
+    "trace_id": "6b17cdc45abb320c4d4fc8b07ba9e145",
+    "span_id": "a75358d08942a154",
+    "parent_span_id": "678c6782a1dc0490",
+    "correlation_keys": {
+      "exec_id": null,
+      "execution_arn": null,
+      "request_id": null,
+      "xray_trace_id": "1-6b17cdc4-5abb320c4d4fc8b07ba9e145",
+      "otel_trace_id": "6b17cdc45abb320c4d4fc8b07ba9e145"
+    },
+    "network": null,
+    "ai_telemetry": null,
+    "detail": {
+      "namespace": null,
+      "origin": "AWS::Lambda::Function",
+      "aws": {
+        "account_id": "748862858542",
+        "function_arn": "arn:aws:lambda:ap-southeast-2:748862858542:function:orch-step1-prepare",
+        "cloudwatch_logs": [
+          {
+            "log_group": "/aws/lambda/orch-step1-prepare"
+          }
+        ],
+        "resource_names": [
+          "orch-step1-prepare"
+        ]
+      },
+      "annotations": {
+        "aws:responseLatency": 1316.51,
+        "aws:runtimeOverhead": 0.495,
+        "aws:responseDuration": 0.092
+      }
+    }
+  },
+  {
+    "plane": "opentelemetry",
+    "source": "xray",
+    "resource_id": "Overhead",
+    "resource_type": "aws:xray",
+    "timestamp": "2026-12-08T09:28:40.024000+00:00",
+    "operation": "Overhead",
+    "status": "OK",
+    "duration_ms": 0.495,
+    "trace_id": "6b17cdc45abb320c4d4fc8b07ba9e145",
+    "span_id": "d91637ef61ebee93",
+    "parent_span_id": "a75358d08942a154",
+    "correlation_keys": {
+      "exec_id": null,
+      "execution_arn": null,
+      "request_id": null,
+      "xray_trace_id": "1-6b17cdc4-5abb320c4d4fc8b07ba9e145",
+      "otel_trace_id": "6b17cdc45abb320c4d4fc8b07ba9e145"
+    },
+    "network": null,
+    "ai_telemetry": null,
+    "detail": {
+      "namespace": null,
+      "origin": null,
+      "aws": {},
+      "annotations": null
+    }
+  },
+  {
+    "plane": "opentelemetry",
+    "source": "xray",
+    "resource_id": "Init",
+    "resource_type": "aws:xray",
+    "timestamp": "2026-12-08T09:28:38.463887+00:00",
+    "operation": "Init",
+    "status": "OK",
+    "duration_ms": 240.756,
+    "trace_id": "6b17cdc45abb320c4d4fc8b07ba9e145",
+    "span_id": "2dcb400ffe0acd6c",
+    "parent_span_id": "a75358d08942a154",
+    "correlation_keys": {
+      "exec_id": null,
+      "execution_arn": null,
+      "request_id": null,
+      "xray_trace_id": "1-6b17cdc4-5abb320c4d4fc8b07ba9e145",
+      "otel_trace_id": "6b17cdc45abb320c4d4fc8b07ba9e145"
+    },
+    "network": null,
+    "ai_telemetry": null,
+    "detail": {
+      "namespace": null,
+      "origin": null,
+      "aws": {},
+      "annotations": null
+    }
+  },
+  {
+    "plane": "opentelemetry",
+    "source": "xray",
+    "resource_id": "BedrockRuntime",
+    "resource_type": "AWS::BedrockRuntime",
+    "timestamp": "2026-12-08T09:28:40.147000+00:00",
+    "operation": "BedrockRuntime:Converse",
+    "status": "OK",
+    "duration_ms": 495.0,
+    "trace_id": "6b17cdc45abb320c4d4fc8b07ba9e145",
+    "span_id": "24207a421d0b70ec",
+    "parent_span_id": "215e72c4544b131e",
+    "correlation_keys": {
+      "exec_id": null,
+      "execution_arn": null,
+      "request_id": "745dda34-40f3-4c1e-b86b-8dbc291dd6d7",
+      "xray_trace_id": "1-6b17cdc4-5abb320c4d4fc8b07ba9e145",
+      "otel_trace_id": "6b17cdc45abb320c4d4fc8b07ba9e145"
+    },
+    "network": {
+      "http_method": null,
+      "url": null,
+      "client_ip": null,
+      "http_status": 200
+    },
+    "ai_telemetry": {
+      "provider": "aws.bedrock",
+      "operation": "Converse",
+      "model_id": null,
+      "region": "ap-southeast-2"
+    },
+    "detail": {
+      "namespace": null,
+      "origin": "AWS::BedrockRuntime",
+      "aws": {
+        "retries": 0,
+        "region": "ap-southeast-2",
+        "operation": "Converse",
+        "request_id": "745dda34-40f3-4c1e-b86b-8dbc291dd6d7"
+      },
+      "annotations": null
+    }
+  },
+  {
+    "plane": "opentelemetry",
+    "source": "xray",
+    "resource_id": "orch-step3-finalize",
+    "resource_type": "AWS::Lambda",
+    "timestamp": "2026-12-08T09:28:44.590000+00:00",
+    "operation": "orch-step3-finalize",
+    "status": "OK",
+    "duration_ms": 44.0,
+    "trace_id": "6b17cdcb3c34e07313cc1f633dd3fa70",
+    "span_id": "4c0c6cb44c170134",
+    "parent_span_id": "5495a6e05b43ac98",
+    "correlation_keys": {
+      "exec_id": null,
+      "execution_arn": null,
+      "request_id": "1d2ba6b1-f96e-4054-ad50-f08c31cd399c",
+      "xray_trace_id": "1-6b17cdcb-3c34e07313cc1f633dd3fa70",
+      "otel_trace_id": "6b17cdcb3c34e07313cc1f633dd3fa70"
+    },
+    "network": {
+      "http_method": null,
+      "url": null,
+      "client_ip": null,
+      "http_status": 200
+    },
+    "ai_telemetry": null,
+    "detail": {
+      "namespace": null,
+      "origin": "AWS::Lambda",
+      "aws": {
+        "request_id": "1d2ba6b1-f96e-4054-ad50-f08c31cd399c"
+      },
+      "annotations": null
+    }
+  },
+  {
+    "plane": "opentelemetry",
+    "source": "xray",
+    "resource_id": "orch-step1-prepare",
+    "resource_type": "AWS::Lambda::Function",
+    "timestamp": "2026-12-08T09:28:43.708745+00:00",
+    "operation": "orch-step1-prepare",
+    "status": "OK",
+    "duration_ms": 33.62,
+    "trace_id": "6b17cdcb3c34e07313cc1f633dd3fa70",
+    "span_id": "f333c781f44991b2",
+    "parent_span_id": "2232cba6b990de1e",
+    "correlation_keys": {
+      "exec_id": null,
+      "execution_arn": null,
+      "request_id": null,
+      "xray_trace_id": "1-6b17cdcb-3c34e07313cc1f633dd3fa70",
+      "otel_trace_id": "6b17cdcb3c34e07313cc1f633dd3fa70"
+    },
+    "network": null,
+    "ai_telemetry": null,
+    "detail": {
+      "namespace": null,
+      "origin": "AWS::Lambda::Function",
+      "aws": {
+        "account_id": "748862858542",
+        "function_arn": "arn:aws:lambda:ap-southeast-2:748862858542:function:orch-step1-prepare",
+        "cloudwatch_logs": [
+          {
+            "log_group": "/aws/lambda/orch-step1-prepare"
+          }
+        ],
+        "resource_names": [
+          "orch-step1-prepare"
+        ]
+      },
+      "annotations": {
+        "aws:responseLatency": 32.534,
+        "aws:runtimeOverhead": 0.498,
+        "aws:responseDuration": 0.087
+      }
+    }
+  },
+  {
+    "plane": "opentelemetry",
+    "source": "xray",
+    "resource_id": "Overhead",
+    "resource_type": "aws:xray",
+    "timestamp": "2026-12-08T09:28:43.740000+00:00",
+    "operation": "Overhead",
+    "status": "OK",
+    "duration_ms": 0.498,
+    "trace_id": "6b17cdcb3c34e07313cc1f633dd3fa70",
+    "span_id": "7342e6935474ea46",
+    "parent_span_id": "f333c781f44991b2",
+    "correlation_keys": {
+      "exec_id": null,
+      "execution_arn": null,
+      "request_id": null,
+      "xray_trace_id": "1-6b17cdcb-3c34e07313cc1f633dd3fa70",
+      "otel_trace_id": "6b17cdcb3c34e07313cc1f633dd3fa70"
+    },
+    "network": null,
+    "ai_telemetry": null,
+    "detail": {
+      "namespace": null,
+      "origin": null,
+      "aws": {},
+      "annotations": null
+    }
+  },
+  {
+    "plane": "opentelemetry",
+    "source": "xray",
+    "resource_id": "orch-step1-prepare",
+    "resource_type": "AWS::Lambda",
+    "timestamp": "2026-12-08T09:28:43.702000+00:00",
+    "operation": "orch-step1-prepare",
+    "status": "OK",
+    "duration_ms": 42.0,
+    "trace_id": "6b17cdcb3c34e07313cc1f633dd3fa70",
+    "span_id": "2232cba6b990de1e",
+    "parent_span_id": "7e0153928d1d27c4",
+    "correlation_keys": {
+      "exec_id": null,
+      "execution_arn": null,
+      "request_id": "ffba5e73-6bdf-4402-9839-08693b49da72",
+      "xray_trace_id": "1-6b17cdcb-3c34e07313cc1f633dd3fa70",
+      "otel_trace_id": "6b17cdcb3c34e07313cc1f633dd3fa70"
+    },
+    "network": {
+      "http_method": null,
+      "url": null,
+      "client_ip": null,
+      "http_status": 200
+    },
+    "ai_telemetry": null,
+    "detail": {
+      "namespace": null,
+      "origin": "AWS::Lambda",
+      "aws": {
+        "request_id": "ffba5e73-6bdf-4402-9839-08693b49da72"
+      },
+      "annotations": null
+    }
+  },
+  {
+    "plane": "opentelemetry",
+    "source": "xray",
+    "resource_id": "orch-ai-workflow",
+    "resource_type": "AWS::StepFunctions::StateMachine",
+    "timestamp": "2026-12-08T09:28:43.581000+00:00",
+    "operation": "orch-ai-workflow",
+    "status": "OK",
+    "duration_ms": 1108.0,
+    "trace_id": "6b17cdcb3c34e07313cc1f633dd3fa70",
+    "span_id": "c2b80f76f084f4ff",
+    "parent_span_id": "45195d2825f44c71",
+    "correlation_keys": {
+      "exec_id": null,
+      "execution_arn": null,
+      "request_id": null,
+      "xray_trace_id": "1-6b17cdcb-3c34e07313cc1f633dd3fa70",
+      "otel_trace_id": "6b17cdcb3c34e07313cc1f633dd3fa70"
+    },
+    "network": null,
+    "ai_telemetry": null,
+    "detail": {
+      "namespace": null,
+      "origin": "AWS::StepFunctions::StateMachine",
+      "aws": {
+        "resource_arn": "arn:aws:states:ap-southeast-2:748862858542:execution:orch-ai-workflow:exec-4393355ea6cb"
+      },
+      "annotations": null
+    }
+  },
+  {
+    "plane": "opentelemetry",
+    "source": "xray",
+    "resource_id": "EvaluateOutcome",
+    "resource_type": "aws:xray",
+    "timestamp": "2026-12-08T09:28:44.490000+00:00",
+    "operation": "EvaluateOutcome",
+    "status": "OK",
+    "duration_ms": 0.0,
+    "trace_id": "6b17cdcb3c34e07313cc1f633dd3fa70",
+    "span_id": "c81fe766abccf4cb",
+    "parent_span_id": "c2b80f76f084f4ff",
+    "correlation_keys": {
+      "exec_id": null,
+      "execution_arn": null,
+      "request_id": null,
+      "xray_trace_id": "1-6b17cdcb-3c34e07313cc1f633dd3fa70",
+      "otel_trace_id": "6b17cdcb3c34e07313cc1f633dd3fa70"
+    },
+    "network": null,
+    "ai_telemetry": null,
+    "detail": {
+      "namespace": null,
+      "origin": null,
+      "aws": {},
+      "annotations": null
+    }
+  },
+  {
+    "plane": "opentelemetry",
+    "source": "xray",
+    "resource_id": "InvokeBedrock",
+    "resource_type": "aws:xray",
+    "timestamp": "2026-12-08T09:28:43.764000+00:00",
+    "operation": "InvokeBedrock",
+    "status": "OK",
+    "duration_ms": 726.0,
+    "trace_id": "6b17cdcb3c34e07313cc1f633dd3fa70",
+    "span_id": "9290a8b0b9c10a15",
+    "parent_span_id": "c2b80f76f084f4ff",
+    "correlation_keys": {
+      "exec_id": null,
+      "execution_arn": null,
+      "request_id": null,
+      "xray_trace_id": "1-6b17cdcb-3c34e07313cc1f633dd3fa70",
+      "otel_trace_id": "6b17cdcb3c34e07313cc1f633dd3fa70"
+    },
+    "network": null,
+    "ai_telemetry": {
+      "provider": "aws.bedrock",
+      "operation": "InvokeBedrock",
+      "model_id": null,
+      "region": null
+    },
+    "detail": {
+      "namespace": null,
+      "origin": null,
+      "aws": {},
+      "annotations": null
+    }
+  },
+  {
+    "plane": "opentelemetry",
+    "source": "xray",
+    "resource_id": "BedrockRuntime",
+    "resource_type": "aws",
+    "timestamp": "2026-12-08T09:28:43.831000+00:00",
+    "operation": "BedrockRuntime:Converse",
+    "status": "OK",
+    "duration_ms": 637.0,
+    "trace_id": "6b17cdcb3c34e07313cc1f633dd3fa70",
+    "span_id": "5fc35e5e40fac44a",
+    "parent_span_id": "9290a8b0b9c10a15",
+    "correlation_keys": {
+      "exec_id": null,
+      "execution_arn": null,
+      "request_id": "d7d7ca7d-ff65-4a5d-9770-1c9006cc3a4a",
+      "xray_trace_id": "1-6b17cdcb-3c34e07313cc1f633dd3fa70",
+      "otel_trace_id": "6b17cdcb3c34e07313cc1f633dd3fa70"
+    },
+    "network": {
+      "http_method": null,
+      "url": null,
+      "client_ip": null,
+      "http_status": 200
+    },
+    "ai_telemetry": {
+      "provider": "aws.bedrock",
+      "operation": "Converse",
+      "model_id": null,
+      "region": "ap-southeast-2"
+    },
+    "detail": {
+      "namespace": "aws",
+      "origin": null,
+      "aws": {
+        "retries": 0,
+        "region": "ap-southeast-2",
+        "operation": "Converse",
+        "request_id": "d7d7ca7d-ff65-4a5d-9770-1c9006cc3a4a"
+      },
+      "annotations": null
+    }
+  },
+  {
+    "plane": "opentelemetry",
+    "source": "xray",
+    "resource_id": "PreparePrompt",
+    "resource_type": "aws:xray",
+    "timestamp": "2026-12-08T09:28:43.619000+00:00",
+    "operation": "PreparePrompt",
+    "status": "OK",
+    "duration_ms": 145.0,
+    "trace_id": "6b17cdcb3c34e07313cc1f633dd3fa70",
+    "span_id": "f1788e4725c91e6a",
+    "parent_span_id": "c2b80f76f084f4ff",
+    "correlation_keys": {
+      "exec_id": null,
+      "execution_arn": null,
+      "request_id": null,
+      "xray_trace_id": "1-6b17cdcb-3c34e07313cc1f633dd3fa70",
+      "otel_trace_id": "6b17cdcb3c34e07313cc1f633dd3fa70"
+    },
+    "network": null,
+    "ai_telemetry": null,
+    "detail": {
+      "namespace": null,
+      "origin": null,
+      "aws": {},
+      "annotations": null
+    }
+  },
+  {
+    "plane": "opentelemetry",
+    "source": "xray",
+    "resource_id": "Lambda",
+    "resource_type": "aws",
+    "timestamp": "2026-12-08T09:28:43.679000+00:00",
+    "operation": "Lambda:Invoke",
+    "status": "OK",
+    "duration_ms": 67.0,
+    "trace_id": "6b17cdcb3c34e07313cc1f633dd3fa70",
+    "span_id": "7e0153928d1d27c4",
+    "parent_span_id": "f1788e4725c91e6a",
+    "correlation_keys": {
+      "exec_id": null,
+      "execution_arn": null,
+      "request_id": "ffba5e73-6bdf-4402-9839-08693b49da72",
+      "xray_trace_id": "1-6b17cdcb-3c34e07313cc1f633dd3fa70",
+      "otel_trace_id": "6b17cdcb3c34e07313cc1f633dd3fa70"
+    },
+    "network": {
+      "http_method": null,
+      "url": null,
+      "client_ip": null,
+      "http_status": 200
+    },
+    "ai_telemetry": null,
+    "detail": {
+      "namespace": "aws",
+      "origin": null,
+      "aws": {
+        "retries": 0,
+        "log_type": "Tail",
+        "status_code": 200,
+        "account_id": "748862858542",
+        "function_name": "arn:aws:lambda:ap-southeast-2:748862858542:function:orch-step1-prepare",
+        "invocation_type": "RequestResponse",
+        "region": "ap-southeast-2",
+        "operation": "Invoke",
+        "request_id": "ffba5e73-6bdf-4402-9839-08693b49da72",
+        "resource_names": [
+          "orch-step1-prepare"
+        ]
+      },
+      "annotations": null
+    }
+  },
+  {
+    "plane": "opentelemetry",
+    "source": "xray",
+    "resource_id": "FinalizeTrace",
+    "resource_type": "aws:xray",
+    "timestamp": "2026-12-08T09:28:44.490000+00:00",
+    "operation": "FinalizeTrace",
+    "status": "OK",
+    "duration_ms": 165.0,
+    "trace_id": "6b17cdcb3c34e07313cc1f633dd3fa70",
+    "span_id": "32d79d8f8c7f0182",
+    "parent_span_id": "c2b80f76f084f4ff",
+    "correlation_keys": {
+      "exec_id": null,
+      "execution_arn": null,
+      "request_id": null,
+      "xray_trace_id": "1-6b17cdcb-3c34e07313cc1f633dd3fa70",
+      "otel_trace_id": "6b17cdcb3c34e07313cc1f633dd3fa70"
+    },
+    "network": null,
+    "ai_telemetry": null,
+    "detail": {
+      "namespace": null,
+      "origin": null,
+      "aws": {},
+      "annotations": null
+    }
+  },
+  {
+    "plane": "opentelemetry",
+    "source": "xray",
+    "resource_id": "Lambda",
+    "resource_type": "aws",
+    "timestamp": "2026-12-08T09:28:44.575000+00:00",
+    "operation": "Lambda:Invoke",
+    "status": "OK",
+    "duration_ms": 60.0,
+    "trace_id": "6b17cdcb3c34e07313cc1f633dd3fa70",
+    "span_id": "5495a6e05b43ac98",
+    "parent_span_id": "32d79d8f8c7f0182",
+    "correlation_keys": {
+      "exec_id": null,
+      "execution_arn": null,
+      "request_id": "1d2ba6b1-f96e-4054-ad50-f08c31cd399c",
+      "xray_trace_id": "1-6b17cdcb-3c34e07313cc1f633dd3fa70",
+      "otel_trace_id": "6b17cdcb3c34e07313cc1f633dd3fa70"
+    },
+    "network": {
+      "http_method": null,
+      "url": null,
+      "client_ip": null,
+      "http_status": 200
+    },
+    "ai_telemetry": null,
+    "detail": {
+      "namespace": "aws",
+      "origin": null,
+      "aws": {
+        "retries": 0,
+        "log_type": "Tail",
+        "status_code": 200,
+        "account_id": "748862858542",
+        "function_name": "arn:aws:lambda:ap-southeast-2:748862858542:function:orch-step3-finalize",
+        "invocation_type": "RequestResponse",
+        "region": "ap-southeast-2",
+        "operation": "Invoke",
+        "request_id": "1d2ba6b1-f96e-4054-ad50-f08c31cd399c",
+        "resource_names": [
+          "orch-step3-finalize"
+        ]
+      },
+      "annotations": null
+    }
+  },
+  {
+    "plane": "opentelemetry",
+    "source": "xray",
+    "resource_id": "orch-api-trigger",
+    "resource_type": "AWS::Lambda",
+    "timestamp": "2026-12-08T09:28:43.571000+00:00",
+    "operation": "orch-api-trigger",
+    "status": "OK",
+    "duration_ms": 38.0,
+    "trace_id": "6b17cdcb3c34e07313cc1f633dd3fa70",
+    "span_id": "5151b0f19c8d57d9",
+    "parent_span_id": null,
+    "correlation_keys": {
+      "exec_id": null,
+      "execution_arn": null,
+      "request_id": "b5988112-b8fd-496e-87a5-7c741b2f1aa3",
+      "xray_trace_id": "1-6b17cdcb-3c34e07313cc1f633dd3fa70",
+      "otel_trace_id": "6b17cdcb3c34e07313cc1f633dd3fa70"
+    },
+    "network": {
+      "http_method": null,
+      "url": null,
+      "client_ip": null,
+      "http_status": 200
+    },
+    "ai_telemetry": null,
+    "detail": {
+      "namespace": null,
+      "origin": "AWS::Lambda",
+      "aws": {
+        "request_id": "b5988112-b8fd-496e-87a5-7c741b2f1aa3"
+      },
+      "annotations": null
+    }
+  },
+  {
+    "plane": "opentelemetry",
+    "source": "xray",
+    "resource_id": "orch-api-trigger",
+    "resource_type": "AWS::Lambda::Function",
+    "timestamp": "2026-12-08T09:28:43.576796+00:00",
+    "operation": "orch-api-trigger",
+    "status": "OK",
+    "duration_ms": 33.607,
+    "trace_id": "6b17cdcb3c34e07313cc1f633dd3fa70",
+    "span_id": "45195d2825f44c71",
+    "parent_span_id": "5151b0f19c8d57d9",
+    "correlation_keys": {
+      "exec_id": null,
+      "execution_arn": null,
+      "request_id": null,
+      "xray_trace_id": "1-6b17cdcb-3c34e07313cc1f633dd3fa70",
+      "otel_trace_id": "6b17cdcb3c34e07313cc1f633dd3fa70"
+    },
+    "network": null,
+    "ai_telemetry": null,
+    "detail": {
+      "namespace": null,
+      "origin": "AWS::Lambda::Function",
+      "aws": {
+        "account_id": "748862858542",
+        "function_arn": "arn:aws:lambda:ap-southeast-2:748862858542:function:orch-api-trigger",
+        "cloudwatch_logs": [
+          {
+            "log_group": "/aws/lambda/orch-api-trigger"
+          }
+        ],
+        "resource_names": [
+          "orch-api-trigger"
+        ]
+      },
+      "annotations": {
+        "aws:responseLatency": 32.5,
+        "aws:runtimeOverhead": 0.576,
+        "aws:responseDuration": 0.075
+      }
+    }
+  },
+  {
+    "plane": "opentelemetry",
+    "source": "xray",
+    "resource_id": "Overhead",
+    "resource_type": "aws:xray",
+    "timestamp": "2026-12-08T09:28:43.609000+00:00",
+    "operation": "Overhead",
+    "status": "OK",
+    "duration_ms": 0.576,
+    "trace_id": "6b17cdcb3c34e07313cc1f633dd3fa70",
+    "span_id": "12914f9624f6a5a6",
+    "parent_span_id": "45195d2825f44c71",
+    "correlation_keys": {
+      "exec_id": null,
+      "execution_arn": null,
+      "request_id": null,
+      "xray_trace_id": "1-6b17cdcb-3c34e07313cc1f633dd3fa70",
+      "otel_trace_id": "6b17cdcb3c34e07313cc1f633dd3fa70"
+    },
+    "network": null,
+    "ai_telemetry": null,
+    "detail": {
+      "namespace": null,
+      "origin": null,
+      "aws": {},
+      "annotations": null
+    }
+  },
+  {
+    "plane": "opentelemetry",
+    "source": "xray",
+    "resource_id": "orch-step3-finalize",
+    "resource_type": "AWS::Lambda::Function",
+    "timestamp": "2026-12-08T09:28:44.597292+00:00",
+    "operation": "orch-step3-finalize",
+    "status": "OK",
+    "duration_ms": 34.639,
+    "trace_id": "6b17cdcb3c34e07313cc1f633dd3fa70",
+    "span_id": "c864933f27c7143c",
+    "parent_span_id": "4c0c6cb44c170134",
+    "correlation_keys": {
+      "exec_id": null,
+      "execution_arn": null,
+      "request_id": null,
+      "xray_trace_id": "1-6b17cdcb-3c34e07313cc1f633dd3fa70",
+      "otel_trace_id": "6b17cdcb3c34e07313cc1f633dd3fa70"
+    },
+    "network": null,
+    "ai_telemetry": null,
+    "detail": {
+      "namespace": null,
+      "origin": "AWS::Lambda::Function",
+      "aws": {
+        "account_id": "748862858542",
+        "function_arn": "arn:aws:lambda:ap-southeast-2:748862858542:function:orch-step3-finalize",
+        "cloudwatch_logs": [
+          {
+            "log_group": "/aws/lambda/orch-step3-finalize"
+          }
+        ],
+        "resource_names": [
+          "orch-step3-finalize"
+        ]
+      },
+      "annotations": {
+        "aws:responseLatency": 33.66,
+        "aws:runtimeOverhead": 0.513,
+        "aws:responseDuration": 0.067
+      }
+    }
+  },
+  {
+    "plane": "opentelemetry",
+    "source": "xray",
+    "resource_id": "Overhead",
+    "resource_type": "aws:xray",
+    "timestamp": "2026-12-08T09:28:44.630000+00:00",
+    "operation": "Overhead",
+    "status": "OK",
+    "duration_ms": 0.513,
+    "trace_id": "6b17cdcb3c34e07313cc1f633dd3fa70",
+    "span_id": "b0d776fc8d0dfe3a",
+    "parent_span_id": "c864933f27c7143c",
+    "correlation_keys": {
+      "exec_id": null,
+      "execution_arn": null,
+      "request_id": null,
+      "xray_trace_id": "1-6b17cdcb-3c34e07313cc1f633dd3fa70",
+      "otel_trace_id": "6b17cdcb3c34e07313cc1f633dd3fa70"
+    },
+    "network": null,
+    "ai_telemetry": null,
+    "detail": {
+      "namespace": null,
+      "origin": null,
+      "aws": {},
+      "annotations": null
+    }
+  },
+  {
+    "plane": "opentelemetry",
+    "source": "xray",
+    "resource_id": "BedrockRuntime",
+    "resource_type": "AWS::BedrockRuntime",
+    "timestamp": "2026-12-08T09:28:43.831000+00:00",
+    "operation": "BedrockRuntime:Converse",
+    "status": "OK",
+    "duration_ms": 637.0,
+    "trace_id": "6b17cdcb3c34e07313cc1f633dd3fa70",
+    "span_id": "3563bbc3183fe535",
+    "parent_span_id": "5fc35e5e40fac44a",
+    "correlation_keys": {
+      "exec_id": null,
+      "execution_arn": null,
+      "request_id": "d7d7ca7d-ff65-4a5d-9770-1c9006cc3a4a",
+      "xray_trace_id": "1-6b17cdcb-3c34e07313cc1f633dd3fa70",
+      "otel_trace_id": "6b17cdcb3c34e07313cc1f633dd3fa70"
+    },
+    "network": {
+      "http_method": null,
+      "url": null,
+      "client_ip": null,
+      "http_status": 200
+    },
+    "ai_telemetry": {
+      "provider": "aws.bedrock",
+      "operation": "Converse",
+      "model_id": null,
+      "region": "ap-southeast-2"
+    },
+    "detail": {
+      "namespace": null,
+      "origin": "AWS::BedrockRuntime",
+      "aws": {
+        "retries": 0,
+        "region": "ap-southeast-2",
+        "operation": "Converse",
+        "request_id": "d7d7ca7d-ff65-4a5d-9770-1c9006cc3a4a"
+      },
+      "annotations": null
+    }
+  },
+  {
+    "plane": "opentelemetry",
+    "source": "xray",
+    "resource_id": "orch-plain-health-workflow",
+    "resource_type": "AWS::StepFunctions::StateMachine",
+    "timestamp": "2026-12-08T09:28:46.266000+00:00",
+    "operation": "orch-plain-health-workflow",
+    "status": "OK",
+    "duration_ms": 158.0,
+    "trace_id": "6b17cdce13d253b87c143d96672aa451",
+    "span_id": "757aeb26cd534604",
+    "parent_span_id": null,
+    "correlation_keys": {
+      "exec_id": null,
+      "execution_arn": null,
+      "request_id": null,
+      "xray_trace_id": "1-6b17cdce-13d253b87c143d96672aa451",
+      "otel_trace_id": "6b17cdce13d253b87c143d96672aa451"
+    },
+    "network": null,
+    "ai_telemetry": null,
+    "detail": {
+      "namespace": null,
+      "origin": "AWS::StepFunctions::StateMachine",
+      "aws": {
+        "resource_arn": "arn:aws:states:ap-southeast-2:748862858542:execution:orch-plain-health-workflow:9ba38e71-502a-4546-879e-e64b684f6a65"
+      },
+      "annotations": null
+    }
+  },
+  {
+    "plane": "opentelemetry",
+    "source": "xray",
+    "resource_id": "HealthCheck",
+    "resource_type": "aws:xray",
+    "timestamp": "2026-12-08T09:28:46.351000+00:00",
+    "operation": "HealthCheck",
+    "status": "OK",
+    "duration_ms": 0.0,
+    "trace_id": "6b17cdce13d253b87c143d96672aa451",
+    "span_id": "ffb7270ac75b4586",
+    "parent_span_id": "757aeb26cd534604",
+    "correlation_keys": {
+      "exec_id": null,
+      "execution_arn": null,
+      "request_id": null,
+      "xray_trace_id": "1-6b17cdce-13d253b87c143d96672aa451",
+      "otel_trace_id": "6b17cdce13d253b87c143d96672aa451"
+    },
+    "network": null,
+    "ai_telemetry": null,
+    "detail": {
+      "namespace": null,
+      "origin": null,
+      "aws": {},
+      "annotations": null
+    }
+  },
+  {
+    "plane": "opentelemetry",
+    "source": "xray",
+    "resource_id": "Healthy",
+    "resource_type": "aws:xray",
+    "timestamp": "2026-12-08T09:28:46.351000+00:00",
+    "operation": "Healthy",
+    "status": "OK",
+    "duration_ms": 0.0,
+    "trace_id": "6b17cdce13d253b87c143d96672aa451",
+    "span_id": "c369414763822794",
+    "parent_span_id": "757aeb26cd534604",
+    "correlation_keys": {
+      "exec_id": null,
+      "execution_arn": null,
+      "request_id": null,
+      "xray_trace_id": "1-6b17cdce-13d253b87c143d96672aa451",
+      "otel_trace_id": "6b17cdce13d253b87c143d96672aa451"
+    },
+    "network": null,
+    "ai_telemetry": null,
+    "detail": {
+      "namespace": null,
+      "origin": null,
+      "aws": {},
+      "annotations": null
+    }
+  }
+]

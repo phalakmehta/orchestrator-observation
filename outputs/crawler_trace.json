@@ -1,0 +1,958 @@
+{
+  "service": "orchestration-crawler",
+  "spans": [
+    {
+      "name": "aws.stepfunctions.ListStateMachines",
+      "trace_id": "3c3d33c3b4464de0c610770bc4e2abab",
+      "span_id": "a37fc3e0923c52f9",
+      "parent_span_id": "f1b2e82adb4049e2",
+      "start_time_unix_nano": 1796722215184734800,
+      "end_time_unix_nano": 1796722217014005700,
+      "duration_ms": 1829.271,
+      "status": "OK",
+      "attributes": {
+        "rpc.system": "aws-api",
+        "rpc.service": "stepfunctions",
+        "rpc.method": "ListStateMachines"
+      }
+    },
+    {
+      "name": "aws.stepfunctions.DescribeStateMachine",
+      "trace_id": "3c3d33c3b4464de0c610770bc4e2abab",
+      "span_id": "6932c5c63245d9ad",
+      "parent_span_id": "f1b2e82adb4049e2",
+      "start_time_unix_nano": 1796722217014005700,
+      "end_time_unix_nano": 1796722217214031800,
+      "duration_ms": 200.026,
+      "status": "OK",
+      "attributes": {
+        "rpc.system": "aws-api",
+        "rpc.service": "stepfunctions",
+        "rpc.method": "DescribeStateMachine"
+      }
+    },
+    {
+      "name": "aws.stepfunctions.ListExecutions",
+      "trace_id": "3c3d33c3b4464de0c610770bc4e2abab",
+      "span_id": "4fc04d0f8e3f912b",
+      "parent_span_id": "f1b2e82adb4049e2",
+      "start_time_unix_nano": 1796722217214031800,
+      "end_time_unix_nano": 1796722217428246600,
+      "duration_ms": 214.215,
+      "status": "OK",
+      "attributes": {
+        "rpc.system": "aws-api",
+        "rpc.service": "stepfunctions",
+        "rpc.method": "ListExecutions"
+      }
+    },
+    {
+      "name": "aws.iam.ListRolePolicies",
+      "trace_id": "3c3d33c3b4464de0c610770bc4e2abab",
+      "span_id": "18c050745e33bb4d",
+      "parent_span_id": "f1b2e82adb4049e2",
+      "start_time_unix_nano": 1796722217432406100,
+      "end_time_unix_nano": 1796722219376616100,
+      "duration_ms": 1944.21,
+      "status": "OK",
+      "attributes": {
+        "rpc.system": "aws-api",
+        "rpc.service": "iam",
+        "rpc.method": "ListRolePolicies"
+      }
+    },
+    {
+      "name": "aws.iam.GetRolePolicy",
+      "trace_id": "3c3d33c3b4464de0c610770bc4e2abab",
+      "span_id": "dc8c3f7edd8682d5",
+      "parent_span_id": "f1b2e82adb4049e2",
+      "start_time_unix_nano": 1796722219376616100,
+      "end_time_unix_nano": 1796722219680607000,
+      "duration_ms": 303.991,
+      "status": "OK",
+      "attributes": {
+        "rpc.system": "aws-api",
+        "rpc.service": "iam",
+        "rpc.method": "GetRolePolicy"
+      }
+    },
+    {
+      "name": "aws.iam.ListAttachedRolePolicies",
+      "trace_id": "3c3d33c3b4464de0c610770bc4e2abab",
+      "span_id": "daf5a65b8749435d",
+      "parent_span_id": "f1b2e82adb4049e2",
+      "start_time_unix_nano": 1796722219680607000,
+      "end_time_unix_nano": 1796722219937018800,
+      "duration_ms": 256.412,
+      "status": "OK",
+      "attributes": {
+        "rpc.system": "aws-api",
+        "rpc.service": "iam",
+        "rpc.method": "ListAttachedRolePolicies"
+      }
+    },
+    {
+      "name": "aws.stepfunctions.DescribeStateMachine",
+      "trace_id": "3c3d33c3b4464de0c610770bc4e2abab",
+      "span_id": "d15ae7fce9330086",
+      "parent_span_id": "f1b2e82adb4049e2",
+      "start_time_unix_nano": 1796722219937018800,
+      "end_time_unix_nano": 1796722220120792700,
+      "duration_ms": 183.774,
+      "status": "OK",
+      "attributes": {
+        "rpc.system": "aws-api",
+        "rpc.service": "stepfunctions",
+        "rpc.method": "DescribeStateMachine"
+      }
+    },
+    {
+      "name": "aws.stepfunctions.ListExecutions",
+      "trace_id": "3c3d33c3b4464de0c610770bc4e2abab",
+      "span_id": "2fdee92e31ce626c",
+      "parent_span_id": "f1b2e82adb4049e2",
+      "start_time_unix_nano": 1796722220120792700,
+      "end_time_unix_nano": 1796722220330400300,
+      "duration_ms": 209.608,
+      "status": "OK",
+      "attributes": {
+        "rpc.system": "aws-api",
+        "rpc.service": "stepfunctions",
+        "rpc.method": "ListExecutions"
+      }
+    },
+    {
+      "name": "aws.iam.ListRolePolicies",
+      "trace_id": "3c3d33c3b4464de0c610770bc4e2abab",
+      "span_id": "556b07c908dd78d8",
+      "parent_span_id": "f1b2e82adb4049e2",
+      "start_time_unix_nano": 1796722220337634200,
+      "end_time_unix_nano": 1796722220595595200,
+      "duration_ms": 257.961,
+      "status": "OK",
+      "attributes": {
+        "rpc.system": "aws-api",
+        "rpc.service": "iam",
+        "rpc.method": "ListRolePolicies"
+      }
+    },
+    {
+      "name": "aws.iam.GetRolePolicy",
+      "trace_id": "3c3d33c3b4464de0c610770bc4e2abab",
+      "span_id": "ce5931385d94acd2",
+      "parent_span_id": "f1b2e82adb4049e2",
+      "start_time_unix_nano": 1796722220595595200,
+      "end_time_unix_nano": 1796722220864388700,
+      "duration_ms": 268.793,
+      "status": "OK",
+      "attributes": {
+        "rpc.system": "aws-api",
+        "rpc.service": "iam",
+        "rpc.method": "GetRolePolicy"
+      }
+    },
+    {
+      "name": "aws.iam.ListAttachedRolePolicies",
+      "trace_id": "3c3d33c3b4464de0c610770bc4e2abab",
+      "span_id": "73e4b6cc8617bbca",
+      "parent_span_id": "f1b2e82adb4049e2",
+      "start_time_unix_nano": 1796722220864388700,
+      "end_time_unix_nano": 1796722221112454800,
+      "duration_ms": 248.066,
+      "status": "OK",
+      "attributes": {
+        "rpc.system": "aws-api",
+        "rpc.service": "iam",
+        "rpc.method": "ListAttachedRolePolicies"
+      }
+    },
+    {
+      "name": "discover_state_machines",
+      "trace_id": "3c3d33c3b4464de0c610770bc4e2abab",
+      "span_id": "f1b2e82adb4049e2",
+      "parent_span_id": "8e8f712ea5d54a84",
+      "start_time_unix_nano": 1796722215184734800,
+      "end_time_unix_nano": 1796722221112454800,
+      "duration_ms": 5927.72,
+      "status": "UNSET",
+      "attributes": {}
+    },
+    {
+      "name": "aws.apigatewayv2.GetApis",
+      "trace_id": "3c3d33c3b4464de0c610770bc4e2abab",
+      "span_id": "ca8e9d43dd23f20f",
+      "parent_span_id": "12f6e04f2b6fca3b",
+      "start_time_unix_nano": 1796722221112454800,
+      "end_time_unix_nano": 1796722222681512300,
+      "duration_ms": 1569.057,
+      "status": "OK",
+      "attributes": {
+        "rpc.system": "aws-api",
+        "rpc.service": "apigatewayv2",
+        "rpc.method": "GetApis"
+      }
+    },
+    {
+      "name": "aws.apigatewayv2.GetStages",
+      "trace_id": "3c3d33c3b4464de0c610770bc4e2abab",
+      "span_id": "500bb9556719e554",
+      "parent_span_id": "12f6e04f2b6fca3b",
+      "start_time_unix_nano": 1796722222682093800,
+      "end_time_unix_nano": 1796722223062528600,
+      "duration_ms": 380.435,
+      "status": "OK",
+      "attributes": {
+        "rpc.system": "aws-api",
+        "rpc.service": "apigatewayv2",
+        "rpc.method": "GetStages"
+      }
+    },
+    {
+      "name": "aws.apigatewayv2.GetIntegrations",
+      "trace_id": "3c3d33c3b4464de0c610770bc4e2abab",
+      "span_id": "f3d931a16fcbae1e",
+      "parent_span_id": "12f6e04f2b6fca3b",
+      "start_time_unix_nano": 1796722223062528600,
+      "end_time_unix_nano": 1796722223299767000,
+      "duration_ms": 237.238,
+      "status": "OK",
+      "attributes": {
+        "rpc.system": "aws-api",
+        "rpc.service": "apigatewayv2",
+        "rpc.method": "GetIntegrations"
+      }
+    },
+    {
+      "name": "aws.apigatewayv2.GetStages",
+      "trace_id": "3c3d33c3b4464de0c610770bc4e2abab",
+      "span_id": "17ea03b8cb837294",
+      "parent_span_id": "12f6e04f2b6fca3b",
+      "start_time_unix_nano": 1796722223300310100,
+      "end_time_unix_nano": 1796722223673368500,
+      "duration_ms": 373.058,
+      "status": "OK",
+      "attributes": {
+        "rpc.system": "aws-api",
+        "rpc.service": "apigatewayv2",
+        "rpc.method": "GetStages"
+      }
+    },
+    {
+      "name": "aws.apigatewayv2.GetIntegrations",
+      "trace_id": "3c3d33c3b4464de0c610770bc4e2abab",
+      "span_id": "9182916fc1513afc",
+      "parent_span_id": "12f6e04f2b6fca3b",
+      "start_time_unix_nano": 1796722223673368500,
+      "end_time_unix_nano": 1796722223915708400,
+      "duration_ms": 242.34,
+      "status": "OK",
+      "attributes": {
+        "rpc.system": "aws-api",
+        "rpc.service": "apigatewayv2",
+        "rpc.method": "GetIntegrations"
+      }
+    },
+    {
+      "name": "discover_api_gateways",
+      "trace_id": "3c3d33c3b4464de0c610770bc4e2abab",
+      "span_id": "12f6e04f2b6fca3b",
+      "parent_span_id": "8e8f712ea5d54a84",
+      "start_time_unix_nano": 1796722221112454800,
+      "end_time_unix_nano": 1796722223915708400,
+      "duration_ms": 2803.254,
+      "status": "UNSET",
+      "attributes": {}
+    },
+    {
+      "name": "aws.lambda.GetFunction",
+      "trace_id": "3c3d33c3b4464de0c610770bc4e2abab",
+      "span_id": "f612c9554016dfec",
+      "parent_span_id": "2f2fb75493a0f0c1",
+      "start_time_unix_nano": 1796722223921374000,
+      "end_time_unix_nano": 1796722225445589900,
+      "duration_ms": 1524.216,
+      "status": "OK",
+      "attributes": {
+        "rpc.system": "aws-api",
+        "rpc.service": "lambda",
+        "rpc.method": "GetFunction"
+      }
+    },
+    {
+      "name": "aws.iam.ListRolePolicies",
+      "trace_id": "3c3d33c3b4464de0c610770bc4e2abab",
+      "span_id": "883b2e2806f7a7ce",
+      "parent_span_id": "2f2fb75493a0f0c1",
+      "start_time_unix_nano": 1796722225445589900,
+      "end_time_unix_nano": 1796722225695780300,
+      "duration_ms": 250.19,
+      "status": "OK",
+      "attributes": {
+        "rpc.system": "aws-api",
+        "rpc.service": "iam",
+        "rpc.method": "ListRolePolicies"
+      }
+    },
+    {
+      "name": "aws.iam.GetRolePolicy",
+      "trace_id": "3c3d33c3b4464de0c610770bc4e2abab",
+      "span_id": "21103afbb70ea143",
+      "parent_span_id": "2f2fb75493a0f0c1",
+      "start_time_unix_nano": 1796722225695780300,
+      "end_time_unix_nano": 1796722226029400200,
+      "duration_ms": 333.62,
+      "status": "OK",
+      "attributes": {
+        "rpc.system": "aws-api",
+        "rpc.service": "iam",
+        "rpc.method": "GetRolePolicy"
+      }
+    },
+    {
+      "name": "aws.iam.ListAttachedRolePolicies",
+      "trace_id": "3c3d33c3b4464de0c610770bc4e2abab",
+      "span_id": "a3e26c4683b9d579",
+      "parent_span_id": "2f2fb75493a0f0c1",
+      "start_time_unix_nano": 1796722226029400200,
+      "end_time_unix_nano": 1796722226297923300,
+      "duration_ms": 268.523,
+      "status": "OK",
+      "attributes": {
+        "rpc.system": "aws-api",
+        "rpc.service": "iam",
+        "rpc.method": "ListAttachedRolePolicies"
+      }
+    },
+    {
+      "name": "aws.lambda.GetFunction",
+      "trace_id": "3c3d33c3b4464de0c610770bc4e2abab",
+      "span_id": "09542d81ae8ab5ea",
+      "parent_span_id": "2f2fb75493a0f0c1",
+      "start_time_unix_nano": 1796722226297923300,
+      "end_time_unix_nano": 1796722226562734500,
+      "duration_ms": 264.811,
+      "status": "OK",
+      "attributes": {
+        "rpc.system": "aws-api",
+        "rpc.service": "lambda",
+        "rpc.method": "GetFunction"
+      }
+    },
+    {
+      "name": "aws.iam.ListRolePolicies",
+      "trace_id": "3c3d33c3b4464de0c610770bc4e2abab",
+      "span_id": "dbec9e9bb62696a7",
+      "parent_span_id": "2f2fb75493a0f0c1",
+      "start_time_unix_nano": 1796722226569783200,
+      "end_time_unix_nano": 1796722226847777200,
+      "duration_ms": 277.994,
+      "status": "OK",
+      "attributes": {
+        "rpc.system": "aws-api",
+        "rpc.service": "iam",
+        "rpc.method": "ListRolePolicies"
+      }
+    },
+    {
+      "name": "aws.iam.GetRolePolicy",
+      "trace_id": "3c3d33c3b4464de0c610770bc4e2abab",
+      "span_id": "f8ea98d4ba1da709",
+      "parent_span_id": "2f2fb75493a0f0c1",
+      "start_time_unix_nano": 1796722226847777200,
+      "end_time_unix_nano": 1796722227154597100,
+      "duration_ms": 306.82,
+      "status": "OK",
+      "attributes": {
+        "rpc.system": "aws-api",
+        "rpc.service": "iam",
+        "rpc.method": "GetRolePolicy"
+      }
+    },
+    {
+      "name": "aws.iam.ListAttachedRolePolicies",
+      "trace_id": "3c3d33c3b4464de0c610770bc4e2abab",
+      "span_id": "57ec50d50c8d98df",
+      "parent_span_id": "2f2fb75493a0f0c1",
+      "start_time_unix_nano": 1796722227155150400,
+      "end_time_unix_nano": 1796722227459268100,
+      "duration_ms": 304.118,
+      "status": "OK",
+      "attributes": {
+        "rpc.system": "aws-api",
+        "rpc.service": "iam",
+        "rpc.method": "ListAttachedRolePolicies"
+      }
+    },
+    {
+      "name": "aws.lambda.GetFunction",
+      "trace_id": "3c3d33c3b4464de0c610770bc4e2abab",
+      "span_id": "cdb2d64f0f58be04",
+      "parent_span_id": "2f2fb75493a0f0c1",
+      "start_time_unix_nano": 1796722227459268100,
+      "end_time_unix_nano": 1796722227769887200,
+      "duration_ms": 310.619,
+      "status": "OK",
+      "attributes": {
+        "rpc.system": "aws-api",
+        "rpc.service": "lambda",
+        "rpc.method": "GetFunction"
+      }
+    },
+    {
+      "name": "aws.iam.ListRolePolicies",
+      "trace_id": "3c3d33c3b4464de0c610770bc4e2abab",
+      "span_id": "f48d7e9dd6bf6255",
+      "parent_span_id": "2f2fb75493a0f0c1",
+      "start_time_unix_nano": 1796722227769887200,
+      "end_time_unix_nano": 1796722228076903200,
+      "duration_ms": 307.016,
+      "status": "OK",
+      "attributes": {
+        "rpc.system": "aws-api",
+        "rpc.service": "iam",
+        "rpc.method": "ListRolePolicies"
+      }
+    },
+    {
+      "name": "aws.iam.GetRolePolicy",
+      "trace_id": "3c3d33c3b4464de0c610770bc4e2abab",
+      "span_id": "8e0b1dbf2e69217c",
+      "parent_span_id": "2f2fb75493a0f0c1",
+      "start_time_unix_nano": 1796722228076903200,
+      "end_time_unix_nano": 1796722228383512500,
+      "duration_ms": 306.609,
+      "status": "OK",
+      "attributes": {
+        "rpc.system": "aws-api",
+        "rpc.service": "iam",
+        "rpc.method": "GetRolePolicy"
+      }
+    },
+    {
+      "name": "aws.iam.ListAttachedRolePolicies",
+      "trace_id": "3c3d33c3b4464de0c610770bc4e2abab",
+      "span_id": "86d2b3a3e82cfed0",
+      "parent_span_id": "2f2fb75493a0f0c1",
+      "start_time_unix_nano": 1796722228384070400,
+      "end_time_unix_nano": 1796722228688930600,
+      "duration_ms": 304.86,
+      "status": "OK",
+      "attributes": {
+        "rpc.system": "aws-api",
+        "rpc.service": "iam",
+        "rpc.method": "ListAttachedRolePolicies"
+      }
+    },
+    {
+      "name": "discover_lambdas",
+      "trace_id": "3c3d33c3b4464de0c610770bc4e2abab",
+      "span_id": "2f2fb75493a0f0c1",
+      "parent_span_id": "8e8f712ea5d54a84",
+      "start_time_unix_nano": 1796722223915708400,
+      "end_time_unix_nano": 1796722228688930600,
+      "duration_ms": 4773.222,
+      "status": "UNSET",
+      "attributes": {}
+    },
+    {
+      "name": "aws.ec2.DescribeFlowLogs",
+      "trace_id": "3c3d33c3b4464de0c610770bc4e2abab",
+      "span_id": "dcde9a0b64385fb5",
+      "parent_span_id": "42c796a6468ef275",
+      "start_time_unix_nano": 1796722228690716400,
+      "end_time_unix_nano": 1796722230738919900,
+      "duration_ms": 2048.204,
+      "status": "OK",
+      "attributes": {
+        "rpc.system": "aws-api",
+        "rpc.service": "ec2",
+        "rpc.method": "DescribeFlowLogs"
+      }
+    },
+    {
+      "name": "aws.ec2.DescribeVpcEndpoints",
+      "trace_id": "3c3d33c3b4464de0c610770bc4e2abab",
+      "span_id": "35e562adcae36ebe",
+      "parent_span_id": "42c796a6468ef275",
+      "start_time_unix_nano": 1796722230738919900,
+      "end_time_unix_nano": 1796722231048267000,
+      "duration_ms": 309.347,
+      "status": "OK",
+      "attributes": {
+        "rpc.system": "aws-api",
+        "rpc.service": "ec2",
+        "rpc.method": "DescribeVpcEndpoints"
+      }
+    },
+    {
+      "name": "discover_network",
+      "trace_id": "3c3d33c3b4464de0c610770bc4e2abab",
+      "span_id": "42c796a6468ef275",
+      "parent_span_id": "8e8f712ea5d54a84",
+      "start_time_unix_nano": 1796722228690716400,
+      "end_time_unix_nano": 1796722231048267000,
+      "duration_ms": 2357.551,
+      "status": "UNSET",
+      "attributes": {}
+    },
+    {
+      "name": "discover_topology",
+      "trace_id": "3c3d33c3b4464de0c610770bc4e2abab",
+      "span_id": "8e8f712ea5d54a84",
+      "parent_span_id": "cbf7044ce8d37a1e",
+      "start_time_unix_nano": 1796722214194158200,
+      "end_time_unix_nano": 1796722231048267000,
+      "duration_ms": 16854.109,
+      "status": "UNSET",
+      "attributes": {}
+    },
+    {
+      "name": "aws.logs.FilterLogEvents",
+      "trace_id": "3c3d33c3b4464de0c610770bc4e2abab",
+      "span_id": "d82fddebad77132d",
+      "parent_span_id": "b5cb970e79fee792",
+      "start_time_unix_nano": 1796722231192418900,
+      "end_time_unix_nano": 1796722233045338900,
+      "duration_ms": 1852.92,
+      "status": "OK",
+      "attributes": {
+        "rpc.system": "aws-api",
+        "rpc.service": "logs",
+        "rpc.method": "FilterLogEvents"
+      }
+    },
+    {
+      "name": "aws.logs.FilterLogEvents",
+      "trace_id": "3c3d33c3b4464de0c610770bc4e2abab",
+      "span_id": "93b52463a2ec4520",
+      "parent_span_id": "b5cb970e79fee792",
+      "start_time_unix_nano": 1796722233045338900,
+      "end_time_unix_nano": 1796722233322225600,
+      "duration_ms": 276.887,
+      "status": "OK",
+      "attributes": {
+        "rpc.system": "aws-api",
+        "rpc.service": "logs",
+        "rpc.method": "FilterLogEvents"
+      }
+    },
+    {
+      "name": "aws.logs.FilterLogEvents",
+      "trace_id": "3c3d33c3b4464de0c610770bc4e2abab",
+      "span_id": "820865c486fce268",
+      "parent_span_id": "b5cb970e79fee792",
+      "start_time_unix_nano": 1796722233322225600,
+      "end_time_unix_nano": 1796722233596802700,
+      "duration_ms": 274.577,
+      "status": "OK",
+      "attributes": {
+        "rpc.system": "aws-api",
+        "rpc.service": "logs",
+        "rpc.method": "FilterLogEvents"
+      }
+    },
+    {
+      "name": "aws.logs.FilterLogEvents",
+      "trace_id": "3c3d33c3b4464de0c610770bc4e2abab",
+      "span_id": "60fde1cb41db73d2",
+      "parent_span_id": "b5cb970e79fee792",
+      "start_time_unix_nano": 1796722233596802700,
+      "end_time_unix_nano": 1796722234032085200,
+      "duration_ms": 435.283,
+      "status": "OK",
+      "attributes": {
+        "rpc.system": "aws-api",
+        "rpc.service": "logs",
+        "rpc.method": "FilterLogEvents"
+      }
+    },
+    {
+      "name": "aws.logs.FilterLogEvents",
+      "trace_id": "3c3d33c3b4464de0c610770bc4e2abab",
+      "span_id": "daf4f02d90f961e0",
+      "parent_span_id": "b5cb970e79fee792",
+      "start_time_unix_nano": 1796722234042800700,
+      "end_time_unix_nano": 1796722234429113400,
+      "duration_ms": 386.313,
+      "status": "OK",
+      "attributes": {
+        "rpc.system": "aws-api",
+        "rpc.service": "logs",
+        "rpc.method": "FilterLogEvents"
+      }
+    },
+    {
+      "name": "aws.cloudtrail.LookupEvents",
+      "trace_id": "3c3d33c3b4464de0c610770bc4e2abab",
+      "span_id": "4263e95f23a73f5f",
+      "parent_span_id": "b5cb970e79fee792",
+      "start_time_unix_nano": 1796722234429113400,
+      "end_time_unix_nano": 1796722236286107700,
+      "duration_ms": 1856.994,
+      "status": "OK",
+      "attributes": {
+        "rpc.system": "aws-api",
+        "rpc.service": "cloudtrail",
+        "rpc.method": "LookupEvents"
+      }
+    },
+    {
+      "name": "aws.cloudtrail.LookupEvents",
+      "trace_id": "3c3d33c3b4464de0c610770bc4e2abab",
+      "span_id": "5d999454261dfea0",
+      "parent_span_id": "b5cb970e79fee792",
+      "start_time_unix_nano": 1796722236293578700,
+      "end_time_unix_nano": 1796722236512997600,
+      "duration_ms": 219.419,
+      "status": "OK",
+      "attributes": {
+        "rpc.system": "aws-api",
+        "rpc.service": "cloudtrail",
+        "rpc.method": "LookupEvents"
+      }
+    },
+    {
+      "name": "crawl_plane_network",
+      "trace_id": "3c3d33c3b4464de0c610770bc4e2abab",
+      "span_id": "b5cb970e79fee792",
+      "parent_span_id": "cbf7044ce8d37a1e",
+      "start_time_unix_nano": 1796722231191833700,
+      "end_time_unix_nano": 1796722236512997600,
+      "duration_ms": 5321.164,
+      "status": "UNSET",
+      "attributes": {}
+    },
+    {
+      "name": "aws.logs.FilterLogEvents",
+      "trace_id": "3c3d33c3b4464de0c610770bc4e2abab",
+      "span_id": "07d2f1932a834be9",
+      "parent_span_id": "3078b699455c9275",
+      "start_time_unix_nano": 1796722236529187700,
+      "end_time_unix_nano": 1796722238624854400,
+      "duration_ms": 2095.667,
+      "status": "OK",
+      "attributes": {
+        "rpc.system": "aws-api",
+        "rpc.service": "logs",
+        "rpc.method": "FilterLogEvents"
+      }
+    },
+    {
+      "name": "aws.logs.FilterLogEvents",
+      "trace_id": "3c3d33c3b4464de0c610770bc4e2abab",
+      "span_id": "5e1a7465fe28c73b",
+      "parent_span_id": "3078b699455c9275",
+      "start_time_unix_nano": 1796722238624854400,
+      "end_time_unix_nano": 1796722238929372400,
+      "duration_ms": 304.518,
+      "status": "OK",
+      "attributes": {
+        "rpc.system": "aws-api",
+        "rpc.service": "logs",
+        "rpc.method": "FilterLogEvents"
+      }
+    },
+    {
+      "name": "aws.logs.FilterLogEvents",
+      "trace_id": "3c3d33c3b4464de0c610770bc4e2abab",
+      "span_id": "2f941d574299f9cc",
+      "parent_span_id": "3078b699455c9275",
+      "start_time_unix_nano": 1796722238930828300,
+      "end_time_unix_nano": 1796722239329117000,
+      "duration_ms": 398.289,
+      "status": "OK",
+      "attributes": {
+        "rpc.system": "aws-api",
+        "rpc.service": "logs",
+        "rpc.method": "FilterLogEvents"
+      }
+    },
+    {
+      "name": "aws.logs.FilterLogEvents",
+      "trace_id": "3c3d33c3b4464de0c610770bc4e2abab",
+      "span_id": "c7f9860394646318",
+      "parent_span_id": "3078b699455c9275",
+      "start_time_unix_nano": 1796722239338079100,
+      "end_time_unix_nano": 1796722239746021500,
+      "duration_ms": 407.942,
+      "status": "OK",
+      "attributes": {
+        "rpc.system": "aws-api",
+        "rpc.service": "logs",
+        "rpc.method": "FilterLogEvents"
+      }
+    },
+    {
+      "name": "aws.logs.FilterLogEvents",
+      "trace_id": "3c3d33c3b4464de0c610770bc4e2abab",
+      "span_id": "3db066697bcfec08",
+      "parent_span_id": "3078b699455c9275",
+      "start_time_unix_nano": 1796722239746021500,
+      "end_time_unix_nano": 1796722240007264100,
+      "duration_ms": 261.243,
+      "status": "OK",
+      "attributes": {
+        "rpc.system": "aws-api",
+        "rpc.service": "logs",
+        "rpc.method": "FilterLogEvents"
+      }
+    },
+    {
+      "name": "aws.logs.FilterLogEvents",
+      "trace_id": "3c3d33c3b4464de0c610770bc4e2abab",
+      "span_id": "f745f914cfd52d69",
+      "parent_span_id": "3078b699455c9275",
+      "start_time_unix_nano": 1796722240009480600,
+      "end_time_unix_nano": 1796722240279708400,
+      "duration_ms": 270.228,
+      "status": "OK",
+      "attributes": {
+        "rpc.system": "aws-api",
+        "rpc.service": "logs",
+        "rpc.method": "FilterLogEvents"
+      }
+    },
+    {
+      "name": "aws.logs.FilterLogEvents",
+      "trace_id": "3c3d33c3b4464de0c610770bc4e2abab",
+      "span_id": "b49e5334b6d7a2a4",
+      "parent_span_id": "3078b699455c9275",
+      "start_time_unix_nano": 1796722240282034400,
+      "end_time_unix_nano": 1796722240685353100,
+      "duration_ms": 403.319,
+      "status": "OK",
+      "attributes": {
+        "rpc.system": "aws-api",
+        "rpc.service": "logs",
+        "rpc.method": "FilterLogEvents"
+      }
+    },
+    {
+      "name": "aws.logs.FilterLogEvents",
+      "trace_id": "3c3d33c3b4464de0c610770bc4e2abab",
+      "span_id": "b51c1a29731069b3",
+      "parent_span_id": "3078b699455c9275",
+      "start_time_unix_nano": 1796722240685353100,
+      "end_time_unix_nano": 1796722240977924100,
+      "duration_ms": 292.571,
+      "status": "OK",
+      "attributes": {
+        "rpc.system": "aws-api",
+        "rpc.service": "logs",
+        "rpc.method": "FilterLogEvents"
+      }
+    },
+    {
+      "name": "aws.logs.FilterLogEvents",
+      "trace_id": "3c3d33c3b4464de0c610770bc4e2abab",
+      "span_id": "444a53e8d91463f2",
+      "parent_span_id": "3078b699455c9275",
+      "start_time_unix_nano": 1796722240977924100,
+      "end_time_unix_nano": 1796722241305455800,
+      "duration_ms": 327.532,
+      "status": "OK",
+      "attributes": {
+        "rpc.system": "aws-api",
+        "rpc.service": "logs",
+        "rpc.method": "FilterLogEvents"
+      }
+    },
+    {
+      "name": "aws.logs.FilterLogEvents",
+      "trace_id": "3c3d33c3b4464de0c610770bc4e2abab",
+      "span_id": "0f40525530b2db46",
+      "parent_span_id": "3078b699455c9275",
+      "start_time_unix_nano": 1796722241307476300,
+      "end_time_unix_nano": 1796722241629578100,
+      "duration_ms": 322.102,
+      "status": "OK",
+      "attributes": {
+        "rpc.system": "aws-api",
+        "rpc.service": "logs",
+        "rpc.method": "FilterLogEvents"
+      }
+    },
+    {
+      "name": "crawl_plane_cloudwatch",
+      "trace_id": "3c3d33c3b4464de0c610770bc4e2abab",
+      "span_id": "3078b699455c9275",
+      "parent_span_id": "cbf7044ce8d37a1e",
+      "start_time_unix_nano": 1796722236529187700,
+      "end_time_unix_nano": 1796722241634716300,
+      "duration_ms": 5105.529,
+      "status": "UNSET",
+      "attributes": {}
+    },
+    {
+      "name": "aws.s3.ListObjectsV2",
+      "trace_id": "3c3d33c3b4464de0c610770bc4e2abab",
+      "span_id": "113783308c5627d0",
+      "parent_span_id": "adc9854638a3c767",
+      "start_time_unix_nano": 1796722241798226000,
+      "end_time_unix_nano": 1796722243381384200,
+      "duration_ms": 1583.158,
+      "status": "OK",
+      "attributes": {
+        "rpc.system": "aws-api",
+        "rpc.service": "s3",
+        "rpc.method": "ListObjectsV2"
+      }
+    },
+    {
+      "name": "aws.s3.GetObject",
+      "trace_id": "3c3d33c3b4464de0c610770bc4e2abab",
+      "span_id": "eb5e6b243e4d607e",
+      "parent_span_id": "adc9854638a3c767",
+      "start_time_unix_nano": 1796722243381384200,
+      "end_time_unix_nano": 1796722243601869300,
+      "duration_ms": 220.485,
+      "status": "OK",
+      "attributes": {
+        "rpc.system": "aws-api",
+        "rpc.service": "s3",
+        "rpc.method": "GetObject"
+      }
+    },
+    {
+      "name": "aws.s3.GetObject",
+      "trace_id": "3c3d33c3b4464de0c610770bc4e2abab",
+      "span_id": "f4cf927c1fdac222",
+      "parent_span_id": "adc9854638a3c767",
+      "start_time_unix_nano": 1796722243603002300,
+      "end_time_unix_nano": 1796722243846863900,
+      "duration_ms": 243.862,
+      "status": "OK",
+      "attributes": {
+        "rpc.system": "aws-api",
+        "rpc.service": "s3",
+        "rpc.method": "GetObject"
+      }
+    },
+    {
+      "name": "aws.s3.GetObject",
+      "trace_id": "3c3d33c3b4464de0c610770bc4e2abab",
+      "span_id": "9c7a56873a39f044",
+      "parent_span_id": "adc9854638a3c767",
+      "start_time_unix_nano": 1796722243847508500,
+      "end_time_unix_nano": 1796722244058042300,
+      "duration_ms": 210.534,
+      "status": "OK",
+      "attributes": {
+        "rpc.system": "aws-api",
+        "rpc.service": "s3",
+        "rpc.method": "GetObject"
+      }
+    },
+    {
+      "name": "aws.s3.GetObject",
+      "trace_id": "3c3d33c3b4464de0c610770bc4e2abab",
+      "span_id": "7d3ae75b0edfdd22",
+      "parent_span_id": "adc9854638a3c767",
+      "start_time_unix_nano": 1796722244058742100,
+      "end_time_unix_nano": 1796722244268009800,
+      "duration_ms": 209.268,
+      "status": "OK",
+      "attributes": {
+        "rpc.system": "aws-api",
+        "rpc.service": "s3",
+        "rpc.method": "GetObject"
+      }
+    },
+    {
+      "name": "aws.xray.GetTraceSummaries",
+      "trace_id": "3c3d33c3b4464de0c610770bc4e2abab",
+      "span_id": "4f9418aee12c2414",
+      "parent_span_id": "adc9854638a3c767",
+      "start_time_unix_nano": 1796722244268532000,
+      "end_time_unix_nano": 1796722245772274400,
+      "duration_ms": 1503.742,
+      "status": "OK",
+      "attributes": {
+        "rpc.system": "aws-api",
+        "rpc.service": "xray",
+        "rpc.method": "GetTraceSummaries"
+      }
+    },
+    {
+      "name": "aws.xray.GetTraceSummaries",
+      "trace_id": "3c3d33c3b4464de0c610770bc4e2abab",
+      "span_id": "c599bc863b5fd51f",
+      "parent_span_id": "adc9854638a3c767",
+      "start_time_unix_nano": 1796722245772274400,
+      "end_time_unix_nano": 1796722245995514100,
+      "duration_ms": 223.24,
+      "status": "OK",
+      "attributes": {
+        "rpc.system": "aws-api",
+        "rpc.service": "xray",
+        "rpc.method": "GetTraceSummaries"
+      }
+    },
+    {
+      "name": "aws.xray.GetTraceSummaries",
+      "trace_id": "3c3d33c3b4464de0c610770bc4e2abab",
+      "span_id": "231aeee8485920cf",
+      "parent_span_id": "adc9854638a3c767",
+      "start_time_unix_nano": 1796722245995514100,
+      "end_time_unix_nano": 1796722246201359800,
+      "duration_ms": 205.846,
+      "status": "OK",
+      "attributes": {
+        "rpc.system": "aws-api",
+        "rpc.service": "xray",
+        "rpc.method": "GetTraceSummaries"
+      }
+    },
+    {
+      "name": "aws.xray.BatchGetTraces",
+      "trace_id": "3c3d33c3b4464de0c610770bc4e2abab",
+      "span_id": "5f2ebc676d6e9ec7",
+      "parent_span_id": "adc9854638a3c767",
+      "start_time_unix_nano": 1796722246201359800,
+      "end_time_unix_nano": 1796722246412017400,
+      "duration_ms": 210.658,
+      "status": "OK",
+      "attributes": {
+        "rpc.system": "aws-api",
+        "rpc.service": "xray",
+        "rpc.method": "BatchGetTraces"
+      }
+    },
+    {
+      "name": "crawl_plane_opentelemetry",
+      "trace_id": "3c3d33c3b4464de0c610770bc4e2abab",
+      "span_id": "adc9854638a3c767",
+      "parent_span_id": "cbf7044ce8d37a1e",
+      "start_time_unix_nano": 1796722241798226000,
+      "end_time_unix_nano": 1796722246413878500,
+      "duration_ms": 4615.653,
+      "status": "UNSET",
+      "attributes": {}
+    },
+    {
+      "name": "classify_workflows",
+      "trace_id": "3c3d33c3b4464de0c610770bc4e2abab",
+      "span_id": "1479a39acf23a90b",
+      "parent_span_id": "cbf7044ce8d37a1e",
+      "start_time_unix_nano": 1796722246418668600,
+      "end_time_unix_nano": 1796722246420235300,
+      "duration_ms": 1.567,
+      "status": "UNSET",
+      "attributes": {}
+    },
+    {
+      "name": "crawler.run",
+      "trace_id": "3c3d33c3b4464de0c610770bc4e2abab",
+      "span_id": "cbf7044ce8d37a1e",
+      "parent_span_id": null,
+      "start_time_unix_nano": 1796722214194158200,
+      "end_time_unix_nano": 1796722246420778000,
+      "duration_ms": 32226.62,
+      "status": "UNSET",
+      "attributes": {
+        "aws.region": "ap-southeast-2",
+        "crawler.lookback_minutes": 120
+      }
+    }
+  ]
+}
