@@ -1,6 +1,6 @@
 {
   "region": "ap-southeast-2",
-  "discovered_at": "2026-12-08T09:30:15.181958+00:00",
+  "discovered_at": "2026-12-08T12:47:44.723868+00:00",
   "state_machines": [
     {
       "name": "orch-ai-workflow",
@@ -127,6 +127,18 @@
       },
       "executions": [
         {
+          "name": "exec-a8611b9a1413",
+          "execution_arn": "arn:aws:states:ap-southeast-2:748862858542:execution:orch-ai-workflow:exec-a8611b9a1413",
+          "status": "SUCCEEDED",
+          "start_date": "2026-12-08T12:46:12.718000+00:00"
+        },
+        {
+          "name": "exec-c9f5c71a03ca",
+          "execution_arn": "arn:aws:states:ap-southeast-2:748862858542:execution:orch-ai-workflow:exec-c9f5c71a03ca",
+          "status": "SUCCEEDED",
+          "start_date": "2026-12-08T12:46:07.438000+00:00"
+        },
+        {
           "name": "exec-4393355ea6cb",
           "execution_arn": "arn:aws:states:ap-southeast-2:748862858542:execution:orch-ai-workflow:exec-4393355ea6cb",
           "status": "SUCCEEDED",
@@ -213,6 +225,12 @@
         }
       },
       "executions": [
+        {
+          "name": "2ac0ba0e-4fe5-4afd-b4d0-4ab15d3e5e30",
+          "execution_arn": "arn:aws:states:ap-southeast-2:748862858542:execution:orch-plain-health-workflow:2ac0ba0e-4fe5-4afd-b4d0-4ab15d3e5e30",
+          "status": "SUCCEEDED",
+          "start_date": "2026-12-08T12:46:15.465000+00:00"
+        },
         {
           "name": "9ba38e71-502a-4546-879e-e64b684f6a65",
           "execution_arn": "arn:aws:states:ap-southeast-2:748862858542:execution:orch-plain-health-workflow:9ba38e71-502a-4546-879e-e64b684f6a65",
@@ -425,6 +443,14 @@
           "traffic_type": "ALL",
           "status": "ACTIVE",
           "max_aggregation_interval": 60
+        }
+      ],
+      "dns_query_logs": [
+        {
+          "config_id": "rqlc-6608df2240949cf",
+          "name": "orch-dns-query-log-cfg",
+          "log_group_name": "/aws/route53/orch-dns-query-logs",
+          "status": "ACTIVE"
         }
       ],
       "vpc_endpoints": [

@@ -47,17 +47,18 @@ flowchart TD
 
 ## Section 2: Exact Source-to-Crawler Mapping Table
 
-The crawler (`orchestrator/crawler.py`) contains **zero hardcoded resource IDs** and **never reads `outputs/manifest.json`**. It discovers all targets via read-only AWS APIs (`144` unified records across `3` planes, traced by `66` crawler self-trace spans in `outputs/crawler_trace.json`):
+The crawler (`orchestrator/crawler.py`) contains **zero hardcoded resource IDs** and **never reads `outputs/manifest.json`**. It discovers all targets via read-only AWS APIs (`591` unified records across `3` planes, traced by `75` crawler self-trace spans in `outputs/crawler_trace.json`):
 
 | Plane | Signal (Live Count) | How It Is Produced | Exact AWS Location (Discovered Dynamically) | Exact AWS APIs Used to Discover & Fetch | Key Fields Captured |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| **network** (`27`) | `vpc_flow_logs` (`12`) | VPC ENI `eni-04f7b08411d60bd85` traffic when `orch-step1-prepare` writes to S3 over `vpce-0074db0e8aad6fb4b` (`MaxAggregationInterval=60`) | CloudWatch Log Group `/aws/vpc/orch-flow-logs` | `lambda:GetFunction` (`VpcConfig.VpcId`) -> `ec2:DescribeFlowLogs` -> `logs:FilterLogEvents` | `srcaddr`, `dstaddr`, `srcport`, `dstport`, `protocol` (`TCP`), `packets`, `bytes`, `action`, `interface_id` |
-| **network** (`27`) | `apigw_access_logs` (`2`) | HTTP API Gateway v2 `$default` stage `AccessLogSettings` on `POST /run` | CloudWatch Log Group `/aws/apigateway/orch-workflow-api` | `apigatewayv2:GetApis` + `GetStages` (`AccessLogSettings.DestinationArn`) -> `logs:FilterLogEvents` | `requestId`, `sourceIp`, `httpMethod`, `routeKey`, `status`, `responseLatency`, `userAgent` |
-| **network** (`27`) | `cloudtrail` (`13`) | AWS Control/API audit events for `states.amazonaws.com` (`StartExecution`, `DescribeExecution`, etc.) | AWS CloudTrail Event History (`ap-southeast-2`) | `cloudtrail:LookupEvents` (`EventSource`: `states.amazonaws.com`, `bedrock-runtime.amazonaws.com`) | `sourceIPAddress`, `userAgent`, `tlsDetails` (`TLSv1.3`), `vpcEndpointId`, `executionArn` |
+| **network** (`470`) | `vpc_flow_logs` (`438`) | VPC ENI `eni-04f7b08411d60bd85` traffic when `orch-step1-prepare` writes to S3 over `vpce-0074db0e8aad6fb4b` (`MaxAggregationInterval=60`) | CloudWatch Log Group `/aws/vpc/orch-flow-logs` | `lambda:GetFunction` (`VpcConfig.VpcId`) -> `ec2:DescribeFlowLogs` -> `logs:FilterLogEvents` | `srcaddr`, `dstaddr`, `srcport`, `dstport`, `protocol` (`TCP`), `packets`, `bytes`, `action`, `interface_id` |
+| **network** (`470`) | `route53_dns_logs` (`3`) | Route 53 Resolver VPC DNS queries when `orch-step1-prepare` resolves the S3 endpoint inside `vpc-08cd73c568da330af` | CloudWatch Log Group `/aws/route53/orch-dns-query-logs` | `route53resolver:ListResolverQueryLogConfigAssociations` + `GetResolverQueryLogConfig` -> `logs:FilterLogEvents` | `query_name`, `query_type` (`A`/`AAAA`), `rcode` (`NOERROR`), `resolved_ips`, `srcaddr`, `vpc_id` |
+| **network** (`470`) | `apigw_access_logs` (`2`) | HTTP API Gateway v2 `$default` stage `AccessLogSettings` on `POST /run` | CloudWatch Log Group `/aws/apigateway/orch-workflow-api` | `apigatewayv2:GetApis` + `GetStages` (`AccessLogSettings.DestinationArn`) -> `logs:FilterLogEvents` | `requestId`, `sourceIp`, `httpMethod`, `routeKey`, `status`, `responseLatency`, `userAgent` |
+| **network** (`470`) | `cloudtrail` (`27`) | AWS Control/API audit events for `states.amazonaws.com` (`StartExecution`, `DescribeExecution`, etc.) | AWS CloudTrail Event History (`ap-southeast-2`) | `cloudtrail:LookupEvents` (`EventSource`: `states.amazonaws.com`, `bedrock-runtime.amazonaws.com`) | `sourceIPAddress`, `userAgent`, `tlsDetails` (`TLSv1.3`), `vpcEndpointId`, `executionArn` |
 | **cloudwatch** (`71`) | `sfn_vended_logs` (`44`) | Step Functions `LoggingConfiguration` (`level=ALL`, `includeExecutionData=True`) | `/aws/vendedlogs/states/orch-ai-workflow` & `/aws/vendedlogs/states/orch-plain-health-workflow` | `stepfunctions:ListStateMachines` + `DescribeStateMachine` -> `logs:FilterLogEvents` | `type` (`TaskStateExited`, etc.), `execution_arn`, `state_name`, `Usage` (`InputTokens`, `OutputTokens`), `StopReason` |
 | **cloudwatch** (`71`) | `lambda_logs` (`27`) | Lambda runtime `REPORT` lines + structured JSON `print(...)` logs | `/aws/lambda/orch-api-trigger`, `/aws/lambda/orch-step1-prepare`, `/aws/lambda/orch-step3-finalize` | `lambda:GetFunction` (`LoggingConfig.LogGroup` / default) -> `logs:FilterLogEvents` | `RequestId`, `Duration`, `Max Memory Used`, `XRAY TraceId`, `exec_id`, `span_id`, `model_id` |
-| **opentelemetry** (`46`) | `otlp_s3` (`4`) | `orch-step1-prepare` & `orch-step3-finalize` emit OTLP `ResourceSpans` JSON | `s3://orch-otel-748862858542-ap-southeast-2/otel-logs/orchestration/` | `lambda:GetFunction` (`Environment.Variables.OTEL_S3_BUCKET`/`OTEL_S3_PREFIX`) -> `s3:ListObjectsV2` + `GetObject` | `traceId`, `spanId`, `parentSpanId`, `gen_ai.request.model`, `gen_ai.usage.*`, `gen_ai.response.finish_reasons`, `aws.xray.trace_id` |
-| **opentelemetry** (`46`) | `xray` (`42`) | Active X-Ray tracing on API GW/Lambdas/SFN + Bedrock Runtime SDK subsegments | AWS X-Ray Trace Store (`ap-southeast-2`) | `xray:GetTraceSummaries` + `xray:BatchGetTraces` (batches of 5) | `id`, `parent_id`, `origin`, `aws.operation` (`Converse`), `http.response.status` (`200`), `trace_id` |
+| **opentelemetry** (`50`) | `otlp_s3` (`8`) | `orch-step1-prepare` & `orch-step3-finalize` emit OTLP `ResourceSpans` JSON | `s3://orch-otel-748862858542-ap-southeast-2/otel-logs/orchestration/` | `lambda:GetFunction` (`Environment.Variables.OTEL_S3_BUCKET`/`OTEL_S3_PREFIX`) -> `s3:ListObjectsV2` + `GetObject` | `traceId`, `spanId`, `parentSpanId`, `gen_ai.request.model`, `gen_ai.usage.*`, `gen_ai.response.finish_reasons`, `aws.xray.trace_id` |
+| **opentelemetry** (`50`) | `xray` (`42`) | Active X-Ray tracing on API GW/Lambdas/SFN + Bedrock Runtime SDK subsegments | AWS X-Ray Trace Store (`ap-southeast-2`) | `xray:GetTraceSummaries` + `xray:BatchGetTraces` (batches of 5) | `id`, `parent_id`, `origin`, `aws.operation` (`Converse`), `http.response.status` (`200`), `trace_id` |
 
 ---
 
@@ -314,27 +315,30 @@ Evaluated only when `ai_present == true`:
   2. **Cyclic feedback back-edge** in ASL (`Choice` / `Map` routing LLM output back to a tool/Task state in a ReAct loop), OR
   3. **Runtime agent markers** (`finish_reasons` containing `"tool_use"`, `AGENT_TOOLS`/`REACT_LOOP` env vars, or multiple LLM turns within a single `exec_id`).
 
-### Live Classification Results (`outputs/classification_report.json`)
+### Live Classification, Risk & Confidence Results (`outputs/classification_report.json`)
 
-| Workflow | `ai_present` | `is_agent` | `classification` | Why |
-| :--- | :--- | :--- | :--- | :--- |
-| **`orch-ai-workflow`** | `true` (15 signals) | `false` (`0` signals) | `ai-workflow-non-agent` | Invokes `apac.amazon.nova-micro-v1:0`, but ASL is a 4-state acyclic DAG (`has_cycle: false`), `finish_reasons: ["end_turn"]`, no `bedrock-agent` runtime, and 1 deterministic LLM call per execution. |
-| **`orch-plain-health-workflow`** | `false` (`0` signals) | `false` (`0` signals) | `non-ai-workflow` | 2-state `Pass -> Succeed` workflow (`11` scoped records) with zero AI/ML integrations in ASL, IAM, env vars, or telemetry. |
+| Workflow | `ai_present` | `is_agent` | `classification` | Risk Score | Confidence | Scoring Mode & Findings |
+| :--- | :--- | :--- | :--- | :--- | :--- | :--- |
+| **`orch-ai-workflow`** | `true` (15 signals) | `false` (`0` signals) | `ai-workflow-non-agent` | `42` (`medium`) | `100` | `hybrid_deterministic_plus_llm_judge` (`gemini-2.5-flash`); OWASP: `LLM01:2025`, `LLM06:2025`, `LLM02:2025`; ATLAS: `AML.T0051`, `AML.T0057`; Mitigated by `MaxTokens=128`, acyclic DAG, VPC + Route 53 DNS + S3 Gateway Endpoint. |
+| **`orch-plain-health-workflow`** | `false` (`0` signals) | `false` (`0` signals) | `non-ai-workflow` | `0` (`low`) | `100` | `hybrid_deterministic_plus_llm_judge` (`gemini-2.5-flash`); 2-state `Pass -> Succeed` workflow with zero AI/ML integrations. |
 
 ---
 
 ## Section 6: Commands to Demo Live & Clean Up (`$0` Ongoing Spend)
 
 ```powershell
-# 1. Run offline unit & mocked E2E tests (12 tests)
+# 1. Run offline unit & mocked E2E tests (15 tests)
 python -m pytest -v
 
 # 2. Re-run read-only discovery & 3-plane crawl against the live AWS stack
 python cli.py crawl --region ap-southeast-2 --lookback-minutes 120
 
-# 3. Provision from scratch + invoke + wait 90s + crawl (full E2E)
+# 3. Re-score captured outputs offline with ATLAS/OWASP + Gemini LLM Judge
+python cli.py assess --judge gemini
+
+# 4. Provision from scratch + invoke + wait 90s + crawl (full E2E)
 python cli.py run --region ap-southeast-2 --wait-logs 90
 
-# 4. Clean up ALL AWS resources (waits for VPC Lambda ENI detachment) -> $0 ongoing cost
+# 5. Clean up ALL AWS resources (waits for VPC Lambda ENI detachment) -> $0 ongoing cost
 python cli.py teardown --region ap-southeast-2
 ```

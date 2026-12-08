@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T09:30:46.420235+00:00",
+  "generated_at": "2026-12-08T12:48:49.141020+00:00",
   "region": "ap-southeast-2",
   "summary": {
     "total_workflows": 2,
@@ -8,7 +8,11 @@
       "ai-agent": 0,
       "ai-workflow-non-agent": 1,
       "non-ai-workflow": 1
-    }
+    },
+    "highest_risk_score": 42,
+    "average_confidence_score": 100.0,
+    "judge_provider": "gemini",
+    "judge_model": "gemini-2.5-flash"
   },
   "workflows": [
     {
@@ -58,7 +62,101 @@
         "observed_finish_reasons": [
           "end_turn"
         ],
-        "scoped_telemetry_records": 111
+        "scoped_telemetry_records": 123
+      },
+      "risk_score": 42,
+      "risk_level": "medium",
+      "confidence_score": 100,
+      "scoring_mode": "hybrid_deterministic_plus_llm_judge",
+      "deterministic_scores": {
+        "risk_score": 42,
+        "risk_level": "medium",
+        "confidence_score": 100,
+        "confidence_breakdown": {
+          "static_asl_inspected": 20,
+          "static_iam_and_env_inspected": 15,
+          "plane_network_observed": 15,
+          "plane_cloudwatch_observed": 20,
+          "plane_opentelemetry_observed": 20,
+          "multi_source_corroboration": 10
+        }
+      },
+      "owasp_findings": [
+        {
+          "category_id": "LLM01:2025",
+          "name": "Prompt Injection",
+          "severity": "medium",
+          "score_impact": 20,
+          "evidence": "Public HTTP API Gateway endpoint(s) ['orch-ai-workflow-api (65vc6g7rn6)', 'orch-workflow-api (0u7cg8wdwf)'] forward user prompts into Bedrock model(s) ['apac.amazon.nova-micro-v1:0'] without an observed API authorizer or Bedrock Guardrail.",
+          "mitigation": "Attach Amazon Bedrock Guardrails and API Gateway JWT/IAM authorization."
+        },
+        {
+          "category_id": "LLM06:2025",
+          "name": "Excessive Agency",
+          "severity": "low",
+          "score_impact": 10,
+          "evidence": "Non-agent workflow, but IAM policy grants wildcard Resource='*' permissions: ['bedrock:GetFoundationModel on Resource=*', 'bedrock:GetInferenceProfile on Resource=*', 'bedrock:InvokeModel on Resource=*', 'bedrock:InvokeModelWithResponseStream on Resource=*'].",
+          "mitigation": "Scope bedrock:InvokeModel IAM Resource ARNs to specific model/inference-profile ARNs."
+        },
+        {
+          "category_id": "LLM02:2025",
+          "name": "Sensitive Information Disclosure",
+          "severity": "medium",
+          "score_impact": 12,
+          "evidence": "Step Functions LoggingConfiguration level='ALL' persists full state payloads (including user prompts and Bedrock outputs) into CloudWatch Logs.",
+          "mitigation": "Disable includeExecutionData or redact PII before logging in production."
+        }
+      ],
+      "atlas_findings": [
+        {
+          "technique_id": "AML.T0051",
+          "name": "LLM Prompt Injection",
+          "tactic": "Initial Access / ML Attack Staging",
+          "severity": "medium",
+          "score_impact": 0,
+          "evidence": "Public HTTP API Gateway endpoint(s) ['orch-ai-workflow-api (65vc6g7rn6)', 'orch-workflow-api (0u7cg8wdwf)'] forward user prompts into Bedrock model(s) ['apac.amazon.nova-micro-v1:0'] without an observed API authorizer or Bedrock Guardrail.",
+          "mitigation": "Validate/delimit untrusted user prompts and apply input guardrails."
+        },
+        {
+          "technique_id": "AML.T0057",
+          "name": "LLM Data Leakage",
+          "tactic": "Exfiltration / Collection",
+          "severity": "medium",
+          "score_impact": 0,
+          "evidence": "Step Functions LoggingConfiguration level='ALL' persists full state payloads (including user prompts and Bedrock outputs) into CloudWatch Logs.",
+          "mitigation": "Mask sensitive prompts/completions in CloudWatch and S3 telemetry."
+        }
+      ],
+      "mitigations_observed": [
+        "Deterministic acyclic DAG (non-agent) limits autonomous tool agency",
+        "Output consumption bounded via InferenceConfig.MaxTokens=128 and acyclic single-turn DAG",
+        "Choice state (EvaluateOutcome) validates Bedrock StopReason before finalization",
+        "Lambda 'orch-step1-prepare' isolated inside VPC 'vpc-08cd73c568da330af' with VPC Flow Logs, Route 53 DNS Query Logs & S3 Gateway Endpoint",
+        "X-Ray active tracing enabled across Step Functions and Lambdas"
+      ],
+      "judge_evaluation": {
+        "status": "completed",
+        "provider": "gemini",
+        "model": "gemini-2.5-flash",
+        "judge_risk_score": 42,
+        "judge_confidence_score": 100,
+        "rubric_scores": {
+          "prompt_injection_exposure": 20,
+          "excessive_agency_and_iam": 10,
+          "data_leakage_and_logging": 12,
+          "unbounded_consumption": 0,
+          "output_and_supply_chain": 0
+        },
+        "atlas_techniques": [
+          "AML.T0051",
+          "AML.T0057"
+        ],
+        "owasp_categories": [
+          "LLM01:2025",
+          "LLM02:2025",
+          "LLM06:2025"
+        ],
+        "rationale": "The workflow exposes public HTTP API Gateway endpoints forwarding unvalidated prompts without guardrails (LLM01/AML.T0051), utilizes wildcard IAM resource permissions for Bedrock (LLM06), and logs full state payloads via CloudWatch Logging level ALL (LLM02/AML.T0057). However, consumption is bounded via MaxTokens and token limits, and the deterministic acyclic DAG structure restricts excessive agency."
       }
     },
     {
@@ -80,7 +178,47 @@
         "linked_lambdas": [],
         "observed_models": [],
         "observed_finish_reasons": [],
-        "scoped_telemetry_records": 11
+        "scoped_telemetry_records": 13
+      },
+      "risk_score": 0,
+      "risk_level": "low",
+      "confidence_score": 100,
+      "scoring_mode": "hybrid_deterministic_plus_llm_judge",
+      "deterministic_scores": {
+        "risk_score": 0,
+        "risk_level": "low",
+        "confidence_score": 100,
+        "confidence_breakdown": {
+          "static_asl_inspected": 20,
+          "static_iam_and_env_inspected": 15,
+          "plane_network_observed": 15,
+          "plane_cloudwatch_observed": 20,
+          "plane_opentelemetry_observed": 20,
+          "multi_source_corroboration": 10
+        }
+      },
+      "owasp_findings": [],
+      "atlas_findings": [],
+      "mitigations_observed": [
+        "X-Ray active tracing enabled on state machine",
+        "Step Functions vended logging enabled (/aws/vendedlogs/states/orch-plain-health-workflow)"
+      ],
+      "judge_evaluation": {
+        "status": "completed",
+        "provider": "gemini",
+        "model": "gemini-2.5-flash",
+        "judge_risk_score": 0,
+        "judge_confidence_score": 100,
+        "rubric_scores": {
+          "prompt_injection_exposure": 0,
+          "excessive_agency_and_iam": 0,
+          "data_leakage_and_logging": 0,
+          "unbounded_consumption": 0,
+          "output_and_supply_chain": 0
+        },
+        "atlas_techniques": [],
+        "owasp_categories": [],
+        "rationale": "The evaluated workflow is classified as a non-AI workflow with zero LLM components, agents, or AI states present, resulting in no applicable risk across the rubric and complete confidence from full static and telemetry inspection."
       }
     }
   ],

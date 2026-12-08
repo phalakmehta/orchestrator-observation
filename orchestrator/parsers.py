@@ -198,6 +198,87 @@ def parse_vpc_flow_log(
     )
 
 
+_AI_DNS_KEYWORDS: dict[str, tuple[str, bool]] = {
+    "bedrock": ("aws.bedrock", False),
+    "sagemaker": ("aws.sagemaker", False),
+    "comprehend": ("aws.comprehend", False),
+    "api.openai.com": ("openai", True),
+    "api.anthropic.com": ("anthropic", True),
+    "generativelanguage.googleapis.com": ("google.gemini", True),
+    "aiplatform.googleapis.com": ("google.vertexai", True),
+    "api.cohere.ai": ("cohere", True),
+    "api-inference.huggingface.co": ("huggingface", True),
+}
+
+
+def parse_route53_dns_query_log(
+    message: str,
+    event_ts_ms: int | None,
+    log_group: str,
+    log_stream: str | None = None,
+) -> dict[str, Any] | None:
+    """Parse Route 53 Resolver VPC DNS query log JSON into unified network-plane record."""
+    line = (message or "").strip()
+    if not line:
+        return None
+    try:
+        data = json.loads(line)
+    except json.JSONDecodeError:
+        return None
+    if not isinstance(data, dict):
+        return None
+
+    domain = str(data.get("query_name") or "").rstrip(".").lower()
+    qtype = str(data.get("query_type") or "A")
+    rcode = str(data.get("rcode") or "NOERROR")
+    vpc_id = str(data.get("vpc_id") or "")
+    srcaddr = data.get("srcaddr")
+    srcport = _safe_int(str(data.get("srcport"))) if data.get("srcport") is not None else None
+    transport = data.get("transport") or "UDP"
+    answers = data.get("answers") or []
+    resolved_ips = [a.get("Rdata") for a in answers if isinstance(a, dict) and a.get("Rdata")]
+    srcids = data.get("srcids") if isinstance(data.get("srcids"), dict) else {}
+
+    ai_telemetry = None
+    for pattern, (provider, is_ext) in _AI_DNS_KEYWORDS.items():
+        if pattern in domain:
+            ai_telemetry = {
+                "provider": provider,
+                "domain": domain,
+                "is_external_ai": is_ext,
+                "operation": f"DNS_{qtype}",
+            }
+            break
+
+    return make_unified_record(
+        plane="network",
+        source="route53_dns_logs",
+        resource_id=vpc_id or log_group,
+        resource_type="aws:route53resolver:queryLog",
+        timestamp=str(data.get("query_timestamp") or _ms_to_iso(event_ts_ms)),
+        operation=f"DNS_{qtype} {domain}",
+        status=rcode,
+        network={
+            "srcaddr": srcaddr,
+            "srcport": srcport,
+            "protocol": transport,
+            "query_name": domain,
+            "query_type": qtype,
+            "rcode": rcode,
+            "resolved_ips": resolved_ips,
+            "interface_id": srcids.get("instance"),
+            "vpc_id": vpc_id,
+        },
+        ai_telemetry=ai_telemetry,
+        detail={
+            "log_group": log_group,
+            "log_stream": log_stream,
+            "srcids": srcids,
+            "answers": answers,
+        },
+    )
+
+
 def parse_apigw_access_log(
     message: str,
     event_ts_ms: int | None,

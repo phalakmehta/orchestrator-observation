@@ -15,6 +15,7 @@ from opentelemetry.sdk.trace.export import SimpleSpanProcessor, SpanExporter, Sp
 from opentelemetry.trace import Status, StatusCode
 
 from orchestrator.classifier import classify_all_workflows
+from orchestrator.judge import LLMJudge
 from orchestrator.config import (
     CLASSIFICATION_REPORT_PATH,
     CRAWLER_TRACE_PATH,
@@ -28,6 +29,7 @@ from orchestrator.parsers import (
     parse_cloudtrail_event,
     parse_lambda_log,
     parse_otlp_s3_payload,
+    parse_route53_dns_query_log,
     parse_sfn_vended_log,
     parse_vpc_flow_log,
     parse_xray_trace,
@@ -376,8 +378,13 @@ def discover_topology(
             {"bucket": b, "prefix": p} for b, p in sorted(s3_locs)
         ]
 
-        # 4. VPC Flow Logs & VPC Endpoints discovery from discovered VPCs
+        # 4. VPC Flow Logs, VPC Endpoints & Route 53 DNS Query Logs from discovered VPCs
         with tracer.start_as_current_span("discover_network"):
+            try:
+                r53r = session.client("route53resolver")
+            except KeyError:
+                r53r = None
+
             for vpc_id in sorted(vpc_ids):
                 fl_resp = _traced_call(
                     tracer,
@@ -393,6 +400,39 @@ def discover_topology(
                     ec2.describe_vpc_endpoints,
                     Filters=[{"Name": "vpc-id", "Values": [vpc_id]}],
                 )
+                dns_logs: list[dict[str, Any]] = []
+                if r53r is not None:
+                    try:
+                        assocs = _traced_call(
+                            tracer,
+                            "route53resolver",
+                            "ListResolverQueryLogConfigAssociations",
+                            r53r.list_resolver_query_log_config_associations,
+                            Filters=[{"Name": "ResourceId", "Values": [vpc_id]}],
+                        ).get("ResolverQueryLogConfigAssociations", [])
+                        for assoc in assocs:
+                            cfg_id = assoc.get("ResolverQueryLogConfigId")
+                            if not cfg_id:
+                                continue
+                            qcfg = _traced_call(
+                                tracer,
+                                "route53resolver",
+                                "GetResolverQueryLogConfig",
+                                r53r.get_resolver_query_log_config,
+                                ResolverQueryLogConfigId=cfg_id,
+                            ).get("ResolverQueryLogConfig", {})
+                            lg_name = _extract_log_group_from_arn(qcfg.get("DestinationArn"))
+                            dns_logs.append(
+                                {
+                                    "config_id": cfg_id,
+                                    "name": qcfg.get("Name"),
+                                    "log_group_name": lg_name,
+                                    "status": assoc.get("Status"),
+                                }
+                            )
+                    except ClientError:
+                        pass
+
                 topology["vpcs"][vpc_id] = {
                     "vpc_id": vpc_id,
                     "flow_logs": [
@@ -405,6 +445,7 @@ def discover_topology(
                         }
                         for fl in fl_resp.get("FlowLogs", [])
                     ],
+                    "dns_query_logs": dns_logs,
                     "vpc_endpoints": [
                         {
                             "vpc_endpoint_id": ep.get("VpcEndpointId"),
@@ -441,6 +482,19 @@ def _crawl_network_plane(
                 seen_vpc_lgs.add(lg)
                 for ev in _filter_log_events(tracer, logs, lg, start_ms):
                     rec = parse_vpc_flow_log(ev.get("message", ""), ev.get("timestamp"), lg, ev.get("logStreamName"))
+                    if rec:
+                        records.append(rec)
+
+        # 1b. Route 53 Resolver DNS Query Logs
+        seen_dns_lgs: set[str] = set()
+        for vpc_info in topology.get("vpcs", {}).values():
+            for dq in vpc_info.get("dns_query_logs", []):
+                lg = dq.get("log_group_name")
+                if not lg or lg in seen_dns_lgs:
+                    continue
+                seen_dns_lgs.add(lg)
+                for ev in _filter_log_events(tracer, logs, lg, start_ms):
+                    rec = parse_route53_dns_query_log(ev.get("message", ""), ev.get("timestamp"), lg, ev.get("logStreamName"))
                     if rec:
                         records.append(rec)
 
@@ -580,6 +634,7 @@ def run_crawl(
     lookback_minutes: int = 120,
     session: boto3.Session | None = None,
     outputs_dir: Path | None = None,
+    judge: LLMJudge | None = None,
 ) -> dict[str, Any]:
     """Execute full read-only discovery, 3-plane crawl, classification, and OTel self-tracing."""
     out_dir = outputs_dir or OUTPUTS_DIR
@@ -604,7 +659,7 @@ def run_crawl(
         unified_records.extend(_crawl_opentelemetry_plane(boto_sess, tracer, topology, start_dt))
 
         with tracer.start_as_current_span("classify_workflows"):
-            classification_report = classify_all_workflows(topology, unified_records)
+            classification_report = classify_all_workflows(topology, unified_records, judge=judge)
 
     provider.force_flush()
 

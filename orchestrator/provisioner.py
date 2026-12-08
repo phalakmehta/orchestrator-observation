@@ -18,6 +18,8 @@ from orchestrator.config import (
     APIGW_NAME,
     BEDROCK_MODEL_ID,
     DEFAULT_REGION,
+    DNS_QUERY_LOG_CONFIG_NAME,
+    DNS_QUERY_LOG_GROUP,
     LAMBDA_STEP1_NAME,
     LAMBDA_STEP3_NAME,
     LAMBDA_TRIGGER_NAME,
@@ -151,7 +153,7 @@ def _ensure_role(
     return role_arn, created
 
 
-def _ensure_vpc_network(ec2, logs, flow_role_arn: str, region: str) -> dict[str, Any]:
+def _ensure_vpc_network(ec2, logs, r53r, flow_role_arn: str, region: str) -> dict[str, Any]:
     """Provision dedicated VPC, subnet, route table, S3 Gateway Endpoint, SG, and VPC Flow Logs."""
     vpcs = ec2.describe_vpcs(
         Filters=[
@@ -258,6 +260,33 @@ def _ensure_vpc_network(ec2, logs, flow_role_arn: str, region: str) -> dict[str,
             raise RuntimeError(f"Failed creating VPC Flow Logs: {fl_resp['Unsuccessful']}")
         flow_log_id = fl_resp["FlowLogIds"][0]
 
+    # Route 53 Resolver DNS Query Logging on the VPC
+    dns_lg_arn = _ensure_log_group(logs, DNS_QUERY_LOG_GROUP)
+    qconfigs = r53r.list_resolver_query_log_configs(
+        Filters=[{"Name": "Name", "Values": [DNS_QUERY_LOG_CONFIG_NAME]}]
+    ).get("ResolverQueryLogConfigs", [])
+    if qconfigs:
+        dns_qlog_id = qconfigs[0]["Id"]
+    else:
+        dns_qlog_id = r53r.create_resolver_query_log_config(
+            Name=DNS_QUERY_LOG_CONFIG_NAME,
+            DestinationArn=dns_lg_arn,
+            CreatorRequestId=f"orch-{vpc_id}-{int(time.time())}",
+            Tags=[{"Key": PROJECT_TAG_KEY, "Value": PROJECT_TAG_VALUE}],
+        )["ResolverQueryLogConfig"]["Id"]
+
+    qassocs = r53r.list_resolver_query_log_config_associations(
+        Filters=[
+            {"Name": "ResourceId", "Values": [vpc_id]},
+            {"Name": "ResolverQueryLogConfigId", "Values": [dns_qlog_id]},
+        ]
+    ).get("ResolverQueryLogConfigAssociations", [])
+    if not any(a.get("Status") in ("ACTIVE", "CREATING") for a in qassocs):
+        r53r.associate_resolver_query_log_config(
+            ResolverQueryLogConfigId=dns_qlog_id,
+            ResourceId=vpc_id,
+        )
+
     return {
         "vpc_id": vpc_id,
         "subnet_id": subnet_id,
@@ -267,6 +296,8 @@ def _ensure_vpc_network(ec2, logs, flow_role_arn: str, region: str) -> dict[str,
         "flow_log_id": flow_log_id,
         "flow_log_group": VPC_FLOW_LOG_GROUP,
         "flow_log_group_arn": flow_log_group_arn,
+        "dns_query_log_config_id": dns_qlog_id,
+        "dns_query_log_group": DNS_QUERY_LOG_GROUP,
     }
 
 
@@ -630,6 +661,7 @@ def setup(region: str = DEFAULT_REGION, wait_logs: int = 90) -> dict[str, Any]:
 
     iam = session.client("iam")
     ec2 = session.client("ec2")
+    r53r = session.client("route53resolver")
     s3 = session.client("s3")
     logs = session.client("logs")
     lam = session.client("lambda")
@@ -792,7 +824,7 @@ def setup(region: str = DEFAULT_REGION, wait_logs: int = 90) -> dict[str, Any]:
         time.sleep(10)
 
     # Network Layer
-    net_info = _ensure_vpc_network(ec2, logs, flow_role_arn, region)
+    net_info = _ensure_vpc_network(ec2, logs, r53r, flow_role_arn, region)
 
     # Lambdas
     step1_arn = _ensure_lambda(
@@ -906,6 +938,7 @@ def setup(region: str = DEFAULT_REGION, wait_logs: int = 90) -> dict[str, Any]:
         ],
         "log_groups": [
             VPC_FLOW_LOG_GROUP,
+            DNS_QUERY_LOG_GROUP,
             SFN_AI_LOG_GROUP,
             SFN_PLAIN_LOG_GROUP,
             APIGW_LOG_GROUP,
@@ -967,6 +1000,7 @@ def teardown(region: str = DEFAULT_REGION) -> dict[str, Any]:
 
     iam = session.client("iam")
     ec2 = session.client("ec2")
+    r53r = session.client("route53resolver")
     s3 = session.client("s3")
     logs = session.client("logs")
     lam = session.client("lambda")
@@ -981,6 +1015,7 @@ def teardown(region: str = DEFAULT_REGION) -> dict[str, Any]:
         "apigateway": [],
         "state_machines": [],
         "lambdas": [],
+        "dns_query_logs": [],
         "flow_logs": [],
         "vpc_endpoints": [],
         "security_groups": [],
@@ -1041,6 +1076,29 @@ def teardown(region: str = DEFAULT_REGION) -> dict[str, Any]:
     for vpc_id in vpc_ids:
         _wait_vpc_enis_detached(ec2, vpc_id)
 
+        # Disassociate Route 53 Resolver Query Log Configs before deleting VPC
+        qassocs = r53r.list_resolver_query_log_config_associations(
+            Filters=[{"Name": "ResourceId", "Values": [vpc_id]}]
+        ).get("ResolverQueryLogConfigAssociations", [])
+        for assoc in qassocs:
+            if assoc.get("Status") not in ("DELETING",):
+                try:
+                    r53r.disassociate_resolver_query_log_config(
+                        ResolverQueryLogConfigId=assoc["ResolverQueryLogConfigId"],
+                        ResourceId=vpc_id,
+                    )
+                except ClientError:
+                    pass
+        if qassocs:
+            deadline = time.time() + 60
+            while time.time() < deadline:
+                rem_a = r53r.list_resolver_query_log_config_associations(
+                    Filters=[{"Name": "ResourceId", "Values": [vpc_id]}]
+                ).get("ResolverQueryLogConfigAssociations", [])
+                if not rem_a:
+                    break
+                time.sleep(3)
+
         fls = ec2.describe_flow_logs(Filters=[{"Name": "resource-id", "Values": [vpc_id]}]).get("FlowLogs", [])
         fl_ids = [f["FlowLogId"] for f in fls]
         if fl_ids:
@@ -1081,11 +1139,23 @@ def teardown(region: str = DEFAULT_REGION) -> dict[str, Any]:
         ec2.delete_vpc(VpcId=vpc_id)
         deleted["vpcs"].append(vpc_id)
 
+    # Delete Route 53 Resolver Query Log Configs
+    qconfigs = r53r.list_resolver_query_log_configs(
+        Filters=[{"Name": "Name", "Values": [DNS_QUERY_LOG_CONFIG_NAME]}]
+    ).get("ResolverQueryLogConfigs", [])
+    for qc in qconfigs:
+        try:
+            r53r.delete_resolver_query_log_config(ResolverQueryLogConfigId=qc["Id"])
+            deleted["dns_query_logs"].append(qc["Id"])
+        except ClientError:
+            pass
+
     # 5. CloudWatch Log Groups
     lg_names = set(
         manifest.get("log_groups")
         or [
             VPC_FLOW_LOG_GROUP,
+            DNS_QUERY_LOG_GROUP,
             SFN_AI_LOG_GROUP,
             SFN_PLAIN_LOG_GROUP,
             APIGW_LOG_GROUP,

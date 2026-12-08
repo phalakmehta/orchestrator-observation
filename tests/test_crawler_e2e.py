@@ -100,6 +100,14 @@ class _FakeEC2:
         return {"VpcEndpoints": [{"VpcEndpointId": "vpce-s3-1", "ServiceName": "com.amazonaws.ap-southeast-2.s3", "VpcEndpointType": "Gateway", "State": "available"}]}
 
 
+class _FakeRoute53Resolver:
+    def list_resolver_query_log_config_associations(self, Filters=None):
+        return {"ResolverQueryLogConfigAssociations": [{"ResolverQueryLogConfigId": "rqlc-1", "ResourceId": "vpc-discovered", "Status": "ACTIVE"}]}
+
+    def get_resolver_query_log_config(self, ResolverQueryLogConfigId: str):
+        return {"ResolverQueryLogConfig": {"Id": "rqlc-1", "Name": "orch-dns-query-log-cfg", "DestinationArn": "arn:aws:logs:ap-southeast-2:123:log-group:/aws/route53/orch-dns-query-logs"}}
+
+
 class _FakeLogs:
     def __init__(self, groups: dict[str, list[dict]]):
         self.groups = groups
@@ -292,6 +300,9 @@ def test_lambda_handlers_and_mocked_e2e_crawl(monkeypatch, tmp_path):
             "/aws/vpc/orch-flow-logs": [
                 {"timestamp": 1733640000000, "logStreamName": "eni-1", "message": "2 123 eni-1 10.99.1.5 52.95.133.1 40000 443 6 10 3200 1733640000 1733640005 ACCEPT OK"}
             ],
+            "/aws/route53/orch-dns-query-logs": [
+                {"timestamp": 1733640000100, "logStreamName": "vpc-discovered", "message": json.dumps({"vpc_id": "vpc-discovered", "query_name": "bucket.s3.ap-southeast-2.amazonaws.com.", "query_type": "A", "rcode": "NOERROR", "srcaddr": "10.99.1.5", "transport": "UDP", "answers": [{"Rdata": "52.95.133.1"}]})}
+            ],
             "/aws/apigateway/orch-workflow-api": [
                 {"timestamp": 1733640000000, "message": json.dumps({"requestId": "req-1", "sourceIp": "1.2.3.4", "httpMethod": "POST", "routeKey": "POST /run", "status": "202", "responseLatency": "88", "userAgent": "pytest"})}
             ],
@@ -314,6 +325,7 @@ def test_lambda_handlers_and_mocked_e2e_crawl(monkeypatch, tmp_path):
             "lambda": _FakeLambda(fake_fns),
             "iam": _FakeIAM(),
             "ec2": _FakeEC2(),
+            "route53resolver": _FakeRoute53Resolver(),
             "logs": fake_logs,
             "cloudtrail": _FakeCloudTrail(),
             "s3": fake_s3,
@@ -324,6 +336,7 @@ def test_lambda_handlers_and_mocked_e2e_crawl(monkeypatch, tmp_path):
     res = run_crawl(region="ap-southeast-2", lookback_minutes=60, session=session, outputs_dir=tmp_path)
     planes = {r["plane"] for r in res["unified_logs"]}
     assert planes == {"network", "cloudwatch", "opentelemetry"}
+    assert any(r["source"] == "route53_dns_logs" for r in res["unified_logs"])
     assert res["crawler_trace_spans"] > 5
 
     wf_by_name = {w["workflow_name"]: w for w in res["classification_report"]["workflows"]}

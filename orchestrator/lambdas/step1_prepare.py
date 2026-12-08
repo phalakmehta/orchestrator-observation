@@ -4,6 +4,7 @@ import json
 import os
 import re
 import secrets
+import socket
 import time
 import uuid
 import boto3
@@ -43,6 +44,12 @@ def lambda_handler(event, context):
     bucket = os.environ["OTEL_S3_BUCKET"]
     prefix = os.environ.get("OTEL_S3_PREFIX", "otel-logs/orchestration").strip("/")
     s3_key = f"{prefix}/{exec_id}-prepare.json"
+    region = os.environ.get("AWS_REGION", "ap-southeast-2")
+    s3_host = f"{bucket}.s3.{region}.amazonaws.com"
+    try:
+        socket.getaddrinfo(s3_host, 443)
+    except OSError:
+        pass
 
     end_ns = max(time.time_ns(), start_ns + 1_000_000)
     otlp_payload = {

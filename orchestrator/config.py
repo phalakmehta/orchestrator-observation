@@ -16,6 +16,8 @@ SUBNET_NAME = "orch-subnet"
 ROUTE_TABLE_NAME = "orch-rt"
 SG_NAME = "orch-lambda-sg"
 VPC_FLOW_LOG_GROUP = "/aws/vpc/orch-flow-logs"
+DNS_QUERY_LOG_GROUP = "/aws/route53/orch-dns-query-logs"
+DNS_QUERY_LOG_CONFIG_NAME = "orch-dns-query-log-cfg"
 
 LAMBDA_STEP1_NAME = "orch-step1-prepare"
 LAMBDA_STEP3_NAME = "orch-step3-finalize"

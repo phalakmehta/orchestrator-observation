@@ -4,6 +4,9 @@ import json
 from datetime import datetime, timezone
 from typing import Any
 
+from orchestrator.judge import LLMJudge, combine_deterministic_and_judge
+from orchestrator.risk_scorer import score_workflow_risk_and_confidence
+
 AI_SERVICE_KEYWORDS = (
     "bedrock",
     "sagemaker",
@@ -294,6 +297,10 @@ def classify_workflow(
                 ai_evidence.append(f"Step Functions vended log '{op}' observed Bedrock invocation")
             elif src == "lambda_logs" and model_id:
                 ai_evidence.append(f"Lambda log '{op}' recorded model_id='{model_id}'")
+            elif src == "route53_dns_logs":
+                ai_evidence.append(
+                    f"Route 53 DNS query log observed AI domain '{ai_tel.get('domain')}' ({ai_tel.get('provider')})"
+                )
 
             # Check finish_reasons / stop_reason for tool_use
             reasons: list[str] = []
@@ -447,13 +454,23 @@ def classify_function(
 def classify_all_workflows(
     topology: dict[str, Any],
     unified_records: list[dict[str, Any]],
+    judge: LLMJudge | None = None,
 ) -> dict[str, Any]:
-    """Classify all discovered state machines and functions into classification_report.json."""
+    """Classify all discovered state machines & functions with ATLAS/OWASP risk & confidence."""
     lambdas_map = topology.get("lambdas") or {}
-    workflow_results = [
-        classify_workflow(sm, lambdas_map, unified_records)
-        for sm in topology.get("state_machines", [])
-    ]
+    active_judge = judge or LLMJudge(region=topology.get("region") or "ap-southeast-2")
+
+    workflow_results: list[dict[str, Any]] = []
+    for sm in topology.get("state_machines", []):
+        wf_res = classify_workflow(sm, lambdas_map, unified_records)
+        scoped_records = _scope_records_for_workflow(
+            sm, set(wf_res["signals"]["linked_lambdas"]), unified_records
+        )
+        det_assessment = score_workflow_risk_and_confidence(wf_res, sm, topology, scoped_records)
+        judge_eval = active_judge.evaluate(wf_res, det_assessment)
+        wf_res.update(combine_deterministic_and_judge(det_assessment, judge_eval))
+        workflow_results.append(wf_res)
+
     function_results = [
         classify_function(fn_info, unified_records)
         for fn_info in lambdas_map.values()
@@ -463,6 +480,9 @@ def classify_all_workflows(
     for wf in workflow_results:
         counts[wf["classification"]] = counts.get(wf["classification"], 0) + 1
 
+    risk_scores = [wf["risk_score"] for wf in workflow_results]
+    conf_scores = [wf["confidence_score"] for wf in workflow_results]
+
     return {
         "generated_at": datetime.now(timezone.utc).isoformat(),
         "region": topology.get("region"),
@@ -470,6 +490,10 @@ def classify_all_workflows(
             "total_workflows": len(workflow_results),
             "total_functions": len(function_results),
             "counts_by_classification": counts,
+            "highest_risk_score": max(risk_scores) if risk_scores else 0,
+            "average_confidence_score": round(sum(conf_scores) / len(conf_scores), 1) if conf_scores else 0.0,
+            "judge_provider": active_judge.provider,
+            "judge_model": active_judge.model,
         },
         "workflows": workflow_results,
         "functions": function_results,

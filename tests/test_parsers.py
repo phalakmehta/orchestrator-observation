@@ -7,6 +7,7 @@ from orchestrator.parsers import (
     parse_cloudtrail_event,
     parse_lambda_log,
     parse_otlp_s3_payload,
+    parse_route53_dns_query_log,
     parse_sfn_vended_log,
     parse_vpc_flow_log,
     parse_xray_trace,
@@ -274,3 +275,47 @@ def test_parse_xray_trace_recursive():
     assert root["parent_span_id"] is None
     assert child["parent_span_id"] == "1111222233334444"
     assert child["ai_telemetry"]["operation"] == "Converse"
+
+
+def test_parse_route53_dns_query_log():
+    s3_dns = json.dumps(
+        {
+            "version": "1.100000",
+            "vpc_id": "vpc-08cd",
+            "query_timestamp": "2026-12-08T12:40:00Z",
+            "query_name": "orch-otel.s3.ap-southeast-2.amazonaws.com.",
+            "query_type": "A",
+            "rcode": "NOERROR",
+            "answers": [{"Rdata": "3.5.166.82", "Type": "A"}],
+            "srcaddr": "10.99.1.122",
+            "srcport": "42310",
+            "transport": "UDP",
+            "srcids": {"instance": "eni-04f7b0"},
+        }
+    )
+    rec = parse_route53_dns_query_log(s3_dns, 1733640000000, "/aws/route53/orch-dns-query-logs")
+    assert rec is not None
+    _assert_schema(rec)
+    assert rec["plane"] == "network"
+    assert rec["source"] == "route53_dns_logs"
+    assert rec["network"]["query_name"] == "orch-otel.s3.ap-southeast-2.amazonaws.com"
+    assert rec["ai_telemetry"] is None
+
+    ext_ai_dns = json.dumps(
+        {
+            "vpc_id": "vpc-08cd",
+            "query_timestamp": "2026-12-08T12:40:01Z",
+            "query_name": "api.openai.com.",
+            "query_type": "A",
+            "rcode": "NOERROR",
+            "answers": [{"Rdata": "104.18.7.192", "Type": "A"}],
+            "srcaddr": "10.99.1.122",
+            "srcport": "51000",
+            "transport": "UDP",
+        }
+    )
+    rec2 = parse_route53_dns_query_log(ext_ai_dns, 1733640001000, "/aws/route53/orch-dns-query-logs")
+    assert rec2 is not None
+    _assert_schema(rec2)
+    assert rec2["ai_telemetry"]["provider"] == "openai"
+    assert rec2["ai_telemetry"]["is_external_ai"] is True
